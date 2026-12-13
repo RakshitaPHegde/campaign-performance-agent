@@ -1,0 +1,128 @@
+{
+  "case_id": "case_333",
+  "campaign_id": "campaign_16",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-05-19",
+  "decision_deadline": "2026-05-21",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1413",
+      "scope_1414"
+    ],
+    "delivery_ids": [
+      "delivery_2418",
+      "delivery_2419"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_5071",
+      "outcome-report_5072",
+      "outcome-report_5073",
+      "outcome-report_5074"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2429",
+      "secondary-report_2430"
+    ],
+    "active_limit_ids": [
+      "ad-limit_550",
+      "ad-limit_551"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "media/amul/parbhani-parlour-1705825387657865.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1413"
+        },
+        "allocation_usd": 85
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1414"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 15,
+    "shared_cap_applied": {
+      "ad_ids": [
+        "ad_71",
+        "ad_72"
+      ],
+      "effective_on": "2026-05-18",
+      "max_spend_usd": 135.0
+    }
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1413"
+      },
+      "spend_usd": 677.65,
+      "qualifying_outcomes": 130,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 375
+      }
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1414"
+      },
+      "spend_usd": 677.65,
+      "qualifying_outcomes": 100,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.78,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 15,
+        "denominator": 165
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_333",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1413\"},\"allocation_usd\":85},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1414\"},\"allocation_usd\":50}]",
+    "unallocated_budget_usd": 15,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1413\"},\"spend_usd\":677.65,\"qualifying_outcomes\":130,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":375}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1414\"},\"spend_usd\":677.65,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":15,\"denominator\":165}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_72\",\"element\":\"creative cue / opening sequence\",\"reference\":\"Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\",\"proposed_change\":\"Design a controlled two-arm test answering: 'would showing the correct parlour name first reduce location errors?' while holding all other elements fixed.\",\"reason\":\"Isolates the single creative change on top-performing ad_72 without confounding offer, CTA, or audience.\",\"source_id\":\"ad_72\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_72\",\"Treatment: ad_72 with updated creative cue / opening sequence\"],\"varied\":[\"creative cue / opening sequence\"],\"held_fixed\":[\"Parbhani audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and invalid_campaign_code_rate remains <= 10.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_333\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary constraint invalid_campaign_code_rate <= 10.0% as of 2026-05-19.\"},{\"source_id\":\"dataset/campaign_briefs/amul.md\",\"detail\":\"Campaign brief: One eligible paid purchase per campaign code confirmed by a synthetic store receipt. | Up to USD 220 of the total. | Within two days of the reporting cutoff and before the next weekend promotion.\"},{\"source_id\":\"scope_1413\",\"detail\":\"Eligible Parbhani scope; allocated $85.\"},{\"source_id\":\"outcome-report_5072\",\"detail\":\"ad_72 in Parbhani: 130 qualifying verified_eligible_in_store_purchase outcomes on $677.65 spend.\"},{\"source_id\":\"secondary-report_2429\",\"detail\":\"ad_72 secondary invalid_campaign_code_rate: 30/375 (8.0%).\"},{\"source_id\":\"ad-limit_550\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"scope_1414\",\"detail\":\"Eligible Nashik scope; allocated $50 (scope cap $150).\"},{\"source_id\":\"outcome-report_5074\",\"detail\":\"ad_71 in Nashik: 100 qualifying verified_eligible_in_store_purchase outcomes on $677.65 spend.\"},{\"source_id\":\"secondary-report_2430\",\"detail\":\"ad_71 secondary invalid_campaign_code_rate: 15/165 (9.09%).\"},{\"source_id\":\"ad-limit_551\",\"detail\":\"Current signed spend clearance for this placement.\"}]",
+    "rationale": "Fund ad_72 in Parbhani (scope_1413) for $85 ($5.21/outcome; invalid_campaign_code_rate 8.0% <= 10.0%); Fund ad_71 in Nashik (scope_1414) for $50 ($6.78/outcome; invalid_campaign_code_rate 9.09% <= 10.0%). Combined spend across ad_71, ad_72 respects the active shared cap of $135 effective 2026-05-18. Leave $15 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

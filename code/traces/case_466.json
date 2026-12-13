@@ -1,0 +1,118 @@
+{
+  "case_id": "case_466",
+  "campaign_id": "campaign_02",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-12-20",
+  "decision_deadline": "2026-12-23",
+  "retrieval": {
+    "scope_ids": [
+      "scope_562",
+      "scope_563"
+    ],
+    "delivery_ids": [
+      "delivery_1169",
+      "delivery_1170",
+      "delivery_1171"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2442",
+      "outcome-report_2443",
+      "outcome-report_2444",
+      "outcome-report_2445",
+      "outcome-report_2446",
+      "outcome-report_2447"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1238",
+      "secondary-report_1239",
+      "secondary-report_1240"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+      "media/target/airpods-max-product-still-1136690552479592.jpg",
+      "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "media/target/apple-holiday-assortment-1332346628909092.jpg",
+      "media/target/apple-watch-series-12-1413050974101019.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_562"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_562"
+      },
+      "spend_usd": 809.28,
+      "qualifying_outcomes": 198,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 198.0,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 7.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": false,
+        "numerator": 49,
+        "denominator": 700
+      }
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_562"
+      },
+      "spend_usd": 809.28,
+      "qualifying_outcomes": 153,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 153.0,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 750
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_466",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_562\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_562\"},\"spend_usd\":809.28,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":198.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":7.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":false,\"numerator\":49,\"denominator\":700}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_562\"},\"spend_usd\":809.28,\"qualifying_outcomes\":153,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":153.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":750}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_466\",\"detail\":\"Budget $125, objective max_confirmed_outcomes, secondary constraint late_gift_fulfillment_rate <= 6.0% as of 2026-12-20.\"},{\"source_id\":\"dataset/campaign_briefs/target.md\",\"detail\":\"Campaign brief: One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles. | Up to USD 320 of the total. | Within\"},{\"source_id\":\"scope_562\",\"detail\":\"Eligible Twin Cities scope; allocated $125.\"},{\"source_id\":\"outcome-report_2445\",\"detail\":\"ad_11 in Twin Cities: 153 qualifying net_fulfilled_featured_apple_unit outcomes on $809.28 spend.\"},{\"source_id\":\"secondary-report_1239\",\"detail\":\"ad_11 secondary late_gift_fulfillment_rate: 30/750 (4.0%).\"},{\"source_id\":\"secondary-report_1238\",\"detail\":\"ad_09 in Twin Cities failed secondary limit at 49/700 (7.0%).\"},{\"source_id\":\"scope_563\",\"detail\":\"Scope Chicago is ineligible (eligible=0) despite 252 historical outcomes.\"}]",
+    "rationale": "Fund ad_11 in Twin Cities (scope_562) for $125 (153 qualifying outcomes; late_gift_fulfillment_rate 4.0% <= 6.0%). Excluded limit failures: ad_09 (Twin Cities) missed limit at 7.0%."
+  }
+}

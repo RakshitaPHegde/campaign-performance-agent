@@ -1,0 +1,127 @@
+{
+  "case_id": "case_435",
+  "campaign_id": "campaign_18",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-07-03",
+  "decision_deadline": "2026-07-07",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1289",
+      "scope_1290"
+    ],
+    "delivery_ids": [
+      "delivery_2249",
+      "delivery_2250",
+      "delivery_2251"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4726",
+      "outcome-report_5276",
+      "outcome-report_4728",
+      "outcome-report_5277",
+      "outcome-report_4730",
+      "outcome-report_4731"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2275",
+      "secondary-report_2276",
+      "secondary-report_2277"
+    ],
+    "active_limit_ids": [
+      "ad-limit_946",
+      "ad-limit_945"
+    ],
+    "ab_test_ids": [
+      "ab-test_435"
+    ],
+    "video_segment_ids": [
+      "video-segment_621",
+      "video-segment_622",
+      "video-segment_623",
+      "video-segment_624",
+      "video-segment_625",
+      "video-segment_626"
+    ],
+    "media_inspected": [
+      "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_220",
+      "scope": {
+        "scope_id": "scope_1289"
+      },
+      "spend_usd": 664.08,
+      "qualifying_outcomes": 110,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 32,
+        "denominator": 432
+      }
+    },
+    {
+      "ad_variant_id": "ad_221",
+      "scope": {
+        "scope_id": "scope_1289"
+      },
+      "spend_usd": 664.08,
+      "qualifying_outcomes": 82,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 6.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 376
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_435",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1289\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1289\"},\"spend_usd\":664.08,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":432}},{\"ad_variant_id\":\"ad_221\",\"scope\":{\"scope_id\":\"scope_1289\"},\"spend_usd\":664.08,\"qualifying_outcomes\":82,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":376}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_220\",\"element\":\"video opening\",\"reference\":\"00:08.9–00:10.5\",\"proposed_change\":\"Move the high-engagement segment at 00:08.9–00:10.5 to the video opening (video asset 360x450, 15.02s) while keeping copy, CTA, audience, and offer fixed.\",\"reason\":\"Segment 00:08.9–00:10.5 generated 66 CTA clicks across 6759 playbacks (0.98 per 100 starts), outperforming the opening 00:04.9–00:06.7 (0.46 per 100 starts).\",\"source_id\":\"video-segment_626\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_435\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The planned comparison changed the presentation\"],\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\"],\"finding\":\"arm_01 (ad_221; delivery_2249): $664.08 spend, 82 qualifying outcomes ($8.10/outcome), 24/376 (6.38% passed <= 10.0%); arm_02 (ad_220; delivery_2250): $664.08 spend, 110 qualifying outcomes ($6.04/outcome), 32/432 (7.41% passed <= 10.0%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_220\",\"Treatment: ad_220 with updated video opening\"],\"varied\":[\"video opening\"],\"held_fixed\":[\"Atlanta audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and substitution_rate remains <= 10.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_435\",\"detail\":\"Budget $160, objective cost_per_outcome, secondary constraint substitution_rate <= 10.0% as of 2026-07-03.\"},{\"source_id\":\"dataset/campaign_briefs/amazon.md\",\"detail\":\"Campaign brief: One paid, fulfilled first grocery order per eligible customer. | Up to USD 320 of the total. | Within four days of the reporting cutoff and after orders from the comparison window settle.\"},{\"source_id\":\"scope_1289\",\"detail\":\"Eligible Atlanta scope; allocated $160 (scope cap $160).\"},{\"source_id\":\"outcome-report_5277\",\"detail\":\"ad_220 in Atlanta: 110 qualifying fulfilled_eligible_first_grocery_order outcomes on $664.08 spend.\"},{\"source_id\":\"secondary-report_2276\",\"detail\":\"ad_220 secondary substitution_rate: 32/432 (7.41%).\"},{\"source_id\":\"ad-limit_946\",\"detail\":\"Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"ad-limit_945\",\"detail\":\"Active placement creative spec (ad_221): Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot \"},{\"source_id\":\"scope_1290\",\"detail\":\"Scope Chicago is ineligible (eligible=0) despite 150 historical outcomes.\"},{\"source_id\":\"ab-test_435\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"},{\"source_id\":\"video-segment_626\",\"detail\":\"Video segment 00:08.9–00:10.5 logged 66 CTA clicks from 6759 starts.\"}]",
+    "rationale": "Fund ad_220 in Atlanta (scope_1289) for $160 ($6.04/outcome; substitution_rate 7.41% <= 10.0%). Placement creative requirement (ad-limit_946): Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "case_id": "case_482",
+  "campaign_id": "campaign_22",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-07-22",
+  "decision_deadline": "2026-07-24",
+  "retrieval": {
+    "scope_ids": [
+      "scope_574",
+      "scope_575"
+    ],
+    "delivery_ids": [
+      "delivery_1187",
+      "delivery_1188",
+      "delivery_1189"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2487",
+      "outcome-report_2480",
+      "outcome-report_2484",
+      "outcome-report_2481",
+      "outcome-report_2482",
+      "outcome-report_2485",
+      "outcome-report_2486"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1256",
+      "secondary-report_1257",
+      "secondary-report_1258"
+    ],
+    "active_limit_ids": [
+      "ad-limit_113"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_574"
+      },
+      "spend_usd": 540.0,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.25,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 303
+      }
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_574"
+      },
+      "spend_usd": 454.72,
+      "qualifying_outcomes": 0,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 324
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_482",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_574\"},\"allocation_usd\":67}]",
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_574\"},\"spend_usd\":540.0,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":303}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_574\"},\"spend_usd\":454.72,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":324}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_102\",\"element\":\"opening copy / qualifying cue\",\"reference\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"proposed_change\":\"Revise ad_102 with a clearer qualifying-action opening line and test against the incumbent.\",\"reason\":\"Current settled cohort for ad_102 recorded 0 qualifying fulfilled_paid_featured_tiramisu_drink_order outcomes, triggering the follow-up test condition.\",\"source_id\":\"outcome-report_2484\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_102\",\"Treatment: ad_102 with updated opening copy / qualifying cue\"],\"varied\":[\"opening copy / qualifying cue\"],\"held_fixed\":[\"Los Angeles audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and paid_pickup_cancellation_rate remains <= 8.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_482\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary constraint paid_pickup_cancellation_rate <= 8.0% as of 2026-07-22.\"},{\"source_id\":\"dataset/campaign_briefs/chagee.md\",\"detail\":\"Campaign brief: One fulfilled paid order for either featured drink, deduplicated by order ID. | Up to USD 240 of the total. | Within two days of the reporting cutoff and before the next pickup promotion begins.\"},{\"source_id\":\"scope_574\",\"detail\":\"Eligible Los Angeles scope; allocated $67 (scope cap $135).\"},{\"source_id\":\"outcome-report_2482\",\"detail\":\"ad_101 in Los Angeles: 48 qualifying fulfilled_paid_featured_tiramisu_drink_order outcomes on $540 spend.\"},{\"source_id\":\"secondary-report_1257\",\"detail\":\"ad_101 secondary paid_pickup_cancellation_rate: 18/303 (5.94%).\"},{\"source_id\":\"ad-limit_113\",\"detail\":\"Current approved ceiling for this delivery line.\"},{\"source_id\":\"scope_575\",\"detail\":\"Scope Orange County is ineligible (eligible=0) despite 8 historical outcomes.\"}]",
+    "rationale": "Fund ad_101 in Los Angeles (scope_574) for $67 ($11.25/outcome; paid_pickup_cancellation_rate 5.94% <= 8.0%). Leave $68 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

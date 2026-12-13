@@ -1,0 +1,119 @@
+{
+  "case_id": "case_285",
+  "campaign_id": "campaign_26",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-06-21",
+  "decision_deadline": "2026-06-24",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1212",
+      "scope_1213",
+      "scope_1214"
+    ],
+    "delivery_ids": [
+      "delivery_2144",
+      "delivery_2145",
+      "delivery_2146",
+      "delivery_2147"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4502",
+      "outcome-report_4508",
+      "outcome-report_4503",
+      "outcome-report_4504",
+      "outcome-report_4505",
+      "outcome-report_4506",
+      "outcome-report_4507",
+      "outcome-report_4509"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2188",
+      "secondary-report_2189",
+      "secondary-report_2190"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1213"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_1213"
+      },
+      "spend_usd": 817.8,
+      "qualifying_outcomes": 190,
+      "primary": {
+        "name": "net_value",
+        "value": 7162.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 17,
+        "denominator": 374
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_1213"
+      },
+      "spend_usd": 817.8,
+      "qualifying_outcomes": 150,
+      "primary": {
+        "name": "net_value",
+        "value": 5482.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 6.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 28,
+        "denominator": 441
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_285",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1213\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1213\"},\"spend_usd\":817.8,\"qualifying_outcomes\":190,\"primary\":{\"name\":\"net_value\",\"value\":7162.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":17,\"denominator\":374}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1213\"},\"spend_usd\":817.8,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"net_value\",\"value\":5482.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":441}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_285\",\"detail\":\"Budget $155, objective net_value, secondary constraint coastal_collection_return_rate <= 8.0% as of 2026-06-21.\"},{\"source_id\":\"dataset/campaign_briefs/bose.md\",\"detail\":\"Campaign brief: A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for. | Up to USD 340 of the total. | Within three days of the reporting cutoff and before the next stock allocation.\"},{\"source_id\":\"scope_1213\",\"detail\":\"Eligible New York scope; allocated $155 (scope cap $155).\"},{\"source_id\":\"outcome-report_4503\",\"detail\":\"ad_123 in New York: 190 qualifying retained_eligible_coastal_collection_order outcomes on $817.80 spend.\"},{\"source_id\":\"secondary-report_2188\",\"detail\":\"ad_123 secondary coastal_collection_return_rate: 17/374 (4.55%).\"},{\"source_id\":\"scope_1214\",\"detail\":\"Scope Massachusetts is ineligible (eligible=0) despite 290 historical outcomes.\"}]",
+    "rationale": "Fund ad_123 in New York (scope_1213) for $155 (net value $7162.20; coastal_collection_return_rate 4.55% <= 8.0%)."
+  }
+}

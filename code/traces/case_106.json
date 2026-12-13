@@ -1,0 +1,118 @@
+{
+  "case_id": "case_106",
+  "campaign_id": "campaign_25",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-07-18",
+  "decision_deadline": "2026-07-21",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1118",
+      "scope_1119"
+    ],
+    "delivery_ids": [
+      "delivery_2011",
+      "delivery_2012",
+      "delivery_2013"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4230",
+      "outcome-report_4225",
+      "outcome-report_4224",
+      "outcome-report_4227",
+      "outcome-report_4226",
+      "outcome-report_4229",
+      "outcome-report_4228"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2074",
+      "secondary-report_2075",
+      "secondary-report_2076"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+      "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1118"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_1118"
+      },
+      "spend_usd": 1003.99,
+      "qualifying_outcomes": 195,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 29,
+        "denominator": 348
+      }
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_1118"
+      },
+      "spend_usd": 1003.99,
+      "qualifying_outcomes": 143,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.02,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 252
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_106",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1118\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1118\"},\"spend_usd\":1003.99,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":29,\"denominator\":348}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1118\"},\"spend_usd\":1003.99,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":252}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_117\",\"element\":\"peer creative angle\",\"reference\":\"Anker soundcore (ad_119, CTA 'Shop now'): 🎨Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit. Calls Clear, Looks Fire Style meets clarity.\",\"proposed_change\":\"Test an approved client-eligible version of the Anker soundcore creative angle without bundling unapproved peer incentives or cross-campaign offers.\",\"reason\":\"Peer ad ad_119 cannot benchmark client returns/outcomes directly because offers, audiences, and measurement definitions differ, so any borrowed framing must be tested on the client's own cohort.\",\"source_id\":\"delivery_2014\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_106\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary constraint eligible_soundgear_clips_return_rate <= 10.0% as of 2026-07-18.\"},{\"source_id\":\"dataset/campaign_briefs/jbl.md\",\"detail\":\"Campaign brief: One paid, fulfilled order for JBL Soundgear Clips after the exercise return window. | Up to USD 280 of the total. | Within three days of the reporting cutoff and before the featured stock refresh.\"},{\"source_id\":\"scope_1118\",\"detail\":\"Eligible California scope; allocated $150 (scope cap $150).\"},{\"source_id\":\"outcome-report_4225\",\"detail\":\"ad_117 in California: 195 qualifying retained_eligible_soundgear_clips_order outcomes on $1003.99 spend.\"},{\"source_id\":\"secondary-report_2074\",\"detail\":\"ad_117 secondary eligible_soundgear_clips_return_rate: 29/348 (8.33%).\"},{\"source_id\":\"scope_1119\",\"detail\":\"Scope Florida is ineligible (eligible=0) despite 325 historical outcomes.\"},{\"source_id\":\"ad_119\",\"detail\":\"Peer creative from Anker soundcore: CTA 'Shop now'.\"},{\"source_id\":\"delivery_2014\",\"detail\":\"Peer delivery reference ($338.36 spend, 1104 clicks / 32484 impressions).\"}]",
+    "rationale": "Fund ad_117 in California (scope_1118) for $150 ($5.15/outcome; eligible_soundgear_clips_return_rate 8.33% <= 10.0%)."
+  }
+}

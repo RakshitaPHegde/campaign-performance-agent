@@ -1,0 +1,112 @@
+{
+  "case_id": "case_559",
+  "campaign_id": "campaign_11",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-12-16",
+  "decision_deadline": "2026-12-19",
+  "retrieval": {
+    "scope_ids": [
+      "scope_622"
+    ],
+    "delivery_ids": [
+      "delivery_1262",
+      "delivery_1263"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2648",
+      "outcome-report_2651",
+      "outcome-report_2649",
+      "outcome-report_2650"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1331",
+      "secondary-report_1332"
+    ],
+    "active_limit_ids": [
+      "ad-limit_121"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_622"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_622"
+      },
+      "spend_usd": 115.06,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "net_value",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 6.06,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 6,
+        "denominator": 99
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_622"
+      },
+      "spend_usd": 115.06,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "net_value",
+        "value": 222.94,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.68,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 5,
+        "denominator": 88
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_559",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_622\"},\"allocation_usd\":62}]",
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_622\"},\"spend_usd\":115.06,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"net_value\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":6.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":6,\"denominator\":99}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_622\"},\"spend_usd\":115.06,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"net_value\",\"value\":222.94,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.68,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":5,\"denominator\":88}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_559\",\"detail\":\"Budget $125, objective net_value, secondary constraint late_gift_delivery_rate <= 8.0% as of 2026-12-16.\"},{\"source_id\":\"dataset/campaign_briefs/barnes-and-noble.md\",\"detail\":\"Campaign brief: One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window. | Up to USD 220 of the total. | Within three days of the reporting cutoff and before the last eligible gift-delive\"},{\"source_id\":\"scope_622\",\"detail\":\"Eligible Northeast scope; allocated $62 (scope cap $125).\"},{\"source_id\":\"outcome-report_2650\",\"detail\":\"ad_51 in Northeast: 13 qualifying retained_eligible_playset_order outcomes on $115.06 spend.\"},{\"source_id\":\"secondary-report_1332\",\"detail\":\"ad_51 secondary late_gift_delivery_rate: 5/88 (5.68%).\"},{\"source_id\":\"ad-limit_121\",\"detail\":\"Current approved ceiling for this delivery line.\"}]",
+    "rationale": "Fund ad_51 in Northeast (scope_622) for $62 (net value $222.94; late_gift_delivery_rate 5.68% <= 8.0%). Leave $63 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

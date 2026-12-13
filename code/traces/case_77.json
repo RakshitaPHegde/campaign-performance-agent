@@ -1,0 +1,117 @@
+{
+  "case_id": "case_77",
+  "campaign_id": "campaign_10",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-08-22",
+  "decision_deadline": "2026-08-25",
+  "retrieval": {
+    "scope_ids": [
+      "scope_167",
+      "scope_168"
+    ],
+    "delivery_ids": [
+      "delivery_584",
+      "delivery_585",
+      "delivery_586"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1223",
+      "outcome-report_1224",
+      "outcome-report_1225",
+      "outcome-report_1226",
+      "outcome-report_1227",
+      "outcome-report_1228"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_675",
+      "secondary-report_676",
+      "secondary-report_677"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [
+      "ab-test_77"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_158",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_158",
+      "scope": {
+        "scope_id": "scope_167"
+      },
+      "spend_usd": 720.12,
+      "qualifying_outcomes": 162,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 48,
+        "denominator": 672
+      }
+    },
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_167"
+      },
+      "spend_usd": 720.12,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.23,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 36,
+        "denominator": 504
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_77",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_158\",\"scope\":{\"scope_id\":\"scope_167\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_158\",\"scope\":{\"scope_id\":\"scope_167\"},\"spend_usd\":720.12,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":48,\"denominator\":672}},{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_167\"},\"spend_usd\":720.12,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":504}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_158\",\"element\":\"isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Learn more”)\",\"reference\":\"ab-test_77: Added an opening line to the existing ad copy; The CTA changed from “Learn more” to “See Details”\",\"proposed_change\":\"Do not credit a single element from the confounded/non-equivalent comparison; run a clean single-variable test on ad_158 isolating one copy or CTA change.\",\"reason\":\"arm_01 (ad_46; delivery_584): $720.12 spend, 78 qualifying outcomes ($9.23/outcome), 36/504 (7.14% passed <= 8.0%); arm_02 (ad_158; delivery_585): $720.12 spend, 162 qualifying outcomes ($4.45/outcome), 48/672 (7.14% pas\",\"source_id\":\"ab-test_77\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_77\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Added an opening line to the existing ad copy\",\"The CTA changed from “Learn more” to “See Details”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"arm_01 (ad_46; delivery_584): $720.12 spend, 78 qualifying outcomes ($9.23/outcome), 36/504 (7.14% passed <= 8.0%); arm_02 (ad_158; delivery_585): $720.12 spend, 162 qualifying outcomes ($4.45/outcome), 48/672 (7.14% passed <= 8.0%). Multiple differences or assignment caveats were present, so results apply to the tested variants as a whole rather than a single isolated element.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_158\",\"Treatment: ad_158 with updated isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Learn more”)\"],\"varied\":[\"isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Learn more”)\"],\"held_fixed\":[\"Northeast audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and failed_guide_delivery_rate remains <= 8.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_77\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary constraint failed_guide_delivery_rate <= 8.0% as of 2026-08-22.\"},{\"source_id\":\"dataset/campaign_briefs/nvidia.md\",\"detail\":\"Campaign brief: Count the first confirmed delivery of the assigned guide after an eligible attributed click. | Up to USD 400 of the total. | Within three days of the reporting cutoff.\"},{\"source_id\":\"scope_167\",\"detail\":\"Eligible Northeast scope; allocated $120 (scope cap $120).\"},{\"source_id\":\"outcome-report_1226\",\"detail\":\"ad_158 in Northeast: 162 qualifying unique_confirmed_ai_factory_guide_download outcomes on $720.12 spend.\"},{\"source_id\":\"secondary-report_676\",\"detail\":\"ad_158 secondary failed_guide_delivery_rate: 48/672 (7.14%).\"},{\"source_id\":\"scope_168\",\"detail\":\"Scope West Coast is ineligible (eligible=0) despite 192 historical outcomes.\"},{\"source_id\":\"ab-test_77\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_158 in Northeast (scope_167) for $120 ($4.45/outcome; failed_guide_delivery_rate 7.14% <= 8.0%)."
+  }
+}

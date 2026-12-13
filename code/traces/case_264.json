@@ -1,0 +1,128 @@
+{
+  "case_id": "case_264",
+  "campaign_id": "campaign_05",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-02-18",
+  "decision_deadline": "2026-02-21",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1400",
+      "scope_1401"
+    ],
+    "delivery_ids": [
+      "delivery_2400",
+      "delivery_2401"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_5035",
+      "outcome-report_5036",
+      "outcome-report_5037",
+      "outcome-report_5038"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2411",
+      "secondary-report_2412"
+    ],
+    "active_limit_ids": [
+      "ad-limit_526",
+      "ad-limit_527"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "media/postman/api-platform-guide-908447204974668.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_1400"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_1401"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": {
+      "ad_ids": [
+        "ad_24",
+        "ad_25"
+      ],
+      "effective_on": "2026-02-17",
+      "max_spend_usd": 140.0
+    }
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_1400"
+      },
+      "spend_usd": 336.12,
+      "qualifying_outcomes": 60,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 4.6,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 261
+      }
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_1401"
+      },
+      "spend_usd": 336.12,
+      "qualifying_outcomes": 42,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.68,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 15,
+        "denominator": 264
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_264",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_1400\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_1401\"},\"allocation_usd\":60}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_1400\"},\"spend_usd\":336.12,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":4.6,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":261}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_1401\"},\"spend_usd\":336.12,\"qualifying_outcomes\":42,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.68,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":15,\"denominator\":264}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_24\",\"element\":\"creative cue / opening sequence\",\"reference\":\"Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\",\"proposed_change\":\"Design a controlled two-arm test answering: 'could finance-specific examples make the right guide easier to recognize?' while holding all other elements fixed.\",\"reason\":\"Isolates the single creative change on top-performing ad_24 without confounding offer, CTA, or audience.\",\"source_id\":\"ad_24\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_24\",\"Treatment: ad_24 with updated creative cue / opening sequence\"],\"varied\":[\"creative cue / opening sequence\"],\"held_fixed\":[\"United States audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and failed_guide_delivery_rate remains <= 8.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_264\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary constraint failed_guide_delivery_rate <= 8.0% as of 2026-02-18.\"},{\"source_id\":\"dataset/campaign_briefs/postman.md\",\"detail\":\"Campaign brief: An eligible person clicks an assigned ad and completes a download of its intended guide within 48 hours. Confirm successful PDF delivery in the exercise’s download log. Count the first qualifying download per person acro\"},{\"source_id\":\"scope_1400\",\"detail\":\"Eligible United States scope; allocated $80 (scope cap $115).\"},{\"source_id\":\"outcome-report_5036\",\"detail\":\"ad_24 in United States: 60 qualifying unique_confirmed_intended_guide_download outcomes on $336.12 spend.\"},{\"source_id\":\"secondary-report_2411\",\"detail\":\"ad_24 secondary failed_guide_delivery_rate: 12/261 (4.6%).\"},{\"source_id\":\"ad-limit_526\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"scope_1401\",\"detail\":\"Eligible Canada scope; allocated $60 (scope cap $140).\"},{\"source_id\":\"outcome-report_5038\",\"detail\":\"ad_25 in Canada: 42 qualifying unique_confirmed_intended_guide_download outcomes on $336.12 spend.\"},{\"source_id\":\"secondary-report_2412\",\"detail\":\"ad_25 secondary failed_guide_delivery_rate: 15/264 (5.68%).\"},{\"source_id\":\"ad-limit_527\",\"detail\":\"Current signed spend clearance for this placement.\"}]",
+    "rationale": "Fund ad_24 in United States (scope_1400) for $80 ($5.60/outcome; failed_guide_delivery_rate 4.6% <= 8.0%); Fund ad_25 in Canada (scope_1401) for $60 ($8/outcome; failed_guide_delivery_rate 5.68% <= 8.0%). Combined spend across ad_24, ad_25 respects the active shared cap of $140 effective 2026-02-17."
+  }
+}

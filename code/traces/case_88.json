@@ -1,0 +1,151 @@
+{
+  "case_id": "case_88",
+  "campaign_id": "campaign_01",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-01-27",
+  "decision_deadline": "2026-01-30",
+  "retrieval": {
+    "scope_ids": [
+      "scope_289",
+      "scope_290"
+    ],
+    "delivery_ids": [
+      "delivery_753",
+      "delivery_754",
+      "delivery_755"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1505",
+      "outcome-report_1506",
+      "outcome-report_1507",
+      "outcome-report_1508",
+      "outcome-report_1509",
+      "outcome-report_1510"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_822",
+      "secondary-report_823",
+      "secondary-report_824"
+    ],
+    "active_limit_ids": [
+      "ad-limit_13"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+      "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "allocation_usd": 81
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_290"
+        },
+        "allocation_usd": 68
+      }
+    ],
+    "unallocated_budget_usd": 17,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_289"
+      },
+      "spend_usd": 91.0,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 4,
+        "denominator": 48
+      }
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_289"
+      },
+      "spend_usd": 91.0,
+      "qualifying_outcomes": 28,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.25,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 14.29,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false,
+        "numerator": 8,
+        "denominator": 56
+      }
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_290"
+      },
+      "spend_usd": 91.0,
+      "qualifying_outcomes": 15,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.07,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 8.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 4,
+        "denominator": 45
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_88",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_289\"},\"allocation_usd\":81},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_290\"},\"allocation_usd\":68}]",
+    "unallocated_budget_usd": 17,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_289\"},\"spend_usd\":91.0,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":4,\"denominator\":48}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_289\"},\"spend_usd\":91.0,\"qualifying_outcomes\":28,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":14.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":false,\"numerator\":8,\"denominator\":56}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_290\"},\"spend_usd\":91.0,\"qualifying_outcomes\":15,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":4,\"denominator\":45}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_01\",\"element\":\"ad copy instruction\",\"reference\":\"Check your model and request the free anchoring kit.\",\"proposed_change\":\"Create a single-variable variant of ad_01 testing the requested ad copy instruction change while keeping CTA ('Learn More'), audience, placement, and offer fixed. Respect placement rule: Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.\",\"reason\":\"Builds on verified winner ad_01 (1 delivery cohort(s)) within brief allowance (Up to USD 300 of the total.).\",\"source_id\":\"ad-limit_13\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_01\",\"Treatment: ad_01 with updated ad copy instruction\"],\"varied\":[\"ad copy instruction\"],\"held_fixed\":[\"New York City audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and kit_eligibility_rejection_rate remains <= 12.0%.\",\"estimated_cost_usd\":50,\"available_for_test_usd\":17,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_88\",\"detail\":\"Budget $166, objective cost_per_outcome, secondary constraint kit_eligibility_rejection_rate <= 12.0% as of 2026-01-27.\"},{\"source_id\":\"dataset/campaign_briefs/ikea.md\",\"detail\":\"Campaign brief: The exercise’s fulfillment log confirms an eligible kit request. Count each request once. | Up to USD 300 of the total. | Within 72 hours of the reporting cutoff.\"},{\"source_id\":\"scope_289\",\"detail\":\"Eligible New York City scope; allocated $81 (scope cap $99).\"},{\"source_id\":\"outcome-report_1505\",\"detail\":\"ad_01 in New York City: 21 qualifying confirmed_eligible_kit_request outcomes on $91 spend.\"},{\"source_id\":\"secondary-report_822\",\"detail\":\"ad_01 secondary kit_eligibility_rejection_rate: 4/48 (8.33%).\"},{\"source_id\":\"ad-limit_13\",\"detail\":\"Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.\"},{\"source_id\":\"scope_290\",\"detail\":\"Eligible Chicago scope; allocated $68 (scope cap $68).\"},{\"source_id\":\"outcome-report_1507\",\"detail\":\"ad_05 in Chicago: 15 qualifying confirmed_eligible_kit_request outcomes on $91 spend.\"},{\"source_id\":\"secondary-report_823\",\"detail\":\"ad_05 secondary kit_eligibility_rejection_rate: 4/45 (8.89%).\"},{\"source_id\":\"secondary-report_824\",\"detail\":\"ad_05 in New York City failed secondary limit at 8/56 (14.29%).\"}]",
+    "rationale": "Fund ad_01 in New York City (scope_289) for $81 ($4.33/outcome; kit_eligibility_rejection_rate 8.33% <= 12.0%); Fund ad_05 in Chicago (scope_290) for $68 ($6.07/outcome; kit_eligibility_rejection_rate 8.89% <= 12.0%). Excluded limit failures: ad_05 (New York City) missed limit at 14.29%. Proposed test costs $50, which exceeds the $17 remaining rollout balance. Leave $17 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

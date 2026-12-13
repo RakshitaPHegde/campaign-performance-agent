@@ -1,0 +1,117 @@
+{
+  "case_id": "case_317",
+  "campaign_id": "campaign_06",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-03-14",
+  "decision_deadline": "2026-03-18",
+  "retrieval": {
+    "scope_ids": [
+      "scope_148",
+      "scope_149"
+    ],
+    "delivery_ids": [
+      "delivery_555",
+      "delivery_556",
+      "delivery_557"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1166",
+      "outcome-report_1165",
+      "outcome-report_1168",
+      "outcome-report_1167",
+      "outcome-report_1170",
+      "outcome-report_1169"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_645",
+      "secondary-report_646",
+      "secondary-report_647"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [
+      "ab-test_317"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "media/att/bring-your-phone-video-1001434886017838.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_151",
+      "scope": {
+        "scope_id": "scope_148"
+      },
+      "spend_usd": 475.56,
+      "qualifying_outcomes": 108,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 8.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 44,
+        "denominator": 504
+      }
+    },
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_148"
+      },
+      "spend_usd": 475.56,
+      "qualifying_outcomes": 52,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 8.57,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 280
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_317",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_151\",\"scope\":{\"scope_id\":\"scope_148\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_151\",\"scope\":{\"scope_id\":\"scope_148\"},\"spend_usd\":475.56,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.73,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":44,\"denominator\":504}},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_148\"},\"spend_usd\":475.56,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.57,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":280}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_151\",\"element\":\"validated creative edit (Added an opening line to the existing ad copy)\",\"reference\":\"ab-test_317: Added an opening line to the existing ad copy\",\"proposed_change\":\"Adopt/keep the verified creative variation on ad_151 in eligible scopes where secondary limits pass.\",\"reason\":\"arm_01 (ad_28; delivery_555): $475.56 spend, 52 qualifying outcomes ($9.15/outcome), 24/280 (8.57% passed <= 10.0%); arm_02 (ad_151; delivery_556): $475.56 spend, 108 qualifying outcomes ($4.40/outcome), 44/504 (8.73% pa\",\"source_id\":\"ab-test_317\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_317\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Added an opening line to the existing ad copy\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_28; delivery_555): $475.56 spend, 52 qualifying outcomes ($9.15/outcome), 24/280 (8.57% passed <= 10.0%); arm_02 (ad_151; delivery_556): $475.56 spend, 108 qualifying outcomes ($4.40/outcome), 44/504 (8.73% passed <= 10.0%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_317\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary constraint number_transfer_failure_rate <= 10.0% as of 2026-03-14.\"},{\"source_id\":\"dataset/campaign_briefs/att.md\",\"detail\":\"Campaign brief: One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count eac\"},{\"source_id\":\"scope_148\",\"detail\":\"Eligible Dallas–Fort Worth scope; allocated $145 (scope cap $145).\"},{\"source_id\":\"outcome-report_1168\",\"detail\":\"ad_151 in Dallas–Fort Worth: 108 qualifying four_distinct_lines_active_and_ports_complete outcomes on $475.56 spend.\"},{\"source_id\":\"secondary-report_646\",\"detail\":\"ad_151 secondary number_transfer_failure_rate: 44/504 (8.73%).\"},{\"source_id\":\"scope_149\",\"detail\":\"Scope Houston is ineligible (eligible=0) despite 128 historical outcomes.\"},{\"source_id\":\"ab-test_317\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_151 in Dallas–Fort Worth (scope_148) for $145 ($4.40/outcome; number_transfer_failure_rate 8.73% <= 10.0%)."
+  }
+}

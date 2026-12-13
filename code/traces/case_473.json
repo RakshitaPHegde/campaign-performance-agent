@@ -1,0 +1,114 @@
+{
+  "case_id": "case_473",
+  "campaign_id": "campaign_08",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-11-05",
+  "decision_deadline": "2026-11-09",
+  "retrieval": {
+    "scope_ids": [
+      "scope_951",
+      "scope_952"
+    ],
+    "delivery_ids": [
+      "delivery_1769",
+      "delivery_1770"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3718",
+      "outcome-report_3717",
+      "outcome-report_3720",
+      "outcome-report_3719"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1838",
+      "secondary-report_1839"
+    ],
+    "active_limit_ids": [
+      "ad-limit_371",
+      "ad-limit_373"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/apple/android-trade-in-1059952120380116.jpg",
+      "media/apple/iphone-trade-in-1446205074020714.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_952"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_37",
+      "scope": {
+        "scope_id": "scope_951"
+      },
+      "spend_usd": 789.53,
+      "qualifying_outcomes": 98,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.06,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 4.6,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 28,
+        "denominator": 609
+      }
+    },
+    {
+      "ad_variant_id": "ad_38",
+      "scope": {
+        "scope_id": "scope_952"
+      },
+      "spend_usd": 789.53,
+      "qualifying_outcomes": 56,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 14.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 5.26,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 34,
+        "denominator": 646
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_473",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_952\"},\"allocation_usd\":77}]",
+    "unallocated_budget_usd": 78,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_951\"},\"spend_usd\":789.53,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.06,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":4.6,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":609}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_952\"},\"spend_usd\":789.53,\"qualifying_outcomes\":56,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.26,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":34,\"denominator\":646}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_473\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary constraint invalid_estimate_rate <= 8.0% as of 2026-11-05.\"},{\"source_id\":\"dataset/campaign_briefs/apple.md\",\"detail\":\"Campaign brief: Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition. | Up to USD 390 of the total. | Within four days of the reporting cutoff and before the modeled trade-in values cha\"},{\"source_id\":\"scope_952\",\"detail\":\"Eligible New York scope; allocated $77.\"},{\"source_id\":\"outcome-report_3720\",\"detail\":\"ad_38 in New York: 56 qualifying first_completed_eligible_trade_in_estimate outcomes on $789.53 spend.\"},{\"source_id\":\"secondary-report_1839\",\"detail\":\"ad_38 secondary invalid_estimate_rate: 34/646 (5.26%).\"},{\"source_id\":\"ad-limit_373\",\"detail\":\"Approved local backup capacity.\"},{\"source_id\":\"ad-limit_371\",\"detail\":\"ad_37 in California has a $0 spend limit: Updated operations approval for supported trade-in devices before the price list changes. Availability is local and cannot be transferred.\"}]",
+    "rationale": "Fund ad_38 in New York (scope_952) for $77 ($14.10/outcome; invalid_estimate_rate 5.26% <= 8.0%). Leave $78 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

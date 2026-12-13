@@ -1,0 +1,120 @@
+{
+  "case_id": "case_288",
+  "campaign_id": "campaign_06",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-03-15",
+  "decision_deadline": "2026-03-19",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1219",
+      "scope_1220",
+      "scope_1221"
+    ],
+    "delivery_ids": [
+      "delivery_2152",
+      "delivery_2153",
+      "delivery_2154",
+      "delivery_2155"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4520",
+      "outcome-report_4519",
+      "outcome-report_4525",
+      "outcome-report_4522",
+      "outcome-report_4521",
+      "outcome-report_4524",
+      "outcome-report_4523",
+      "outcome-report_4526",
+      "outcome-report_4527"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2194",
+      "secondary-report_2195",
+      "secondary-report_2196"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "media/att/bring-your-phone-video-1001434886017838.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1220"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_1220"
+      },
+      "spend_usd": 566.5,
+      "qualifying_outcomes": 105,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 15,
+        "denominator": 225
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_1220"
+      },
+      "spend_usd": 566.5,
+      "qualifying_outcomes": 85,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.66,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 20,
+        "denominator": 300
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_288",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1220\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1220\"},\"spend_usd\":566.5,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":15,\"denominator\":225}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1220\"},\"spend_usd\":566.5,\"qualifying_outcomes\":85,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":300}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_288\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary constraint number_transfer_failure_rate <= 10.0% as of 2026-03-15.\"},{\"source_id\":\"dataset/campaign_briefs/att.md\",\"detail\":\"Campaign brief: One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count eac\"},{\"source_id\":\"scope_1220\",\"detail\":\"Eligible Dallas–Fort Worth scope; allocated $145 (scope cap $145).\"},{\"source_id\":\"outcome-report_4520\",\"detail\":\"ad_28 in Dallas–Fort Worth: 105 qualifying four_distinct_lines_active_and_ports_complete outcomes on $566.50 spend.\"},{\"source_id\":\"secondary-report_2194\",\"detail\":\"ad_28 secondary number_transfer_failure_rate: 15/225 (6.67%).\"},{\"source_id\":\"scope_1221\",\"detail\":\"Scope Houston is ineligible (eligible=0) despite 155 historical outcomes.\"}]",
+    "rationale": "Fund ad_28 in Dallas–Fort Worth (scope_1220) for $145 ($5.40/outcome; number_transfer_failure_rate 6.67% <= 10.0%)."
+  }
+}

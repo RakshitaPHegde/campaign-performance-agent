@@ -1,0 +1,120 @@
+{
+  "case_id": "case_162",
+  "campaign_id": "campaign_17",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-04-24",
+  "decision_deadline": "2026-04-28",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1146",
+      "scope_1147"
+    ],
+    "delivery_ids": [
+      "delivery_2051",
+      "delivery_2052",
+      "delivery_2053"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4310",
+      "outcome-report_4309",
+      "outcome-report_4312",
+      "outcome-report_4311",
+      "outcome-report_4314",
+      "outcome-report_4313"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2107",
+      "secondary-report_2108",
+      "secondary-report_2109"
+    ],
+    "active_limit_ids": [
+      "ad-limit_686",
+      "ad-limit_689"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+      "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+      "media/renault/discover-kangoo-28046608111677272.jpg",
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_1146"
+      },
+      "spend_usd": 455.64,
+      "qualifying_outcomes": 72,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 14.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 42,
+        "denominator": 300
+      }
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_1146"
+      },
+      "spend_usd": 455.64,
+      "qualifying_outcomes": 72,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 14.29,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 39,
+        "denominator": 273
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_162",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1146\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1146\"},\"spend_usd\":455.64,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":300}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1146\"},\"spend_usd\":455.64,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":39,\"denominator\":273}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"placement-cleared creative & CTA\",\"reference\":\"CTA 'Learn More'; copy: Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.; asset: media/renault/discover-kangoo-28046608111677272.jpg (image asset 338x600)\",\"proposed_change\":\"Keep ad_75 compliant with placement specification: The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement.\",\"reason\":\"Required by active placement clearance and aligned with campaign goal (One attended test drive in the featured trim per eligible business.).\",\"source_id\":\"ad-limit_686\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_162\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary constraint dealer_no_show_rate <= 18.0% as of 2026-04-24.\"},{\"source_id\":\"dataset/campaign_briefs/renault.md\",\"detail\":\"Campaign brief: One attended test drive in the featured trim per eligible business. | Up to USD 420 of the total. | Within four days of the reporting cutoff and before the next dealer appointment release.\"},{\"source_id\":\"scope_1146\",\"detail\":\"Eligible Greater London scope; allocated $155 (scope cap $155).\"},{\"source_id\":\"outcome-report_4310\",\"detail\":\"ad_75 in Greater London: 72 qualifying attended_eligible_kangoo_e_tech_test_drive outcomes on $455.64 spend.\"},{\"source_id\":\"secondary-report_2107\",\"detail\":\"ad_75 secondary dealer_no_show_rate: 42/300 (14.0%).\"},{\"source_id\":\"ad-limit_686\",\"detail\":\"The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement.\"},{\"source_id\":\"ad-limit_689\",\"detail\":\"Active placement creative spec (ad_76): Cross-check this unit against the same placement sign-off. The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the gener\"},{\"source_id\":\"scope_1147\",\"detail\":\"Scope West Midlands is ineligible (eligible=0) despite 108 historical outcomes.\"}]",
+    "rationale": "Fund ad_75 in Greater London (scope_1146) for $155 ($6.33/outcome; dealer_no_show_rate 14.0% <= 18.0%). Placement creative requirement (ad-limit_686): The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement."
+  }
+}

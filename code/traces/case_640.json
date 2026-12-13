@@ -1,0 +1,119 @@
+{
+  "case_id": "case_640",
+  "campaign_id": "campaign_19",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-11-20",
+  "decision_deadline": "2026-11-23",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1458",
+      "scope_1459"
+    ],
+    "delivery_ids": [
+      "delivery_2476",
+      "delivery_2477",
+      "delivery_2478"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_5187",
+      "outcome-report_5188",
+      "outcome-report_5189",
+      "outcome-report_5190",
+      "outcome-report_5191",
+      "outcome-report_5192"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2487",
+      "secondary-report_2488",
+      "secondary-report_2489"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [
+      "ab-test_640"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "media/meesho/first-order-offer-953573607005202.jpg",
+      "media/meesho/returning-shopper-offer-1452758810354364.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_189",
+        "scope": {
+          "scope_id": "scope_1458"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_189",
+      "scope": {
+        "scope_id": "scope_1458"
+      },
+      "spend_usd": 706.79,
+      "qualifying_outcomes": 196,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.61,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 77,
+        "denominator": 847
+      }
+    },
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_1458"
+      },
+      "spend_usd": 706.79,
+      "qualifying_outcomes": 98,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 60,
+        "denominator": 660
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_640",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_189\",\"scope\":{\"scope_id\":\"scope_1458\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_189\",\"scope\":{\"scope_id\":\"scope_1458\"},\"spend_usd\":706.79,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":77,\"denominator\":847}},{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1458\"},\"spend_usd\":706.79,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":60,\"denominator\":660}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_640\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Primary ad copy language from English to Telugu\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"destination\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_85; delivery_2476): $706.79 spend, 98 qualifying outcomes ($7.21/outcome), 60/660 (9.09% passed <= 10.0%); arm_02 (ad_189; delivery_2477): $706.79 spend, 196 qualifying outcomes ($3.61/outcome), 77/847 (9.09% passed <= 10.0%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_640\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary constraint first_order_delivery_failure_rate <= 10.0% as of 2026-11-20.\"},{\"source_id\":\"dataset/campaign_briefs/flipkart.md\",\"detail\":\"Campaign brief: The first paid, delivered eligible app order after an attributed ad click. | Up to USD 330 of the total. | Within three days of the reporting cutoff and before the app offer changes.\"},{\"source_id\":\"scope_1458\",\"detail\":\"Eligible Hyderabad scope; allocated $120 (scope cap $120).\"},{\"source_id\":\"outcome-report_5190\",\"detail\":\"ad_189 in Hyderabad: 196 qualifying first_paid_delivered_eligible_app_order outcomes on $706.79 spend.\"},{\"source_id\":\"secondary-report_2488\",\"detail\":\"ad_189 secondary first_order_delivery_failure_rate: 77/847 (9.09%).\"},{\"source_id\":\"scope_1459\",\"detail\":\"Scope Pune is ineligible (eligible=0) despite 231 historical outcomes.\"},{\"source_id\":\"ab-test_640\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_189 in Hyderabad (scope_1458) for $120 ($3.61/outcome; first_order_delivery_failure_rate 9.09% <= 10.0%)."
+  }
+}

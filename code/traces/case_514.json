@@ -1,0 +1,115 @@
+{
+  "case_id": "case_514",
+  "campaign_id": "campaign_20",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-09-24",
+  "decision_deadline": "2026-09-27",
+  "retrieval": {
+    "scope_ids": [
+      "scope_982",
+      "scope_983"
+    ],
+    "delivery_ids": [
+      "delivery_1812",
+      "delivery_1813"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3806",
+      "outcome-report_3807",
+      "outcome-report_3808",
+      "outcome-report_3809"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1881",
+      "secondary-report_1882"
+    ],
+    "active_limit_ids": [
+      "ad-limit_401",
+      "ad-limit_403"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "media/nike/air-monarch-work-3422506447952881.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_983"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_982"
+      },
+      "spend_usd": 811.25,
+      "qualifying_outcomes": 198,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 66,
+        "denominator": 891
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_983"
+      },
+      "spend_usd": 811.25,
+      "qualifying_outcomes": 132,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.64,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 72,
+        "denominator": 942
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_514",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_983\"},\"allocation_usd\":62}]",
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_982\"},\"spend_usd\":811.25,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":66,\"denominator\":891}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_983\"},\"spend_usd\":811.25,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.64,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":72,\"denominator\":942}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_514\",\"detail\":\"Budget $125, objective cost_per_outcome, secondary constraint eligible_air_monarch_iv_return_rate <= 10.0% as of 2026-09-24.\"},{\"source_id\":\"dataset/campaign_briefs/nike.md\",\"detail\":\"Campaign brief: One Air Monarch IV order paid, fulfilled and retained after the exercise return window. | Up to USD 270 of the total. | Within three days of the reporting cutoff, using settled returns from the comparison cohort.\"},{\"source_id\":\"scope_983\",\"detail\":\"Eligible New York scope; allocated $62 (scope cap $80).\"},{\"source_id\":\"outcome-report_3809\",\"detail\":\"ad_93 in New York: 132 qualifying retained_eligible_air_monarch_iv_order outcomes on $811.25 spend.\"},{\"source_id\":\"secondary-report_1882\",\"detail\":\"ad_93 secondary eligible_air_monarch_iv_return_rate: 72/942 (7.64%).\"},{\"source_id\":\"ad-limit_403\",\"detail\":\"Approved local backup capacity.\"},{\"source_id\":\"ad-limit_401\",\"detail\":\"ad_92 in California has a $0 spend limit: Updated operations approval for approved colorway and sizes available to ship. Availability is local and cannot be transferred.\"}]",
+    "rationale": "Fund ad_93 in New York (scope_983) for $62 ($6.15/outcome; eligible_air_monarch_iv_return_rate 7.64% <= 10.0%). Leave $63 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

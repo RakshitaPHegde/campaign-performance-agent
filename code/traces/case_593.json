@@ -1,0 +1,128 @@
+{
+  "case_id": "case_593",
+  "campaign_id": "campaign_30",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-11-14",
+  "decision_deadline": "2026-11-17",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1041",
+      "scope_1042",
+      "scope_1043"
+    ],
+    "delivery_ids": [
+      "delivery_1893",
+      "delivery_1894",
+      "delivery_1895",
+      "delivery_1896",
+      "delivery_1897",
+      "delivery_1898"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3981",
+      "outcome-report_3982",
+      "outcome-report_3983",
+      "outcome-report_3984",
+      "outcome-report_3985",
+      "outcome-report_3986",
+      "outcome-report_3987",
+      "outcome-report_3988",
+      "outcome-report_3989",
+      "outcome-report_3990",
+      "outcome-report_3991",
+      "outcome-report_3992"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1962",
+      "secondary-report_1963",
+      "secondary-report_1964",
+      "secondary-report_1965",
+      "secondary-report_1966",
+      "secondary-report_1967"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/github/automate-release-notes-1123269653856922.mp4",
+      "media/github/one-patch-every-repo-1029248403561261.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1041"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_1041"
+      },
+      "spend_usd": 248.28,
+      "qualifying_outcomes": 66,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.76,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 10.22,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 42,
+        "denominator": 411
+      }
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_1041"
+      },
+      "spend_usd": 248.28,
+      "qualifying_outcomes": 42,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.91,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 9.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 39,
+        "denominator": 402
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_593",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1041\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1041\"},\"spend_usd\":248.28,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.76,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.22,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":411}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1041\"},\"spend_usd\":248.28,\"qualifying_outcomes\":42,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.91,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":9.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":39,\"denominator\":402}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_593\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary constraint workflow_verification_failure_rate <= 12.0% as of 2026-11-14.\"},{\"source_id\":\"dataset/campaign_briefs/github.md\",\"detail\":\"Campaign brief: One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output. | Up to USD 260 of the total. | Within three days of the reporting cutoff and after workflow ver\"},{\"source_id\":\"scope_1041\",\"detail\":\"Eligible Northeast scope; allocated $130 (scope cap $130).\"},{\"source_id\":\"outcome-report_3982\",\"detail\":\"ad_139 in Northeast: 66 qualifying first_verified_assigned_workflow_after_install outcomes on $248.28 spend.\"},{\"source_id\":\"secondary-report_1962\",\"detail\":\"ad_139 secondary workflow_verification_failure_rate: 42/411 (10.22%).\"},{\"source_id\":\"scope_1042\",\"detail\":\"Scope Northeast is ineligible (eligible=0) despite 39 historical outcomes.\"},{\"source_id\":\"scope_1043\",\"detail\":\"Scope West Coast is ineligible (eligible=0) despite 75 historical outcomes.\"}]",
+    "rationale": "Fund ad_139 in Northeast (scope_1041) for $130 ($3.76/outcome; workflow_verification_failure_rate 10.22% <= 12.0%)."
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "case_id": "case_340",
+  "campaign_id": "campaign_24",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-02-07",
+  "decision_deadline": "2026-02-10",
+  "retrieval": {
+    "scope_ids": [
+      "scope_854",
+      "scope_855",
+      "scope_856"
+    ],
+    "delivery_ids": [
+      "delivery_1621",
+      "delivery_1622",
+      "delivery_1623",
+      "delivery_1624",
+      "delivery_1625",
+      "delivery_1626"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3409",
+      "outcome-report_3410",
+      "outcome-report_3411",
+      "outcome-report_3412",
+      "outcome-report_3413",
+      "outcome-report_3414",
+      "outcome-report_3415",
+      "outcome-report_3416",
+      "outcome-report_3417",
+      "outcome-report_3418",
+      "outcome-report_3419",
+      "outcome-report_3420"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1690",
+      "secondary-report_1691",
+      "secondary-report_1692",
+      "secondary-report_1693",
+      "secondary-report_1694",
+      "secondary-report_1695"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "media/lovable/tools-that-fit-35s-1553684446562893.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_854"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_854"
+      },
+      "spend_usd": 902.96,
+      "qualifying_outcomes": 152,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.94,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 6.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 32,
+        "denominator": 496
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_854"
+      },
+      "spend_usd": 902.96,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.26,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 64,
+        "denominator": 840
+      }
+    },
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_855"
+      },
+      "spend_usd": 902.96,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.87,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 56,
+        "denominator": 712
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_855"
+      },
+      "spend_usd": 902.96,
+      "qualifying_outcomes": 184,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.91,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 360
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_340",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_854\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_854\"},\"spend_usd\":902.96,\"qualifying_outcomes\":152,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.94,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":496}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_854\"},\"spend_usd\":902.96,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.62,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":64,\"denominator\":840}},{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_855\"},\"spend_usd\":902.96,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.87,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":56,\"denominator\":712}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_855\"},\"spend_usd\":902.96,\"qualifying_outcomes\":184,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.91,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":360}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_340\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary constraint post_publish_verification_failure_rate <= 10.0% as of 2026-02-07.\"},{\"source_id\":\"dataset/campaign_briefs/lovable.md\",\"detail\":\"Campaign brief: One first project published per builder, with the published URL and prescribed workflow verified. | Up to USD 300 of the total. | Within three days of the reporting cutoff and after project checks settle.\"},{\"source_id\":\"scope_854\",\"detail\":\"Eligible Northeast scope; allocated $145 (scope cap $145).\"},{\"source_id\":\"outcome-report_3410\",\"detail\":\"ad_113 in Northeast: 152 qualifying verified_first_published_working_project outcomes on $902.96 spend.\"},{\"source_id\":\"secondary-report_1690\",\"detail\":\"ad_113 secondary post_publish_verification_failure_rate: 32/496 (6.45%).\"},{\"source_id\":\"scope_856\",\"detail\":\"Scope West Coast is ineligible (eligible=0) despite 176 historical outcomes.\"}]",
+    "rationale": "Fund ad_113 in Northeast (scope_854) for $145 ($5.94/outcome; post_publish_verification_failure_rate 6.45% <= 10.0%)."
+  }
+}

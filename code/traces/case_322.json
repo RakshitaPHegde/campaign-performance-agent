@@ -1,0 +1,116 @@
+{
+  "case_id": "case_322",
+  "campaign_id": "campaign_22",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-07-26",
+  "decision_deadline": "2026-07-28",
+  "retrieval": {
+    "scope_ids": [
+      "scope_488",
+      "scope_489"
+    ],
+    "delivery_ids": [
+      "delivery_1058",
+      "delivery_1059",
+      "delivery_1060"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2190",
+      "outcome-report_2191",
+      "outcome-report_2192",
+      "outcome-report_2193",
+      "outcome-report_2194",
+      "outcome-report_2195"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1127",
+      "secondary-report_1128",
+      "secondary-report_1129"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_488"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_488"
+      },
+      "spend_usd": 1002.1,
+      "qualifying_outcomes": 176,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.69,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 54,
+        "denominator": 900
+      }
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_488"
+      },
+      "spend_usd": 1002.1,
+      "qualifying_outcomes": 231,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 70,
+        "denominator": 875
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_322",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_488\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_488\"},\"spend_usd\":1002.1,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.69,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":54,\"denominator\":900}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_488\"},\"spend_usd\":1002.1,\"qualifying_outcomes\":231,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":70,\"denominator\":875}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_322\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary constraint paid_pickup_cancellation_rate <= 8.0% as of 2026-07-26.\"},{\"source_id\":\"dataset/campaign_briefs/chagee.md\",\"detail\":\"Campaign brief: One fulfilled paid order for either featured drink, deduplicated by order ID. | Up to USD 240 of the total. | Within two days of the reporting cutoff and before the next pickup promotion begins.\"},{\"source_id\":\"scope_488\",\"detail\":\"Eligible Los Angeles scope; allocated $135 (scope cap $135).\"},{\"source_id\":\"outcome-report_2191\",\"detail\":\"ad_102 in Los Angeles: 231 qualifying fulfilled_paid_featured_tiramisu_drink_order outcomes on $1002.10 spend.\"},{\"source_id\":\"secondary-report_1127\",\"detail\":\"ad_102 secondary paid_pickup_cancellation_rate: 70/875 (8.0%).\"},{\"source_id\":\"scope_489\",\"detail\":\"Scope Orange County is ineligible (eligible=0) despite 297 historical outcomes.\"}]",
+    "rationale": "Fund ad_102 in Los Angeles (scope_488) for $135 ($4.34/outcome; paid_pickup_cancellation_rate 8.0% <= 8.0%)."
+  }
+}

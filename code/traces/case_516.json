@@ -1,0 +1,118 @@
+{
+  "case_id": "case_516",
+  "campaign_id": "campaign_02",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-12-18",
+  "decision_deadline": "2026-12-21",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1325",
+      "scope_1326"
+    ],
+    "delivery_ids": [
+      "delivery_2298",
+      "delivery_2299",
+      "delivery_2300"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4826",
+      "outcome-report_4827",
+      "outcome-report_4828",
+      "outcome-report_4829",
+      "outcome-report_4830",
+      "outcome-report_4831"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2317",
+      "secondary-report_2318",
+      "secondary-report_2319"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+      "media/target/airpods-max-product-still-1136690552479592.jpg",
+      "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "media/target/apple-holiday-assortment-1332346628909092.jpg",
+      "media/target/apple-watch-series-12-1413050974101019.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1325"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_1325"
+      },
+      "spend_usd": 721.8,
+      "qualifying_outcomes": 170,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 170.0,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 4.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 20,
+        "denominator": 480
+      }
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_1325"
+      },
+      "spend_usd": 721.8,
+      "qualifying_outcomes": 170,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 170.0,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 2.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 15,
+        "denominator": 510
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_516",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1325\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1325\"},\"spend_usd\":721.8,\"qualifying_outcomes\":170,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":170.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":480}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1325\"},\"spend_usd\":721.8,\"qualifying_outcomes\":170,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":170.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":15,\"denominator\":510}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"placement-cleared creative & CTA\",\"reference\":\"CTA 'Shop Now'; copy: Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Ta; asset: media/target/apple-watch-series-12-1413050974101019.jpg (image asset 338x600)\",\"proposed_change\":\"Keep ad_09 compliant with placement specification: the shipped creative to use AirPods Max 2 creative\",\"reason\":\"Required by active placement clearance and aligned with campaign goal (One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.).\",\"source_id\":\"ad_09\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_516\",\"detail\":\"Budget $125, objective max_confirmed_outcomes, secondary constraint late_gift_fulfillment_rate <= 6.0% as of 2026-12-18.\"},{\"source_id\":\"dataset/campaign_briefs/target.md\",\"detail\":\"Campaign brief: One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles. | Up to USD 320 of the total. | Within\"},{\"source_id\":\"scope_1325\",\"detail\":\"Eligible Twin Cities scope; allocated $125 (scope cap $125).\"},{\"source_id\":\"outcome-report_4827\",\"detail\":\"ad_09 in Twin Cities: 170 qualifying net_fulfilled_featured_apple_unit outcomes on $721.80 spend.\"},{\"source_id\":\"secondary-report_2317\",\"detail\":\"ad_09 secondary late_gift_fulfillment_rate: 20/480 (4.17%).\"},{\"source_id\":\"scope_1326\",\"detail\":\"Scope Chicago is ineligible (eligible=0) despite 230 historical outcomes.\"}]",
+    "rationale": "Fund ad_09 in Twin Cities (scope_1325) for $125 (170 qualifying outcomes; late_gift_fulfillment_rate 4.17% <= 6.0%)."
+  }
+}

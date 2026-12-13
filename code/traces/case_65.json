@@ -1,0 +1,112 @@
+{
+  "case_id": "case_65",
+  "campaign_id": "campaign_13",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-04-09",
+  "decision_deadline": "2026-04-12",
+  "retrieval": {
+    "scope_ids": [
+      "scope_347",
+      "scope_348"
+    ],
+    "delivery_ids": [
+      "delivery_840",
+      "delivery_841",
+      "delivery_842"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1685",
+      "outcome-report_1686",
+      "outcome-report_1687",
+      "outcome-report_1688",
+      "outcome-report_1690",
+      "outcome-report_1691"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_909",
+      "secondary-report_910",
+      "secondary-report_911"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": []
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_347"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_347"
+      },
+      "spend_usd": 300.72,
+      "qualifying_outcomes": 69,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.36,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 27,
+        "denominator": 288
+      }
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_347"
+      },
+      "spend_usd": 300.72,
+      "qualifying_outcomes": 51,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.9,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.3,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 258
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_65",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_347\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_347\"},\"spend_usd\":300.72,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":27,\"denominator\":288}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_347\"},\"spend_usd\":300.72,\"qualifying_outcomes\":51,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.3,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":258}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_65\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary constraint two_channel_publication_failure_rate <= 12.0% as of 2026-04-09.\"},{\"source_id\":\"dataset/campaign_briefs/fanout.md\",\"detail\":\"Campaign brief: One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once. | Up to USD 280 of the total. | Within three days of the reporting cutoff and after the schedule\"},{\"source_id\":\"scope_347\",\"detail\":\"Eligible US Eastern scope; allocated $135 (scope cap $135).\"},{\"source_id\":\"outcome-report_1686\",\"detail\":\"ad_58 in US Eastern: 69 qualifying first_confirmed_two_channel_cross_post outcomes on $300.72 spend.\"},{\"source_id\":\"secondary-report_909\",\"detail\":\"ad_58 secondary two_channel_publication_failure_rate: 27/288 (9.38%).\"},{\"source_id\":\"scope_348\",\"detail\":\"Scope Sydney is ineligible (eligible=0) despite 84 historical outcomes.\"}]",
+    "rationale": "Fund ad_58 in US Eastern (scope_347) for $135 ($4.36/outcome; two_channel_publication_failure_rate 9.38% <= 12.0%)."
+  }
+}

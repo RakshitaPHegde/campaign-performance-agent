@@ -1,0 +1,113 @@
+{
+  "case_id": "case_36",
+  "campaign_id": "campaign_02",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-12-16",
+  "decision_deadline": "2026-12-19",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1379"
+    ],
+    "delivery_ids": [
+      "delivery_2372",
+      "delivery_2373"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4979",
+      "outcome-report_4980",
+      "outcome-report_4981",
+      "outcome-report_4982"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2383",
+      "secondary-report_2384"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+      "media/target/airpods-max-product-still-1136690552479592.jpg",
+      "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "media/target/apple-holiday-assortment-1332346628909092.jpg",
+      "media/target/apple-watch-series-12-1413050974101019.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_1379"
+      },
+      "spend_usd": 1340.64,
+      "qualifying_outcomes": 280,
+      "primary": {
+        "name": "net_value",
+        "value": 4819.36,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 3.61,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 42,
+        "denominator": 1162
+      }
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_1379"
+      },
+      "spend_usd": 1340.64,
+      "qualifying_outcomes": 224,
+      "primary": {
+        "name": "net_value",
+        "value": 4259.36,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 3.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 28,
+        "denominator": 728
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_36",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1379\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1379\"},\"spend_usd\":1340.64,\"qualifying_outcomes\":280,\"primary\":{\"name\":\"net_value\",\"value\":4819.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":1162}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1379\"},\"spend_usd\":1340.64,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"net_value\",\"value\":4259.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":728}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_36\",\"detail\":\"Budget $125, objective net_value, secondary constraint late_gift_fulfillment_rate <= 6.0% as of 2026-12-16.\"},{\"source_id\":\"dataset/campaign_briefs/target.md\",\"detail\":\"Campaign brief: One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles. | Up to USD 320 of the total. | Within\"},{\"source_id\":\"scope_1379\",\"detail\":\"Eligible Twin Cities scope; allocated $125 (scope cap $125).\"},{\"source_id\":\"outcome-report_4980\",\"detail\":\"ad_09 in Twin Cities: 280 qualifying net_fulfilled_featured_apple_unit outcomes on $1340.64 spend.\"},{\"source_id\":\"secondary-report_2383\",\"detail\":\"ad_09 secondary late_gift_fulfillment_rate: 42/1162 (3.61%).\"}]",
+    "rationale": "Fund ad_09 in Twin Cities (scope_1379) for $125 (net value $4819.36; late_gift_fulfillment_rate 3.61% <= 6.0%)."
+  }
+}

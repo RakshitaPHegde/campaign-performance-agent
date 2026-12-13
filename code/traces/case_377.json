@@ -1,0 +1,117 @@
+{
+  "case_id": "case_377",
+  "campaign_id": "campaign_03",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-06-06",
+  "decision_deadline": "2026-06-08",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1266",
+      "scope_1267"
+    ],
+    "delivery_ids": [
+      "delivery_2215",
+      "delivery_2216",
+      "delivery_2217"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4654",
+      "outcome-report_4655",
+      "outcome-report_4660",
+      "outcome-report_4656",
+      "outcome-report_4657",
+      "outcome-report_4658",
+      "outcome-report_4659"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2245",
+      "secondary-report_2246",
+      "secondary-report_2247"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+      "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_1266"
+      },
+      "spend_usd": 1414.72,
+      "qualifying_outcomes": 256,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.53,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 60,
+        "denominator": 780
+      }
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_1266"
+      },
+      "spend_usd": 1414.72,
+      "qualifying_outcomes": 320,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.42,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 39,
+        "denominator": 598
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_377",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1266\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1266\"},\"spend_usd\":1414.72,\"qualifying_outcomes\":256,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.53,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":60,\"denominator\":780}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1266\"},\"spend_usd\":1414.72,\"qualifying_outcomes\":320,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":39,\"denominator\":598}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"peer creative angle\",\"reference\":\"Dunkin’ (ad_17, CTA ''): Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\",\"proposed_change\":\"Test an approved client-eligible version of the Dunkin’ creative angle without bundling unapproved peer incentives or cross-campaign offers.\",\"reason\":\"Peer ad ad_17 cannot benchmark client returns/outcomes directly because offers, audiences, and measurement definitions differ, so any borrowed framing must be tested on the client's own cohort.\",\"source_id\":\"delivery_2218\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_377\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary constraint seven_day_uninstall_rate <= 10.0% as of 2026-06-06.\"},{\"source_id\":\"dataset/campaign_briefs/starbucks.md\",\"detail\":\"Campaign brief: A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the e\"},{\"source_id\":\"scope_1266\",\"detail\":\"Eligible Seattle scope; allocated $130 (scope cap $130).\"},{\"source_id\":\"outcome-report_4655\",\"detail\":\"ad_13 in Seattle: 320 qualifying first_fulfilled_attributed_app_order outcomes on $1414.72 spend.\"},{\"source_id\":\"secondary-report_2245\",\"detail\":\"ad_13 secondary seven_day_uninstall_rate: 39/598 (6.52%).\"},{\"source_id\":\"scope_1267\",\"detail\":\"Scope Boston is ineligible (eligible=0) despite 480 historical outcomes.\"},{\"source_id\":\"ad_17\",\"detail\":\"Peer creative from Dunkin’: CTA ''.\"},{\"source_id\":\"delivery_2218\",\"detail\":\"Peer delivery reference ($555.2 spend, 808 clicks / 37016 impressions).\"}]",
+    "rationale": "Fund ad_13 in Seattle (scope_1266) for $130 ($4.42/outcome; seven_day_uninstall_rate 6.52% <= 10.0%)."
+  }
+}

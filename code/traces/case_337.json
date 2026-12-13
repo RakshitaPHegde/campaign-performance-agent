@@ -1,0 +1,117 @@
+{
+  "case_id": "case_337",
+  "campaign_id": "campaign_05",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-02-21",
+  "decision_deadline": "2026-02-24",
+  "retrieval": {
+    "scope_ids": [
+      "scope_144",
+      "scope_145"
+    ],
+    "delivery_ids": [
+      "delivery_549",
+      "delivery_550",
+      "delivery_551"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1153",
+      "outcome-report_1154",
+      "outcome-report_1155",
+      "outcome-report_1156",
+      "outcome-report_1157",
+      "outcome-report_1158"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_639",
+      "secondary-report_640",
+      "secondary-report_641"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [
+      "ab-test_337"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "media/postman/api-platform-guide-908447204974668.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_149",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_149",
+      "scope": {
+        "scope_id": "scope_144"
+      },
+      "spend_usd": 525.42,
+      "qualifying_outcomes": 156,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.37,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.26,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 45,
+        "denominator": 620
+      }
+    },
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_144"
+      },
+      "spend_usd": 525.42,
+      "qualifying_outcomes": 72,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.3,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 470
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_337",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_149\",\"scope\":{\"scope_id\":\"scope_144\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_149\",\"scope\":{\"scope_id\":\"scope_144\"},\"spend_usd\":525.42,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.37,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.26,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":45,\"denominator\":620}},{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_144\"},\"spend_usd\":525.42,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":470}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_149\",\"element\":\"validated creative edit (Added an opening line to the existing ad copy)\",\"reference\":\"ab-test_337: Added an opening line to the existing ad copy\",\"proposed_change\":\"Adopt/keep the verified creative variation on ad_149 in eligible scopes where secondary limits pass.\",\"reason\":\"arm_01 (ad_24; delivery_549): $525.42 spend, 72 qualifying outcomes ($7.30/outcome), 35/470 (7.45% passed <= 8.0%); arm_02 (ad_149; delivery_550): $525.42 spend, 156 qualifying outcomes ($3.37/outcome), 45/620 (7.26% pas\",\"source_id\":\"ab-test_337\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_337\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Added an opening line to the existing ad copy\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_24; delivery_549): $525.42 spend, 72 qualifying outcomes ($7.30/outcome), 35/470 (7.45% passed <= 8.0%); arm_02 (ad_149; delivery_550): $525.42 spend, 156 qualifying outcomes ($3.37/outcome), 45/620 (7.26% passed <= 8.0%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_337\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary constraint failed_guide_delivery_rate <= 8.0% as of 2026-02-21.\"},{\"source_id\":\"dataset/campaign_briefs/postman.md\",\"detail\":\"Campaign brief: An eligible person clicks an assigned ad and completes a download of its intended guide within 48 hours. Confirm successful PDF delivery in the exercise’s download log. Count the first qualifying download per person acro\"},{\"source_id\":\"scope_144\",\"detail\":\"Eligible United States scope; allocated $140 (scope cap $140).\"},{\"source_id\":\"outcome-report_1156\",\"detail\":\"ad_149 in United States: 156 qualifying unique_confirmed_intended_guide_download outcomes on $525.42 spend.\"},{\"source_id\":\"secondary-report_640\",\"detail\":\"ad_149 secondary failed_guide_delivery_rate: 45/620 (7.26%).\"},{\"source_id\":\"scope_145\",\"detail\":\"Scope Canada is ineligible (eligible=0) despite 186 historical outcomes.\"},{\"source_id\":\"ab-test_337\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_149 in United States (scope_144) for $140 ($3.37/outcome; failed_guide_delivery_rate 7.26% <= 8.0%)."
+  }
+}

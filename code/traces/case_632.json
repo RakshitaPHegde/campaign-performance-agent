@@ -1,0 +1,119 @@
+{
+  "case_id": "case_632",
+  "campaign_id": "campaign_17",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-04-25",
+  "decision_deadline": "2026-04-29",
+  "retrieval": {
+    "scope_ids": [
+      "scope_194",
+      "scope_195"
+    ],
+    "delivery_ids": [
+      "delivery_625",
+      "delivery_626",
+      "delivery_627"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1306",
+      "outcome-report_1305",
+      "outcome-report_1308",
+      "outcome-report_1307",
+      "outcome-report_1310",
+      "outcome-report_1309"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_718",
+      "secondary-report_719",
+      "secondary-report_720"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [
+      "ab-test_632"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+      "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+      "media/renault/discover-kangoo-28046608111677272.jpg",
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_168",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_168",
+      "scope": {
+        "scope_id": "scope_194"
+      },
+      "spend_usd": 461.32,
+      "qualifying_outcomes": 104,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.44,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 17.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 72,
+        "denominator": 420
+      }
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_194"
+      },
+      "spend_usd": 461.32,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.61,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 16.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 63,
+        "denominator": 378
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_632",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"spend_usd\":461.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":17.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":72,\"denominator\":420}},{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_194\"},\"spend_usd\":461.32,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":63,\"denominator\":378}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_168\",\"element\":\"validated creative edit (Added an opening line to the existing ad copy)\",\"reference\":\"ab-test_632: Added an opening line to the existing ad copy\",\"proposed_change\":\"Adopt/keep the verified creative variation on ad_168 in eligible scopes where secondary limits pass.\",\"reason\":\"arm_01 (ad_75; delivery_625): $461.32 spend, 48 qualifying outcomes ($9.61/outcome), 63/378 (16.67% passed <= 18.0%); arm_02 (ad_168; delivery_626): $461.32 spend, 104 qualifying outcomes ($4.44/outcome), 72/420 (17.14% \",\"source_id\":\"ab-test_632\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_632\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Added an opening line to the existing ad copy\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_75; delivery_625): $461.32 spend, 48 qualifying outcomes ($9.61/outcome), 63/378 (16.67% passed <= 18.0%); arm_02 (ad_168; delivery_626): $461.32 spend, 104 qualifying outcomes ($4.44/outcome), 72/420 (17.14% passed <= 18.0%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_632\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary constraint dealer_no_show_rate <= 18.0% as of 2026-04-25.\"},{\"source_id\":\"dataset/campaign_briefs/renault.md\",\"detail\":\"Campaign brief: One attended test drive in the featured trim per eligible business. | Up to USD 420 of the total. | Within four days of the reporting cutoff and before the next dealer appointment release.\"},{\"source_id\":\"scope_194\",\"detail\":\"Eligible Greater London scope; allocated $155 (scope cap $155).\"},{\"source_id\":\"outcome-report_1308\",\"detail\":\"ad_168 in Greater London: 104 qualifying attended_eligible_kangoo_e_tech_test_drive outcomes on $461.32 spend.\"},{\"source_id\":\"secondary-report_719\",\"detail\":\"ad_168 secondary dealer_no_show_rate: 72/420 (17.14%).\"},{\"source_id\":\"scope_195\",\"detail\":\"Scope West Midlands is ineligible (eligible=0) despite 124 historical outcomes.\"},{\"source_id\":\"ab-test_632\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_168 in Greater London (scope_194) for $155 ($4.44/outcome; dealer_no_show_rate 17.14% <= 18.0%)."
+  }
+}

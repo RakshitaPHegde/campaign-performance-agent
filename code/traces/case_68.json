@@ -1,0 +1,117 @@
+{
+  "case_id": "case_68",
+  "campaign_id": "campaign_20",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-09-27",
+  "decision_deadline": "2026-09-30",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1092",
+      "scope_1093"
+    ],
+    "delivery_ids": [
+      "delivery_1974",
+      "delivery_1975",
+      "delivery_1976"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4147",
+      "outcome-report_4153",
+      "outcome-report_4148",
+      "outcome-report_4149",
+      "outcome-report_4150",
+      "outcome-report_4151",
+      "outcome-report_4152"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2041",
+      "secondary-report_2042",
+      "secondary-report_2043"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "media/nike/air-monarch-work-3422506447952881.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_1092"
+      },
+      "spend_usd": 885.82,
+      "qualifying_outcomes": 195,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.54,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 26,
+        "denominator": 416
+      }
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_1092"
+      },
+      "spend_usd": 885.82,
+      "qualifying_outcomes": 143,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 60,
+        "denominator": 816
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_68",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1092\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1092\"},\"spend_usd\":885.82,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":26,\"denominator\":416}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_1092\"},\"spend_usd\":885.82,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":60,\"denominator\":816}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_92\",\"element\":\"peer creative angle\",\"reference\":\"New Balance (ad_95, CTA 'Get Directions'): Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.\",\"proposed_change\":\"Test an approved client-eligible version of the New Balance creative angle without bundling unapproved peer incentives or cross-campaign offers.\",\"reason\":\"Peer ad ad_95 cannot benchmark client returns/outcomes directly because offers, audiences, and measurement definitions differ, so any borrowed framing must be tested on the client's own cohort.\",\"source_id\":\"delivery_1977\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_68\",\"detail\":\"Budget $125, objective cost_per_outcome, secondary constraint eligible_air_monarch_iv_return_rate <= 10.0% as of 2026-09-27.\"},{\"source_id\":\"dataset/campaign_briefs/nike.md\",\"detail\":\"Campaign brief: One Air Monarch IV order paid, fulfilled and retained after the exercise return window. | Up to USD 270 of the total. | Within three days of the reporting cutoff, using settled returns from the comparison cohort.\"},{\"source_id\":\"scope_1092\",\"detail\":\"Eligible California scope; allocated $125 (scope cap $125).\"},{\"source_id\":\"outcome-report_4148\",\"detail\":\"ad_92 in California: 195 qualifying retained_eligible_air_monarch_iv_order outcomes on $885.82 spend.\"},{\"source_id\":\"secondary-report_2041\",\"detail\":\"ad_92 secondary eligible_air_monarch_iv_return_rate: 26/416 (6.25%).\"},{\"source_id\":\"scope_1093\",\"detail\":\"Scope New York is ineligible (eligible=0) despite 325 historical outcomes.\"},{\"source_id\":\"ad_95\",\"detail\":\"Peer creative from New Balance: CTA 'Get Directions'.\"},{\"source_id\":\"delivery_1977\",\"detail\":\"Peer delivery reference ($603.54 spend, 972 clicks / 42723 impressions).\"}]",
+    "rationale": "Fund ad_92 in California (scope_1092) for $125 ($4.54/outcome; eligible_air_monarch_iv_return_rate 6.25% <= 10.0%)."
+  }
+}

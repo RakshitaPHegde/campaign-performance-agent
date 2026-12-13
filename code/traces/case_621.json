@@ -1,0 +1,114 @@
+{
+  "case_id": "case_621",
+  "campaign_id": "campaign_19",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-11-17",
+  "decision_deadline": "2026-11-20",
+  "retrieval": {
+    "scope_ids": [
+      "scope_648"
+    ],
+    "delivery_ids": [
+      "delivery_1302",
+      "delivery_1303"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2739",
+      "outcome-report_2743",
+      "outcome-report_2740",
+      "outcome-report_2741"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1371",
+      "secondary-report_1372"
+    ],
+    "active_limit_ids": [
+      "ad-limit_128"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "media/meesho/first-order-offer-953573607005202.jpg",
+      "media/meesho/returning-shopper-offer-1452758810354364.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_648"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_648"
+      },
+      "spend_usd": 98.05,
+      "qualifying_outcomes": 22,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.46,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 8,
+        "denominator": 113
+      }
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_648"
+      },
+      "spend_usd": 98.05,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.54,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 8.22,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 6,
+        "denominator": 73
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_621",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_648\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_648\"},\"spend_usd\":98.05,\"qualifying_outcomes\":22,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":8,\"denominator\":113}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_648\"},\"spend_usd\":98.05,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":8.22,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":6,\"denominator\":73}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_621\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary constraint first_order_delivery_failure_rate <= 10.0% as of 2026-11-17.\"},{\"source_id\":\"dataset/campaign_briefs/flipkart.md\",\"detail\":\"Campaign brief: The first paid, delivered eligible app order after an attributed ad click. | Up to USD 330 of the total. | Within three days of the reporting cutoff and before the app offer changes.\"},{\"source_id\":\"scope_648\",\"detail\":\"Eligible Hyderabad scope; allocated $120 (scope cap $120).\"},{\"source_id\":\"outcome-report_2743\",\"detail\":\"ad_85 in Hyderabad: 22 qualifying first_paid_delivered_eligible_app_order outcomes on $98.05 spend.\"},{\"source_id\":\"secondary-report_1371\",\"detail\":\"ad_85 secondary first_order_delivery_failure_rate: 8/113 (7.08%).\"}]",
+    "rationale": "Fund ad_85 in Hyderabad (scope_648) for $120 ($4.46/outcome; first_order_delivery_failure_rate 7.08% <= 10.0%)."
+  }
+}

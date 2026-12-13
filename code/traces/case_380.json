@@ -1,0 +1,119 @@
+{
+  "case_id": "case_380",
+  "campaign_id": "campaign_04",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-12-11",
+  "decision_deadline": "2026-12-13",
+  "retrieval": {
+    "scope_ids": [
+      "scope_521",
+      "scope_522"
+    ],
+    "delivery_ids": [
+      "delivery_1107",
+      "delivery_1108",
+      "delivery_1109"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2306",
+      "outcome-report_2302",
+      "outcome-report_2305",
+      "outcome-report_2304",
+      "outcome-report_2308",
+      "outcome-report_2307"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2513",
+      "secondary-report_1176",
+      "secondary-report_2514",
+      "secondary-report_1177",
+      "secondary-report_1178"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "media/lindt/christmas-gifts-delivered-1155160400293009.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_521"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_521"
+      },
+      "spend_usd": 538.79,
+      "qualifying_outcomes": 56,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "approved_poster_share_of_qr_entries",
+        "value": 88.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 85.0,
+        "meets_limit": true,
+        "numerator": 106,
+        "denominator": 120
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_521"
+      },
+      "spend_usd": 538.79,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.41,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "approved_poster_share_of_qr_entries",
+        "value": 81.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 85.0,
+        "meets_limit": false,
+        "numerator": 98,
+        "denominator": 120
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_380",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_521\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_521\"},\"spend_usd\":538.79,\"qualifying_outcomes\":56,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"value\":88.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":85.0,\"meets_limit\":true,\"numerator\":106,\"denominator\":120}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_521\"},\"spend_usd\":538.79,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"value\":81.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":85.0,\"meets_limit\":false,\"numerator\":98,\"denominator\":120}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_380\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary constraint approved_poster_share_of_qr_entries >= 85.0% as of 2026-12-11.\"},{\"source_id\":\"dataset/campaign_briefs/cadbury.md\",\"detail\":\"Campaign brief: One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once. | Up to USD 320 of the total. | Within 48 hours of the reporting cutoff and b\"},{\"source_id\":\"scope_521\",\"detail\":\"Eligible Greater London scope; allocated $135 (scope cap $135).\"},{\"source_id\":\"outcome-report_2306\",\"detail\":\"ad_21 in Greater London: 56 qualifying confirmed_eligible_gift_claim outcomes on $538.79 spend.\"},{\"source_id\":\"secondary-report_2513\",\"detail\":\"ad_21 secondary approved_poster_share_of_qr_entries: 106/120 (88.33%).\"},{\"source_id\":\"secondary-report_2514\",\"detail\":\"ad_23 in Greater London failed secondary limit at 98/120 (81.67%).\"},{\"source_id\":\"scope_522\",\"detail\":\"Scope Dublin is ineligible (eligible=0) despite 161 historical outcomes.\"}]",
+    "rationale": "Fund ad_21 in Greater London (scope_521) for $135 ($9.62/outcome; approved_poster_share_of_qr_entries 88.33% >= 85.0%). Excluded limit failures: ad_23 (Greater London) missed limit at 81.67%."
+  }
+}

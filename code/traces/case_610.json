@@ -1,0 +1,115 @@
+{
+  "case_id": "case_610",
+  "campaign_id": "campaign_26",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-06-19",
+  "decision_deadline": "2026-06-22",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1369",
+      "scope_1370"
+    ],
+    "delivery_ids": [
+      "delivery_2357",
+      "delivery_2358",
+      "delivery_2359"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4949",
+      "outcome-report_4950",
+      "outcome-report_4951",
+      "outcome-report_4952",
+      "outcome-report_4953",
+      "outcome-report_4954"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2368",
+      "secondary-report_2369",
+      "secondary-report_2370"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+      "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1369"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_1369"
+      },
+      "spend_usd": 518.72,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "net_value",
+        "value": 4185.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 360
+      }
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_1369"
+      },
+      "spend_usd": 518.72,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "net_value",
+        "value": 4185.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 4.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 248
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_610",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1369\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1369\"},\"spend_usd\":518.72,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"net_value\",\"value\":4185.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":360}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1369\"},\"spend_usd\":518.72,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"net_value\",\"value\":4185.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":248}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_123\",\"element\":\"placement-cleared creative & CTA\",\"reference\":\"CTA 'Shop Now'; copy: Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.; asset: media/bose/coastal-sport-open-earbuds-2400310990780695.jpg (image asset 480x600)\",\"proposed_change\":\"Keep ad_123 compliant with placement specification: the shipped creative to use Coastal Collection open-ear earbuds still\",\"reason\":\"Required by active placement clearance and aligned with campaign goal (A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.).\",\"source_id\":\"ad_123\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_610\",\"detail\":\"Budget $155, objective net_value, secondary constraint coastal_collection_return_rate <= 8.0% as of 2026-06-19.\"},{\"source_id\":\"dataset/campaign_briefs/bose.md\",\"detail\":\"Campaign brief: A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for. | Up to USD 340 of the total. | Within three days of the reporting cutoff and before the next stock allocation.\"},{\"source_id\":\"scope_1369\",\"detail\":\"Eligible New York scope; allocated $155 (scope cap $155).\"},{\"source_id\":\"outcome-report_4950\",\"detail\":\"ad_123 in New York: 112 qualifying retained_eligible_coastal_collection_order outcomes on $518.72 spend.\"},{\"source_id\":\"secondary-report_2368\",\"detail\":\"ad_123 secondary coastal_collection_return_rate: 18/360 (5.0%).\"},{\"source_id\":\"scope_1370\",\"detail\":\"Scope Massachusetts is ineligible (eligible=0) despite 160 historical outcomes.\"}]",
+    "rationale": "Fund ad_123 in New York (scope_1369) for $155 (net value $4185.28; coastal_collection_return_rate 5.0% <= 8.0%)."
+  }
+}

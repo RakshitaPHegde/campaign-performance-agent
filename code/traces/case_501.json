@@ -1,0 +1,117 @@
+{
+  "case_id": "case_501",
+  "campaign_id": "campaign_14",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-09-18",
+  "decision_deadline": "2026-09-20",
+  "retrieval": {
+    "scope_ids": [
+      "scope_181",
+      "scope_182"
+    ],
+    "delivery_ids": [
+      "delivery_605",
+      "delivery_606",
+      "delivery_607"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1265",
+      "outcome-report_1266",
+      "outcome-report_1267",
+      "outcome-report_1268",
+      "outcome-report_1269",
+      "outcome-report_1270"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_697",
+      "secondary-report_698",
+      "secondary-report_699"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [
+      "ab-test_501"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "media/draftkings/football-season-app-1321092556798997.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_181"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_164",
+      "scope": {
+        "scope_id": "scope_181"
+      },
+      "spend_usd": 516.84,
+      "qualifying_outcomes": 162,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 3.74,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 321
+      }
+    },
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_181"
+      },
+      "spend_usd": 516.84,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.63,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 3.66,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 328
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_501",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_164\",\"scope\":{\"scope_id\":\"scope_181\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_164\",\"scope\":{\"scope_id\":\"scope_181\"},\"spend_usd\":516.84,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":3.74,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":321}},{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_181\"},\"spend_usd\":516.84,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.63,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":3.66,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":328}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_164\",\"element\":\"validated creative edit (Added an opening line to the existing ad copy)\",\"reference\":\"ab-test_501: Added an opening line to the existing ad copy\",\"proposed_change\":\"Adopt/keep the verified creative variation on ad_164 in eligible scopes where secondary limits pass.\",\"reason\":\"arm_01 (ad_63; delivery_605): $516.84 spend, 78 qualifying outcomes ($6.63/outcome), 12/328 (3.66% passed <= 5.0%); arm_02 (ad_164; delivery_606): $516.84 spend, 162 qualifying outcomes ($3.19/outcome), 12/321 (3.74% pas\",\"source_id\":\"ab-test_501\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_501\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Added an opening line to the existing ad copy\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_63; delivery_605): $516.84 spend, 78 qualifying outcomes ($6.63/outcome), 12/328 (3.66% passed <= 5.0%); arm_02 (ad_164; delivery_606): $516.84 spend, 162 qualifying outcomes ($3.19/outcome), 12/321 (3.74% passed <= 5.0%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_501\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary constraint install_eligibility_rejection_rate <= 5.0% as of 2026-09-18.\"},{\"source_id\":\"dataset/campaign_briefs/draftkings.md\",\"detail\":\"Campaign brief: One attributed first app open after an eligible new install. | Up to USD 300 of the total. | Within two days of the reporting cutoff and before the designated game window.\"},{\"source_id\":\"scope_181\",\"detail\":\"Eligible designated area A scope; allocated $140 (scope cap $140).\"},{\"source_id\":\"outcome-report_1268\",\"detail\":\"ad_164 in designated area A: 162 qualifying eligible_attributed_first_app_open outcomes on $516.84 spend.\"},{\"source_id\":\"secondary-report_698\",\"detail\":\"ad_164 secondary install_eligibility_rejection_rate: 12/321 (3.74%).\"},{\"source_id\":\"scope_182\",\"detail\":\"Scope designated area B is ineligible (eligible=0) despite 192 historical outcomes.\"},{\"source_id\":\"ab-test_501\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_164 in designated area A (scope_181) for $140 ($3.19/outcome; install_eligibility_rejection_rate 3.74% <= 5.0%)."
+  }
+}

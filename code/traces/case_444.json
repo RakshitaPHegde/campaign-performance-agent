@@ -1,0 +1,153 @@
+{
+  "case_id": "case_444",
+  "campaign_id": "campaign_19",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-11-18",
+  "decision_deadline": "2026-11-21",
+  "retrieval": {
+    "scope_ids": [
+      "scope_925",
+      "scope_926"
+    ],
+    "delivery_ids": [
+      "delivery_1727",
+      "delivery_1728",
+      "delivery_1729"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3629",
+      "outcome-report_3630",
+      "outcome-report_3635",
+      "outcome-report_3631",
+      "outcome-report_3632",
+      "outcome-report_3633",
+      "outcome-report_3634"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1796",
+      "secondary-report_1797",
+      "secondary-report_1798"
+    ],
+    "active_limit_ids": [
+      "ad-limit_351",
+      "ad-limit_350"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "media/meesho/first-order-offer-953573607005202.jpg",
+      "media/meesho/returning-shopper-offer-1452758810354364.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_925"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_926"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_925"
+      },
+      "spend_usd": 562.73,
+      "qualifying_outcomes": 147,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.65,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 91,
+        "denominator": 1190
+      }
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_925"
+      },
+      "spend_usd": 562.73,
+      "qualifying_outcomes": 105,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.36,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 54,
+        "denominator": 756
+      }
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_926"
+      },
+      "spend_usd": 597.94,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 42,
+        "denominator": 567
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_444",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_925\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_926\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_925\"},\"spend_usd\":562.73,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.65,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":91,\"denominator\":1190}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_925\"},\"spend_usd\":562.73,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":54,\"denominator\":756}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_926\"},\"spend_usd\":597.94,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":567}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_444\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary constraint first_order_delivery_failure_rate <= 10.0% as of 2026-11-18.\"},{\"source_id\":\"dataset/campaign_briefs/flipkart.md\",\"detail\":\"Campaign brief: The first paid, delivered eligible app order after an attributed ad click. | Up to USD 330 of the total. | Within three days of the reporting cutoff and before the app offer changes.\"},{\"source_id\":\"scope_925\",\"detail\":\"Eligible Hyderabad scope; allocated $60 (scope cap $60).\"},{\"source_id\":\"outcome-report_3632\",\"detail\":\"ad_85 in Hyderabad: 147 qualifying first_paid_delivered_eligible_app_order outcomes on $562.73 spend.\"},{\"source_id\":\"secondary-report_1797\",\"detail\":\"ad_85 secondary first_order_delivery_failure_rate: 91/1190 (7.65%).\"},{\"source_id\":\"ad-limit_351\",\"detail\":\"Placement approval for this variant and segment.\"},{\"source_id\":\"scope_926\",\"detail\":\"Eligible Pune scope; allocated $35 (scope cap $35).\"},{\"source_id\":\"outcome-report_3634\",\"detail\":\"ad_86 in Pune: 84 qualifying first_paid_delivered_eligible_app_order outcomes on $597.94 spend.\"},{\"source_id\":\"secondary-report_1798\",\"detail\":\"ad_86 secondary first_order_delivery_failure_rate: 42/567 (7.41%).\"},{\"source_id\":\"ad-limit_350\",\"detail\":\"Active placement creative spec (ad_86): Placement approval for this variant and segment.\"}]",
+    "rationale": "Fund ad_85 in Hyderabad (scope_925) for $60 ($3.83/outcome; first_order_delivery_failure_rate 7.65% <= 10.0%); Fund ad_86 in Pune (scope_926) for $35 ($7.12/outcome; first_order_delivery_failure_rate 7.41% <= 10.0%). Leave $25 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

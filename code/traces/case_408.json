@@ -1,0 +1,115 @@
+{
+  "case_id": "case_408",
+  "campaign_id": "campaign_24",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-02-08",
+  "decision_deadline": "2026-02-11",
+  "retrieval": {
+    "scope_ids": [
+      "scope_536",
+      "scope_537"
+    ],
+    "delivery_ids": [
+      "delivery_1130",
+      "delivery_1131",
+      "delivery_1132"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2355",
+      "outcome-report_2356",
+      "outcome-report_2357",
+      "outcome-report_2358",
+      "outcome-report_2359",
+      "outcome-report_2360"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1199",
+      "secondary-report_1200",
+      "secondary-report_1201"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "media/lovable/tools-that-fit-35s-1553684446562893.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_536"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_536"
+      },
+      "spend_usd": 518.4,
+      "qualifying_outcomes": 114,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 11.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": false,
+        "numerator": 66,
+        "denominator": 600
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_536"
+      },
+      "spend_usd": 518.4,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.17,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 40,
+        "denominator": 500
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_408",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_536\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_536\"},\"spend_usd\":518.4,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":11.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false,\"numerator\":66,\"denominator\":600}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_536\"},\"spend_usd\":518.4,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":500}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_408\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary constraint post_publish_verification_failure_rate <= 10.0% as of 2026-02-08.\"},{\"source_id\":\"dataset/campaign_briefs/lovable.md\",\"detail\":\"Campaign brief: One first project published per builder, with the published URL and prescribed workflow verified. | Up to USD 300 of the total. | Within three days of the reporting cutoff and after project checks settle.\"},{\"source_id\":\"scope_536\",\"detail\":\"Eligible Northeast scope; allocated $145.\"},{\"source_id\":\"outcome-report_2358\",\"detail\":\"ad_114 in Northeast: 84 qualifying verified_first_published_working_project outcomes on $518.40 spend.\"},{\"source_id\":\"secondary-report_1200\",\"detail\":\"ad_114 secondary post_publish_verification_failure_rate: 40/500 (8.0%).\"},{\"source_id\":\"secondary-report_1199\",\"detail\":\"ad_113 in Northeast failed secondary limit at 66/600 (11.0%).\"},{\"source_id\":\"scope_537\",\"detail\":\"Scope West Coast is ineligible (eligible=0) despite 150 historical outcomes.\"}]",
+    "rationale": "Fund ad_114 in Northeast (scope_536) for $145 ($6.17/outcome; post_publish_verification_failure_rate 8.0% <= 10.0%). Excluded limit failures: ad_113 (Northeast) missed limit at 11.0%."
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "case_id": "case_103",
+  "campaign_id": "campaign_12",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-01-15",
+  "decision_deadline": "2026-01-19",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1115",
+      "scope_1116"
+    ],
+    "delivery_ids": [
+      "delivery_2008",
+      "delivery_2009",
+      "delivery_2010"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4219",
+      "outcome-report_4218",
+      "outcome-report_4221",
+      "outcome-report_4220",
+      "outcome-report_4223",
+      "outcome-report_4222"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2071",
+      "secondary-report_2072",
+      "secondary-report_2073"
+    ],
+    "active_limit_ids": [
+      "ad-limit_647",
+      "ad-limit_644"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_1115"
+      },
+      "spend_usd": 315.6,
+      "qualifying_outcomes": 24,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 17.74,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true,
+        "numerator": 11,
+        "denominator": 62
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_1115"
+      },
+      "spend_usd": 315.6,
+      "qualifying_outcomes": 24,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 16.98,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 106
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_103",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1115\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1115\"},\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.74,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true,\"numerator\":11,\"denominator\":62}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1115\"},\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":16.98,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":106}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_54\",\"element\":\"opening creative sequence\",\"reference\":\"should remain in the artwork?\",\"proposed_change\":\"Create a single-variable variant of ad_54 testing the requested opening creative sequence change while keeping CTA ('Learn More'), audience, placement, and offer fixed. Respect placement rule: Cross-check this unit against the same placement sign-off. Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.\",\"reason\":\"Builds on verified winner ad_54 (1 delivery cohort(s)) within brief allowance (Up to USD 380 of the total.).\",\"source_id\":\"ad-limit_647\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_54\",\"Treatment: ad_54 with updated opening creative sequence\"],\"varied\":[\"opening creative sequence\"],\"held_fixed\":[\"Northeast audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and qualified_demo_no_show_rate remains <= 20.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_103\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary constraint qualified_demo_no_show_rate <= 20.0% as of 2026-01-15.\"},{\"source_id\":\"dataset/campaign_briefs/ramp.md\",\"detail\":\"Campaign brief: Count one attended demo per qualifying company for the featured workflow. | Up to USD 380 of the total. | Within four days of the reporting cutoff, once attendance records have settled.\"},{\"source_id\":\"scope_1115\",\"detail\":\"Eligible Northeast scope; allocated $130 (scope cap $130).\"},{\"source_id\":\"outcome-report_4219\",\"detail\":\"ad_54 in Northeast: 24 qualifying attended_qualified_token_spend_demo outcomes on $315.60 spend.\"},{\"source_id\":\"secondary-report_2071\",\"detail\":\"ad_54 secondary qualified_demo_no_show_rate: 11/62 (17.74%).\"},{\"source_id\":\"ad-limit_647\",\"detail\":\"Cross-check this unit against the same placement sign-off. Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.\"},{\"source_id\":\"ad-limit_644\",\"detail\":\"Active placement creative spec (ad_55): Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.\"},{\"source_id\":\"scope_1116\",\"detail\":\"Scope West Coast is ineligible (eligible=0) despite 42 historical outcomes.\"}]",
+    "rationale": "Fund ad_54 in Northeast (scope_1115) for $130 ($13.15/outcome; qualified_demo_no_show_rate 17.74% <= 20.0%)."
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "case_id": "case_437",
+  "campaign_id": "campaign_27",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-05-08",
+  "decision_deadline": "2026-05-12",
+  "retrieval": {
+    "scope_ids": [
+      "scope_237",
+      "scope_238"
+    ],
+    "delivery_ids": [
+      "delivery_690",
+      "delivery_691",
+      "delivery_692"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1435",
+      "outcome-report_1436",
+      "outcome-report_1437",
+      "outcome-report_1438",
+      "outcome-report_1439",
+      "outcome-report_1440"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_787",
+      "secondary-report_788",
+      "secondary-report_790"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [
+      "ab-test_437"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_237"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_237"
+      },
+      "spend_usd": 652.88,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 8.79,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 64,
+        "denominator": 728
+      }
+    },
+    {
+      "ad_variant_id": "ad_183",
+      "scope": {
+        "scope_id": "scope_237"
+      },
+      "spend_usd": 652.88,
+      "qualifying_outcomes": 184,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": null,
+        "denominator": 0
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_437",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_237\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_237\"},\"spend_usd\":652.88,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":8.79,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":64,\"denominator\":728}},{\"ad_variant_id\":\"ad_183\",\"scope\":{\"scope_id\":\"scope_237\"},\"spend_usd\":652.88,\"qualifying_outcomes\":184,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":null,\"denominator\":0}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_127\",\"element\":\"pending creative edit (Added an opening line to the existing ad copy)\",\"reference\":\"ab-test_437: Added an opening line to the existing ad copy\",\"proposed_change\":\"Hold off on rolling out the edited creative until the pending arm's outcome and secondary reports settle.\",\"reason\":\"arm_01 (ad_127; delivery_690): $652.88 spend, 112 qualifying outcomes ($5.83/outcome), 64/728 (8.79% passed <= 10.0%); arm_02 (ad_183; delivery_691): $652.88 spend, 184 qualifying outcomes ($3.55/outcome), secondary pend\",\"source_id\":\"ab-test_437\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_437\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Added an opening line to the existing ad copy\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_127; delivery_690): $652.88 spend, 112 qualifying outcomes ($5.83/outcome), 64/728 (8.79% passed <= 10.0%); arm_02 (ad_183; delivery_691): $652.88 spend, 184 qualifying outcomes ($3.55/outcome), secondary pending.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_127\",\"Treatment: ad_127 with updated pending creative edit (Added an opening line to the existing ad copy)\"],\"varied\":[\"pending creative edit (Added an opening line to the existing ad copy)\"],\"held_fixed\":[\"Northeast audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and featured_bar_substitution_rate remains <= 10.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_437\",\"detail\":\"Budget $160, objective cost_per_outcome, secondary constraint featured_bar_substitution_rate <= 10.0% as of 2026-05-08.\"},{\"source_id\":\"dataset/campaign_briefs/hersheys.md\",\"detail\":\"Campaign brief: Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions. | Up to USD 310 of the total. | Within four days of the reporting cutoff and before the next retailer promotion.\"},{\"source_id\":\"scope_237\",\"detail\":\"Eligible Northeast scope; allocated $160 (scope cap $160).\"},{\"source_id\":\"outcome-report_1436\",\"detail\":\"ad_127 in Northeast: 112 qualifying retained_order_with_featured_creme_bar outcomes on $652.88 spend.\"},{\"source_id\":\"secondary-report_787\",\"detail\":\"ad_127 secondary featured_bar_substitution_rate: 64/728 (8.79%).\"},{\"source_id\":\"secondary-report_788\",\"detail\":\"ad_183 in Northeast has pending secondary report (settles_on=2026-05-13).\"},{\"source_id\":\"scope_238\",\"detail\":\"Scope Midwest is ineligible (eligible=0) despite 224 historical outcomes.\"},{\"source_id\":\"ab-test_437\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_127 in Northeast (scope_237) for $160 ($5.83/outcome; featured_bar_substitution_rate 8.79% <= 10.0%). Pending reports excluded at cutoff: ad_183 (Northeast) settles 2026-05-13."
+  }
+}

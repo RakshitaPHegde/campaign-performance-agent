@@ -1,0 +1,150 @@
+{
+  "case_id": "case_631",
+  "campaign_id": "campaign_21",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-10-14",
+  "decision_deadline": "2026-10-18",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1451",
+      "scope_1452"
+    ],
+    "delivery_ids": [
+      "delivery_2465",
+      "delivery_2466",
+      "delivery_2467"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_5165",
+      "outcome-report_5166",
+      "outcome-report_5167",
+      "outcome-report_5168",
+      "outcome-report_5169",
+      "outcome-report_5170"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2476",
+      "secondary-report_2477",
+      "secondary-report_2478"
+    ],
+    "active_limit_ids": [
+      "ad-limit_622",
+      "ad-limit_623"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/puma/app-early-access-1829335934289583.jpg",
+      "media/puma/app-exclusive-drops-1080446293931056.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1451"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1452"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_1451"
+      },
+      "spend_usd": 642.6,
+      "qualifying_outcomes": 120,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.36,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 234
+      }
+    },
+    {
+      "ad_variant_id": "ad_99",
+      "scope": {
+        "scope_id": "scope_1451"
+      },
+      "spend_usd": 642.6,
+      "qualifying_outcomes": 168,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 15.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": false,
+        "numerator": 60,
+        "denominator": 400
+      }
+    },
+    {
+      "ad_variant_id": "ad_98",
+      "scope": {
+        "scope_id": "scope_1452"
+      },
+      "spend_usd": 642.6,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 444
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_631",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1451\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1452\"},\"allocation_usd\":50}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1451\"},\"spend_usd\":642.6,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":234}},{\"ad_variant_id\":\"ad_99\",\"scope\":{\"scope_id\":\"scope_1451\"},\"spend_usd\":642.6,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":15.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false,\"numerator\":60,\"denominator\":400}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1452\"},\"spend_usd\":642.6,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":444}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_97\",\"element\":\"creative cue / opening sequence\",\"reference\":\"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\",\"proposed_change\":\"Design a controlled two-arm test answering: 'does moving the first-order cue earlier reduce low-intent installs?' while holding all other elements fixed.\",\"reason\":\"Isolates the single creative change on top-performing ad_97 without confounding offer, CTA, or audience.\",\"source_id\":\"ad_97\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_97\",\"Treatment: ad_97 with updated creative cue / opening sequence\"],\"varied\":[\"creative cue / opening sequence\"],\"held_fixed\":[\"Colorado audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and seven_day_uninstall_rate remains <= 10.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_631\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary constraint seven_day_uninstall_rate <= 10.0% as of 2026-10-14.\"},{\"source_id\":\"dataset/campaign_briefs/puma.md\",\"detail\":\"Campaign brief: One paid, fulfilled first order after an attributed new installation. | Up to USD 370 of the total. | Within four days of the reporting cutoff and before the featured drop expires.\"},{\"source_id\":\"scope_1451\",\"detail\":\"Eligible Colorado scope; allocated $80.\"},{\"source_id\":\"outcome-report_5166\",\"detail\":\"ad_97 in Colorado: 120 qualifying fulfilled_first_app_order_from_new_install outcomes on $642.60 spend.\"},{\"source_id\":\"secondary-report_2476\",\"detail\":\"ad_97 secondary seven_day_uninstall_rate: 18/234 (7.69%).\"},{\"source_id\":\"ad-limit_622\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"scope_1452\",\"detail\":\"Eligible Texas scope; allocated $50 (scope cap $110).\"},{\"source_id\":\"outcome-report_5168\",\"detail\":\"ad_98 in Texas: 78 qualifying fulfilled_first_app_order_from_new_install outcomes on $642.60 spend.\"},{\"source_id\":\"secondary-report_2477\",\"detail\":\"ad_98 secondary seven_day_uninstall_rate: 30/444 (6.76%).\"},{\"source_id\":\"ad-limit_623\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"secondary-report_2478\",\"detail\":\"ad_99 in Colorado failed secondary limit at 60/400 (15.0%).\"}]",
+    "rationale": "Fund ad_97 in Colorado (scope_1451) for $80 ($5.36/outcome; seven_day_uninstall_rate 7.69% <= 10.0%); Fund ad_98 in Texas (scope_1452) for $50 ($8.24/outcome; seven_day_uninstall_rate 6.76% <= 10.0%). Excluded limit failures: ad_99 (Colorado) missed limit at 15.0%."
+  }
+}

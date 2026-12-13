@@ -1,0 +1,119 @@
+{
+  "case_id": "case_131",
+  "campaign_id": "campaign_02",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-12-20",
+  "decision_deadline": "2026-12-23",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1125",
+      "scope_1126"
+    ],
+    "delivery_ids": [
+      "delivery_2021",
+      "delivery_2022",
+      "delivery_2023"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4245",
+      "outcome-report_4246",
+      "outcome-report_4251",
+      "outcome-report_4247",
+      "outcome-report_4248",
+      "outcome-report_4249",
+      "outcome-report_4250"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2083",
+      "secondary-report_2084",
+      "secondary-report_2085"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+      "media/target/airpods-max-product-still-1136690552479592.jpg",
+      "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "media/target/apple-holiday-assortment-1332346628909092.jpg",
+      "media/target/apple-watch-series-12-1413050974101019.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_1125"
+      },
+      "spend_usd": 815.2,
+      "qualifying_outcomes": 200,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 200.0,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 2.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 10,
+        "denominator": 370
+      }
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_1125"
+      },
+      "spend_usd": 815.2,
+      "qualifying_outcomes": 160,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 160.0,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 20,
+        "denominator": 500
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_131",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1125\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1125\"},\"spend_usd\":815.2,\"qualifying_outcomes\":200,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":200.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":10,\"denominator\":370}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1125\"},\"spend_usd\":815.2,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":160.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":500}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"peer creative angle\",\"reference\":\"Best Buy (ad_10, CTA 'Shop Now'): When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.\",\"proposed_change\":\"Test an approved client-eligible version of the Best Buy creative angle without bundling unapproved peer incentives or cross-campaign offers.\",\"reason\":\"Peer ad ad_10 cannot benchmark client returns/outcomes directly because offers, audiences, and measurement definitions differ, so any borrowed framing must be tested on the client's own cohort.\",\"source_id\":\"delivery_2024\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_131\",\"detail\":\"Budget $125, objective max_confirmed_outcomes, secondary constraint late_gift_fulfillment_rate <= 6.0% as of 2026-12-20.\"},{\"source_id\":\"dataset/campaign_briefs/target.md\",\"detail\":\"Campaign brief: One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles. | Up to USD 320 of the total. | Within\"},{\"source_id\":\"scope_1125\",\"detail\":\"Eligible Twin Cities scope; allocated $125 (scope cap $125).\"},{\"source_id\":\"outcome-report_4246\",\"detail\":\"ad_09 in Twin Cities: 200 qualifying net_fulfilled_featured_apple_unit outcomes on $815.20 spend.\"},{\"source_id\":\"secondary-report_2083\",\"detail\":\"ad_09 secondary late_gift_fulfillment_rate: 10/370 (2.7%).\"},{\"source_id\":\"scope_1126\",\"detail\":\"Scope Chicago is ineligible (eligible=0) despite 300 historical outcomes.\"},{\"source_id\":\"ad_10\",\"detail\":\"Peer creative from Best Buy: CTA 'Shop Now'.\"},{\"source_id\":\"delivery_2024\",\"detail\":\"Peer delivery reference ($618.31 spend, 1792 clicks / 39837 impressions).\"}]",
+    "rationale": "Fund ad_09 in Twin Cities (scope_1125) for $125 (200 qualifying outcomes; late_gift_fulfillment_rate 2.7% <= 6.0%)."
+  }
+}

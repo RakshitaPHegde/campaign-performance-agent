@@ -1,0 +1,120 @@
+{
+  "case_id": "case_308",
+  "campaign_id": "campaign_28",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-08-27",
+  "decision_deadline": "2026-08-30",
+  "retrieval": {
+    "scope_ids": [
+      "scope_482",
+      "scope_483"
+    ],
+    "delivery_ids": [
+      "delivery_1048",
+      "delivery_1049",
+      "delivery_1050"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2167",
+      "outcome-report_2171",
+      "outcome-report_2169",
+      "outcome-report_2170",
+      "outcome-report_2172",
+      "outcome-report_2173"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1117",
+      "secondary-report_1118",
+      "secondary-report_1119"
+    ],
+    "active_limit_ids": [
+      "ad-limit_734",
+      "ad-limit_736"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "media/linkedin/views-without-conversions-1132163459198338.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "allocation_usd": 112
+      }
+    ],
+    "unallocated_budget_usd": 8,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_482"
+      },
+      "spend_usd": 617.33,
+      "qualifying_outcomes": 70,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 70.0,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 7.92,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 202
+      },
+      "projected_outcomes": 12
+    },
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_482"
+      },
+      "spend_usd": 617.33,
+      "qualifying_outcomes": 98,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 98.0,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 7.04,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 426
+      },
+      "projected_outcomes": 8
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_308",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_482\"},\"allocation_usd\":112}]",
+    "unallocated_budget_usd": 8,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_482\"},\"spend_usd\":617.33,\"qualifying_outcomes\":70,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":70.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.92,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":202},\"projected_outcomes\":12},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_482\"},\"spend_usd\":617.33,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":98.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.04,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":426},\"projected_outcomes\":8}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_308\",\"detail\":\"Budget $120, objective max_confirmed_outcomes, secondary constraint first_sandbox_publish_failure_rate <= 10.0% as of 2026-08-27.\"},{\"source_id\":\"dataset/campaign_briefs/linkedin.md\",\"detail\":\"Campaign brief: One first campaign per eligible organization reaches published status in the sandbox. | Up to USD 250 of the total. | Within three days of the reporting cutoff and after publishing outcomes settle.\"},{\"source_id\":\"scope_482\",\"detail\":\"Eligible Texas scope; allocated $112 (scope cap $120).\"},{\"source_id\":\"outcome-report_2171\",\"detail\":\"ad_131 in Texas: 70 qualifying verified_first_sandbox_campaign_published outcomes on $617.33 spend.\"},{\"source_id\":\"secondary-report_1117\",\"detail\":\"ad_131 secondary first_sandbox_publish_failure_rate: 16/202 (7.92%).\"},{\"source_id\":\"ad-limit_734\",\"detail\":\"Signed indivisible booking for the next flight: $112 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\"},{\"source_id\":\"scope_483\",\"detail\":\"Scope Sydney is ineligible (eligible=0) despite 175 historical outcomes.\"}]",
+    "rationale": "Fund ad_131 in Texas (scope_482) for $112 (12 qualifying outcomes; first_sandbox_publish_failure_rate 7.92% <= 10.0%). Leave $8 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "case_id": "case_486",
+  "campaign_id": "campaign_14",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-09-18",
+  "decision_deadline": "2026-09-20",
+  "retrieval": {
+    "scope_ids": [
+      "scope_183",
+      "scope_184"
+    ],
+    "delivery_ids": [
+      "delivery_608",
+      "delivery_609",
+      "delivery_610"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1271",
+      "outcome-report_1272",
+      "outcome-report_1273",
+      "outcome-report_1274",
+      "outcome-report_1275",
+      "outcome-report_1276"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_700",
+      "secondary-report_701",
+      "secondary-report_702"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [
+      "ab-test_486"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "media/draftkings/football-season-app-1321092556798997.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_165",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_165",
+      "scope": {
+        "scope_id": "scope_183"
+      },
+      "spend_usd": 614.18,
+      "qualifying_outcomes": 189,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.25,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 552
+      }
+    },
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_183"
+      },
+      "spend_usd": 614.18,
+      "qualifying_outcomes": 91,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 3.66,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 15,
+        "denominator": 410
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_486",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_165\",\"scope\":{\"scope_id\":\"scope_183\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_165\",\"scope\":{\"scope_id\":\"scope_183\"},\"spend_usd\":614.18,\"qualifying_outcomes\":189,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":4.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":552}},{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_183\"},\"spend_usd\":614.18,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":3.66,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":15,\"denominator\":410}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_165\",\"element\":\"isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Install Now)\",\"reference\":\"ab-test_486: Added an opening line to the existing ad copy; The CTA changed from “Install Now” to “Learn More”\",\"proposed_change\":\"Do not credit a single element from the confounded/non-equivalent comparison; run a clean single-variable test on ad_165 isolating one copy or CTA change.\",\"reason\":\"arm_01 (ad_63; delivery_608): $614.18 spend, 91 qualifying outcomes ($6.75/outcome), 15/410 (3.66% passed <= 5.0%); arm_02 (ad_165; delivery_609): $614.18 spend, 189 qualifying outcomes ($3.25/outcome), 24/552 (4.35% pas\",\"source_id\":\"ab-test_486\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_486\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Added an opening line to the existing ad copy\",\"The CTA changed from “Install Now” to “Learn More”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"arm_01 (ad_63; delivery_608): $614.18 spend, 91 qualifying outcomes ($6.75/outcome), 15/410 (3.66% passed <= 5.0%); arm_02 (ad_165; delivery_609): $614.18 spend, 189 qualifying outcomes ($3.25/outcome), 24/552 (4.35% passed <= 5.0%). Multiple differences or assignment caveats were present, so results apply to the tested variants as a whole rather than a single isolated element.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_165\",\"Treatment: ad_165 with updated isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Install Now)\"],\"varied\":[\"isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Install Now)\"],\"held_fixed\":[\"designated area A audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and install_eligibility_rejection_rate remains <= 5.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_486\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary constraint install_eligibility_rejection_rate <= 5.0% as of 2026-09-18.\"},{\"source_id\":\"dataset/campaign_briefs/draftkings.md\",\"detail\":\"Campaign brief: One attributed first app open after an eligible new install. | Up to USD 300 of the total. | Within two days of the reporting cutoff and before the designated game window.\"},{\"source_id\":\"scope_183\",\"detail\":\"Eligible designated area A scope; allocated $140 (scope cap $140).\"},{\"source_id\":\"outcome-report_1274\",\"detail\":\"ad_165 in designated area A: 189 qualifying eligible_attributed_first_app_open outcomes on $614.18 spend.\"},{\"source_id\":\"secondary-report_701\",\"detail\":\"ad_165 secondary install_eligibility_rejection_rate: 24/552 (4.35%).\"},{\"source_id\":\"scope_184\",\"detail\":\"Scope designated area B is ineligible (eligible=0) despite 224 historical outcomes.\"},{\"source_id\":\"ab-test_486\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_165 in designated area A (scope_183) for $140 ($3.25/outcome; install_eligibility_rejection_rate 4.35% <= 5.0%)."
+  }
+}

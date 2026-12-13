@@ -1,0 +1,151 @@
+{
+  "case_id": "case_575",
+  "campaign_id": "campaign_07",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-05-14",
+  "decision_deadline": "2026-05-16",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1029",
+      "scope_1030"
+    ],
+    "delivery_ids": [
+      "delivery_1877",
+      "delivery_1878",
+      "delivery_1879"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3945",
+      "outcome-report_3946",
+      "outcome-report_3947",
+      "outcome-report_3951",
+      "outcome-report_3948",
+      "outcome-report_3949",
+      "outcome-report_3950"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1946",
+      "secondary-report_1947",
+      "secondary-report_1948"
+    ],
+    "active_limit_ids": [
+      "ad-limit_451",
+      "ad-limit_450"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+      "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1030"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 40,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_1029"
+      },
+      "spend_usd": 521.36,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.66,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 80,
+        "denominator": 1060
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1029"
+      },
+      "spend_usd": 521.36,
+      "qualifying_outcomes": 160,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.26,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 8.51,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 32,
+        "denominator": 376
+      }
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1030"
+      },
+      "spend_usd": 553.92,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 108,
+        "denominator": 1392
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_575",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1029\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1030\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": 40,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1029\"},\"spend_usd\":521.36,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":80,\"denominator\":1060}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1029\"},\"spend_usd\":521.36,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":8.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":376}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1030\"},\"spend_usd\":553.92,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":108,\"denominator\":1392}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_575\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary constraint eligible_case_return_rate <= 10.0% as of 2026-05-14.\"},{\"source_id\":\"dataset/campaign_briefs/dailyobjects.md\",\"detail\":\"Campaign brief: Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle. | Up to USD 230 of the total. | Within 48 hours of the reporting cutoff and before the next stock refresh.\"},{\"source_id\":\"scope_1029\",\"detail\":\"Eligible Mumbai scope; allocated $75 (scope cap $75).\"},{\"source_id\":\"outcome-report_3946\",\"detail\":\"ad_34 in Mumbai: 160 qualifying retained_eligible_stack_case_order outcomes on $521.36 spend.\"},{\"source_id\":\"secondary-report_1946\",\"detail\":\"ad_34 secondary eligible_case_return_rate: 32/376 (8.51%).\"},{\"source_id\":\"ad-limit_450\",\"detail\":\"Placement approval for this variant and segment.\"},{\"source_id\":\"scope_1030\",\"detail\":\"Eligible Delhi NCR scope; allocated $35 (scope cap $35).\"},{\"source_id\":\"outcome-report_3950\",\"detail\":\"ad_34 in Delhi NCR: 88 qualifying retained_eligible_stack_case_order outcomes on $553.92 spend.\"},{\"source_id\":\"secondary-report_1948\",\"detail\":\"ad_34 secondary eligible_case_return_rate: 108/1392 (7.76%).\"},{\"source_id\":\"ad-limit_451\",\"detail\":\"Active placement creative spec (ad_33): Placement approval for this variant and segment.\"}]",
+    "rationale": "Fund ad_34 in Mumbai (scope_1029) for $75 ($3.26/outcome; eligible_case_return_rate 8.51% <= 10.0%); Fund ad_34 in Delhi NCR (scope_1030) for $35 ($6.29/outcome; eligible_case_return_rate 7.76% <= 10.0%). Leave $40 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

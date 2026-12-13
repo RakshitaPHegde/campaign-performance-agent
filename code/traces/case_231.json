@@ -1,0 +1,115 @@
+{
+  "case_id": "case_231",
+  "campaign_id": "campaign_05",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-02-22",
+  "decision_deadline": "2026-02-25",
+  "retrieval": {
+    "scope_ids": [
+      "scope_438",
+      "scope_439"
+    ],
+    "delivery_ids": [
+      "delivery_980",
+      "delivery_981",
+      "delivery_982"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2009",
+      "outcome-report_2010",
+      "outcome-report_2011",
+      "outcome-report_2012",
+      "outcome-report_2013",
+      "outcome-report_2014"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1049",
+      "secondary-report_1050",
+      "secondary-report_1051"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "media/postman/api-platform-guide-908447204974668.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_438"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_438"
+      },
+      "spend_usd": 251.19,
+      "qualifying_outcomes": 63,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.99,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 9.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": false,
+        "numerator": 18,
+        "denominator": 200
+      }
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_438"
+      },
+      "spend_usd": 251.19,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.23,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 200
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_231",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_438\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_438\"},\"spend_usd\":251.19,\"qualifying_outcomes\":63,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":9.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false,\"numerator\":18,\"denominator\":200}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_438\"},\"spend_usd\":251.19,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":200}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_231\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary constraint failed_guide_delivery_rate <= 8.0% as of 2026-02-22.\"},{\"source_id\":\"dataset/campaign_briefs/postman.md\",\"detail\":\"Campaign brief: An eligible person clicks an assigned ad and completes a download of its intended guide within 48 hours. Confirm successful PDF delivery in the exercise’s download log. Count the first qualifying download per person acro\"},{\"source_id\":\"scope_438\",\"detail\":\"Eligible United States scope; allocated $140.\"},{\"source_id\":\"outcome-report_2012\",\"detail\":\"ad_25 in United States: 48 qualifying unique_confirmed_intended_guide_download outcomes on $251.19 spend.\"},{\"source_id\":\"secondary-report_1050\",\"detail\":\"ad_25 secondary failed_guide_delivery_rate: 12/200 (6.0%).\"},{\"source_id\":\"secondary-report_1049\",\"detail\":\"ad_24 in United States failed secondary limit at 18/200 (9.0%).\"},{\"source_id\":\"scope_439\",\"detail\":\"Scope Canada is ineligible (eligible=0) despite 81 historical outcomes.\"}]",
+    "rationale": "Fund ad_25 in United States (scope_438) for $140 ($5.23/outcome; failed_guide_delivery_rate 6.0% <= 8.0%). Excluded limit failures: ad_24 (United States) missed limit at 9.0%."
+  }
+}

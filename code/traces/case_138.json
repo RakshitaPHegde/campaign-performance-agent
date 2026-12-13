@@ -1,0 +1,151 @@
+{
+  "case_id": "case_138",
+  "campaign_id": "campaign_04",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-12-09",
+  "decision_deadline": "2026-12-11",
+  "retrieval": {
+    "scope_ids": [
+      "scope_295",
+      "scope_296"
+    ],
+    "delivery_ids": [
+      "delivery_762",
+      "delivery_763",
+      "delivery_764"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1523",
+      "outcome-report_1524",
+      "outcome-report_1525",
+      "outcome-report_1526",
+      "outcome-report_1527",
+      "outcome-report_1528"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_831",
+      "secondary-report_832",
+      "secondary-report_833"
+    ],
+    "active_limit_ids": [
+      "ad-limit_22"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "media/lindt/christmas-gifts-delivered-1155160400293009.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_295"
+        },
+        "allocation_usd": 58
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_296"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 46,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_295"
+      },
+      "spend_usd": 112.0,
+      "qualifying_outcomes": 24,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.67,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 3,
+        "denominator": 51
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_295"
+      },
+      "spend_usd": 112.0,
+      "qualifying_outcomes": 31,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.61,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 10.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": false,
+        "numerator": 6,
+        "denominator": 59
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_296"
+      },
+      "spend_usd": 112.0,
+      "qualifying_outcomes": 18,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.22,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 3,
+        "denominator": 48
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_138",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_295\"},\"allocation_usd\":58},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_296\"},\"allocation_usd\":77}]",
+    "unallocated_budget_usd": 46,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_295\"},\"spend_usd\":112.0,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":3,\"denominator\":51}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_295\"},\"spend_usd\":112.0,\"qualifying_outcomes\":31,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":10.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false,\"numerator\":6,\"denominator\":59}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_296\"},\"spend_usd\":112.0,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":3,\"denominator\":48}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"element\":\"ad copy / creative framing\",\"reference\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"proposed_change\":\"Create a single-variable variant of ad_21 testing the requested ad copy / creative framing change while keeping CTA ('Learn More'), audience, placement, and offer fixed. Respect placement rule: Signed placement clearance for the current rollout. London talent clearance for the new overlay begins 2026-12-10. The existing booth cut remains approved for rollout. Media is $23 per arm with no setup charge. The slot takes 19 unique eligible people per arm, with 24 available per arm and room to assign 21 per arm each day. Allow two days after delivery for the claims review. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.\",\"reason\":\"Builds on verified winner ad_21 (1 delivery cohort(s)) within brief allowance (Up to USD 320 of the total.).\",\"source_id\":\"ad-limit_22\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_21\",\"Treatment: ad_21 with updated ad copy / creative framing\"],\"varied\":[\"ad copy / creative framing\"],\"held_fixed\":[\"Greater London audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and rejected_eligible_area_claim_rate remains <= 8.0%.\",\"estimated_cost_usd\":46,\"available_for_test_usd\":46,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_138\",\"detail\":\"Budget $181, objective cost_per_outcome, secondary constraint rejected_eligible_area_claim_rate <= 8.0% as of 2026-12-09.\"},{\"source_id\":\"dataset/campaign_briefs/cadbury.md\",\"detail\":\"Campaign brief: One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once. | Up to USD 320 of the total. | Within 48 hours of the reporting cutoff and b\"},{\"source_id\":\"scope_295\",\"detail\":\"Eligible Greater London scope; allocated $58 (scope cap $76).\"},{\"source_id\":\"outcome-report_1523\",\"detail\":\"ad_21 in Greater London: 24 qualifying confirmed_eligible_gift_claim outcomes on $112 spend.\"},{\"source_id\":\"secondary-report_831\",\"detail\":\"ad_21 secondary rejected_eligible_area_claim_rate: 3/51 (5.88%).\"},{\"source_id\":\"ad-limit_22\",\"detail\":\"Signed placement clearance for the current rollout. London talent clearance for the new overlay begins 2026-12-10. The existing booth cut remains approved for rollout. Media is $23 per arm with no setup charge. The slot takes 19 unique eligible people per arm, with 24 available per arm and room to assign 21 per arm each day. Allow two days after delivery for the claims review. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero.\"},{\"source_id\":\"scope_296\",\"detail\":\"Eligible West Midlands scope; allocated $77 (scope cap $77).\"},{\"source_id\":\"outcome-report_1525\",\"detail\":\"ad_23 in West Midlands: 18 qualifying confirmed_eligible_gift_claim outcomes on $112 spend.\"},{\"source_id\":\"secondary-report_832\",\"detail\":\"ad_23 secondary rejected_eligible_area_claim_rate: 3/48 (6.25%).\"},{\"source_id\":\"secondary-report_833\",\"detail\":\"ad_23 in Greater London failed secondary limit at 6/59 (10.17%).\"}]",
+    "rationale": "Fund ad_21 in Greater London (scope_295) for $58 ($4.67/outcome; rejected_eligible_area_claim_rate 5.88% <= 8.0%); Fund ad_23 in West Midlands (scope_296) for $77 ($6.22/outcome; rejected_eligible_area_claim_rate 6.25% <= 8.0%). Excluded limit failures: ad_23 (Greater London) missed limit at 10.17%. Proposed test costs $46, which fits the $46 remaining rollout balance. Leave $46 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

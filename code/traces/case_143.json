@@ -1,0 +1,128 @@
+{
+  "case_id": "case_143",
+  "campaign_id": "campaign_24",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-02-04",
+  "decision_deadline": "2026-02-07",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1385",
+      "scope_1386"
+    ],
+    "delivery_ids": [
+      "delivery_2381",
+      "delivery_2382"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4997",
+      "outcome-report_4998",
+      "outcome-report_4999",
+      "outcome-report_5000"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2392",
+      "secondary-report_2393"
+    ],
+    "active_limit_ids": [
+      "ad-limit_498",
+      "ad-limit_499"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "media/lovable/tools-that-fit-35s-1553684446562893.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1385"
+        },
+        "allocation_usd": 82
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1386"
+        },
+        "allocation_usd": 63
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": {
+      "ad_ids": [
+        "ad_113",
+        "ad_114"
+      ],
+      "effective_on": "2026-02-03",
+      "max_spend_usd": 145.0
+    }
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_1385"
+      },
+      "spend_usd": 516.95,
+      "qualifying_outcomes": 85,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 34,
+        "denominator": 442
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_1386"
+      },
+      "spend_usd": 516.95,
+      "qualifying_outcomes": 55,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 470
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_143",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1385\"},\"allocation_usd\":82},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1386\"},\"allocation_usd\":63}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1385\"},\"spend_usd\":516.95,\"qualifying_outcomes\":85,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.08,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":34,\"denominator\":442}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1386\"},\"spend_usd\":516.95,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":470}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_113\",\"element\":\"creative cue / opening sequence\",\"reference\":\"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"proposed_change\":\"Design a controlled two-arm test answering: 'when should the workflow check appear in the ad?' while holding all other elements fixed.\",\"reason\":\"Isolates the single creative change on top-performing ad_113 without confounding offer, CTA, or audience.\",\"source_id\":\"ad_113\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_113\",\"Treatment: ad_113 with updated creative cue / opening sequence\"],\"varied\":[\"creative cue / opening sequence\"],\"held_fixed\":[\"Northeast audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and post_publish_verification_failure_rate remains <= 10.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_143\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary constraint post_publish_verification_failure_rate <= 10.0% as of 2026-02-04.\"},{\"source_id\":\"dataset/campaign_briefs/lovable.md\",\"detail\":\"Campaign brief: One first project published per builder, with the published URL and prescribed workflow verified. | Up to USD 300 of the total. | Within three days of the reporting cutoff and after project checks settle.\"},{\"source_id\":\"scope_1385\",\"detail\":\"Eligible Northeast scope; allocated $82 (scope cap $110).\"},{\"source_id\":\"outcome-report_4998\",\"detail\":\"ad_113 in Northeast: 85 qualifying verified_first_published_working_project outcomes on $516.95 spend.\"},{\"source_id\":\"secondary-report_2392\",\"detail\":\"ad_113 secondary post_publish_verification_failure_rate: 34/442 (7.69%).\"},{\"source_id\":\"ad-limit_498\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"scope_1386\",\"detail\":\"Eligible West Coast scope; allocated $63 (scope cap $90).\"},{\"source_id\":\"outcome-report_5000\",\"detail\":\"ad_114 in West Coast: 55 qualifying verified_first_published_working_project outcomes on $516.95 spend.\"},{\"source_id\":\"secondary-report_2393\",\"detail\":\"ad_114 secondary post_publish_verification_failure_rate: 35/470 (7.45%).\"},{\"source_id\":\"ad-limit_499\",\"detail\":\"Current signed spend clearance for this placement.\"}]",
+    "rationale": "Fund ad_113 in Northeast (scope_1385) for $82 ($6.08/outcome; post_publish_verification_failure_rate 7.69% <= 10.0%); Fund ad_114 in West Coast (scope_1386) for $63 ($9.40/outcome; post_publish_verification_failure_rate 7.45% <= 10.0%). Combined spend across ad_113, ad_114 respects the active shared cap of $145 effective 2026-02-03."
+  }
+}

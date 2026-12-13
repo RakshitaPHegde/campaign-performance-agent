@@ -1,0 +1,117 @@
+{
+  "case_id": "case_431",
+  "campaign_id": "campaign_05",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-02-20",
+  "decision_deadline": "2026-02-23",
+  "retrieval": {
+    "scope_ids": [
+      "scope_550",
+      "scope_551"
+    ],
+    "delivery_ids": [
+      "delivery_1151",
+      "delivery_1152",
+      "delivery_1153"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2401",
+      "outcome-report_2405",
+      "outcome-report_2403",
+      "outcome-report_2404",
+      "outcome-report_2406",
+      "outcome-report_2407"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1220",
+      "secondary-report_2503",
+      "secondary-report_1221",
+      "secondary-report_2504",
+      "secondary-report_1222"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "media/postman/api-platform-guide-908447204974668.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_550"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_550"
+      },
+      "spend_usd": 518.95,
+      "qualifying_outcomes": 55,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.44,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "intended_audience_share_of_delivered_guides",
+        "value": 85.71,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 84.0,
+        "meets_limit": true,
+        "numerator": 108,
+        "denominator": 126
+      }
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_550"
+      },
+      "spend_usd": 518.95,
+      "qualifying_outcomes": 75,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.92,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "intended_audience_share_of_delivered_guides",
+        "value": 78.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 84.0,
+        "meets_limit": false,
+        "numerator": 96,
+        "denominator": 122
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_431",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_550\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_550\"},\"spend_usd\":518.95,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"value\":85.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":84.0,\"meets_limit\":true,\"numerator\":108,\"denominator\":126}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_550\"},\"spend_usd\":518.95,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"value\":78.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":84.0,\"meets_limit\":false,\"numerator\":96,\"denominator\":122}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_431\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary constraint intended_audience_share_of_delivered_guides >= 84.0% as of 2026-02-20.\"},{\"source_id\":\"dataset/campaign_briefs/postman.md\",\"detail\":\"Campaign brief: An eligible person clicks an assigned ad and completes a download of its intended guide within 48 hours. Confirm successful PDF delivery in the exercise’s download log. Count the first qualifying download per person acro\"},{\"source_id\":\"scope_550\",\"detail\":\"Eligible United States scope; allocated $140 (scope cap $140).\"},{\"source_id\":\"outcome-report_2405\",\"detail\":\"ad_24 in United States: 55 qualifying unique_confirmed_intended_guide_download outcomes on $518.95 spend.\"},{\"source_id\":\"secondary-report_2503\",\"detail\":\"ad_24 secondary intended_audience_share_of_delivered_guides: 108/126 (85.71%).\"},{\"source_id\":\"secondary-report_2504\",\"detail\":\"ad_25 in United States failed secondary limit at 96/122 (78.69%).\"},{\"source_id\":\"scope_551\",\"detail\":\"Scope Berlin is ineligible (eligible=0) despite 130 historical outcomes.\"}]",
+    "rationale": "Fund ad_24 in United States (scope_550) for $140 ($9.44/outcome; intended_audience_share_of_delivered_guides 85.71% >= 84.0%). Excluded limit failures: ad_25 (United States) missed limit at 78.69%."
+  }
+}

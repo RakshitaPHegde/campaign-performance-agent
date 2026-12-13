@@ -1,0 +1,112 @@
+{
+  "case_id": "case_535",
+  "campaign_id": "campaign_14",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-09-15",
+  "decision_deadline": "2026-09-17",
+  "retrieval": {
+    "scope_ids": [
+      "scope_605"
+    ],
+    "delivery_ids": [
+      "delivery_1235",
+      "delivery_1236"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2587",
+      "outcome-report_2591",
+      "outcome-report_2588",
+      "outcome-report_2589"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1304",
+      "secondary-report_1305"
+    ],
+    "active_limit_ids": [
+      "ad-limit_118"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "media/draftkings/football-season-app-1321092556798997.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_605"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_605"
+      },
+      "spend_usd": 99.16,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.31,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 3,
+        "denominator": 130
+      }
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_605"
+      },
+      "spend_usd": 99.16,
+      "qualifying_outcomes": 12,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.26,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 2,
+        "denominator": 100
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_535",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_605\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_605\"},\"spend_usd\":99.16,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":3,\"denominator\":130}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_605\"},\"spend_usd\":99.16,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":2,\"denominator\":100}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_535\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary constraint install_eligibility_rejection_rate <= 5.0% as of 2026-09-15.\"},{\"source_id\":\"dataset/campaign_briefs/draftkings.md\",\"detail\":\"Campaign brief: One attributed first app open after an eligible new install. | Up to USD 300 of the total. | Within two days of the reporting cutoff and before the designated game window.\"},{\"source_id\":\"scope_605\",\"detail\":\"Eligible designated area A scope; allocated $140 (scope cap $140).\"},{\"source_id\":\"outcome-report_2591\",\"detail\":\"ad_63 in designated area A: 21 qualifying eligible_attributed_first_app_open outcomes on $99.16 spend.\"},{\"source_id\":\"secondary-report_1304\",\"detail\":\"ad_63 secondary install_eligibility_rejection_rate: 3/130 (2.31%).\"}]",
+    "rationale": "Fund ad_63 in designated area A (scope_605) for $140 ($4.72/outcome; install_eligibility_rejection_rate 2.31% <= 5.0%)."
+  }
+}

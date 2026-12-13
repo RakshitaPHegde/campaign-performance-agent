@@ -1,0 +1,116 @@
+{
+  "case_id": "case_629",
+  "campaign_id": "campaign_17",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-04-23",
+  "decision_deadline": "2026-04-27",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1077",
+      "scope_1078"
+    ],
+    "delivery_ids": [
+      "delivery_1955",
+      "delivery_1956"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4109",
+      "outcome-report_4108",
+      "outcome-report_4111",
+      "outcome-report_4110"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2024",
+      "secondary-report_2025"
+    ],
+    "active_limit_ids": [
+      "ad-limit_484",
+      "ad-limit_486"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+      "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+      "media/renault/discover-kangoo-28046608111677272.jpg",
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1078"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_1077"
+      },
+      "spend_usd": 290.96,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.31,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 60,
+        "denominator": 384
+      }
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_1078"
+      },
+      "spend_usd": 290.96,
+      "qualifying_outcomes": 64,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.07,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 44,
+        "denominator": 292
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_629",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1078\"},\"allocation_usd\":77}]",
+    "unallocated_budget_usd": 78,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1077\"},\"spend_usd\":290.96,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.31,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.62,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":60,\"denominator\":384}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1078\"},\"spend_usd\":290.96,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.07,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":44,\"denominator\":292}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_629\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary constraint dealer_no_show_rate <= 18.0% as of 2026-04-23.\"},{\"source_id\":\"dataset/campaign_briefs/renault.md\",\"detail\":\"Campaign brief: One attended test drive in the featured trim per eligible business. | Up to USD 420 of the total. | Within four days of the reporting cutoff and before the next dealer appointment release.\"},{\"source_id\":\"scope_1078\",\"detail\":\"Eligible West Midlands scope; allocated $77 (scope cap $130).\"},{\"source_id\":\"outcome-report_4111\",\"detail\":\"ad_76 in West Midlands: 64 qualifying attended_eligible_kangoo_e_tech_test_drive outcomes on $290.96 spend.\"},{\"source_id\":\"secondary-report_2025\",\"detail\":\"ad_76 secondary dealer_no_show_rate: 44/292 (15.07%).\"},{\"source_id\":\"ad-limit_486\",\"detail\":\"Approved local backup capacity.\"},{\"source_id\":\"ad-limit_484\",\"detail\":\"Active placement creative spec (ad_75): Updated operations approval for eligible dealer appointments by trim and market. Availability is local and cannot be transferred.\"}]",
+    "rationale": "Fund ad_76 in West Midlands (scope_1078) for $77 ($4.55/outcome; dealer_no_show_rate 15.07% <= 18.0%). Leave $78 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

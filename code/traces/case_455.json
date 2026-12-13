@@ -1,0 +1,122 @@
+{
+  "case_id": "case_455",
+  "campaign_id": "campaign_19",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-11-19",
+  "decision_deadline": "2026-11-22",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1301",
+      "scope_1302"
+    ],
+    "delivery_ids": [
+      "delivery_2265",
+      "delivery_2266",
+      "delivery_2267"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4758",
+      "outcome-report_5268",
+      "outcome-report_4760",
+      "outcome-report_5269",
+      "outcome-report_4762",
+      "outcome-report_4763"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2290",
+      "secondary-report_2291",
+      "secondary-report_2292"
+    ],
+    "active_limit_ids": [
+      "ad-limit_921",
+      "ad-limit_922"
+    ],
+    "ab_test_ids": [
+      "ab-test_455"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "media/meesho/first-order-offer-953573607005202.jpg",
+      "media/meesho/returning-shopper-offer-1452758810354364.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_216",
+      "scope": {
+        "scope_id": "scope_1301"
+      },
+      "spend_usd": 509.04,
+      "qualifying_outcomes": 93,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.46,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 469
+      }
+    },
+    {
+      "ad_variant_id": "ad_217",
+      "scope": {
+        "scope_id": "scope_1301"
+      },
+      "spend_usd": 509.04,
+      "qualifying_outcomes": 69,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.38,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.81,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 448
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_455",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_216\",\"scope\":{\"scope_id\":\"scope_1301\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_216\",\"scope\":{\"scope_id\":\"scope_1301\"},\"spend_usd\":509.04,\"qualifying_outcomes\":93,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":469}},{\"ad_variant_id\":\"ad_217\",\"scope\":{\"scope_id\":\"scope_1301\"},\"spend_usd\":509.04,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.81,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":448}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_216\",\"element\":\"placement-cleared creative & CTA\",\"reference\":\"CTA 'Shop Now'; copy: New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.; asset: media/flipkart/apparel-first-order-2747340085716616.jpg (image asset 600x600)\",\"proposed_change\":\"Keep ad_216 compliant with placement specification: Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\",\"reason\":\"Required by active placement clearance and aligned with campaign goal (The first paid, delivered eligible app order after an attributed ad click.).\",\"source_id\":\"ad-limit_921\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_455\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The planned comparison changed the presentation\",\"The two captions are written in different languages\"],\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\"],\"finding\":\"arm_01 (ad_216; delivery_2265): $509.04 spend, 93 qualifying outcomes ($5.47/outcome), 35/469 (7.46% passed <= 10.0%); arm_02 (ad_217; delivery_2266): $509.04 spend, 69 qualifying outcomes ($7.38/outcome), 35/448 (7.81% passed <= 10.0%). Multiple differences or assignment caveats were present, so results apply to the tested variants as a whole rather than a single isolated element.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_216\",\"Treatment: ad_216 with updated placement-cleared creative & CTA\"],\"varied\":[\"placement-cleared creative & CTA\"],\"held_fixed\":[\"Hyderabad audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and first_order_delivery_failure_rate remains <= 10.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_455\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary constraint first_order_delivery_failure_rate <= 10.0% as of 2026-11-19.\"},{\"source_id\":\"dataset/campaign_briefs/flipkart.md\",\"detail\":\"Campaign brief: The first paid, delivered eligible app order after an attributed ad click. | Up to USD 330 of the total. | Within three days of the reporting cutoff and before the app offer changes.\"},{\"source_id\":\"scope_1301\",\"detail\":\"Eligible Hyderabad scope; allocated $120 (scope cap $120).\"},{\"source_id\":\"outcome-report_5268\",\"detail\":\"ad_216 in Hyderabad: 93 qualifying first_paid_delivered_eligible_app_order outcomes on $509.04 spend.\"},{\"source_id\":\"secondary-report_2290\",\"detail\":\"ad_216 secondary first_order_delivery_failure_rate: 35/469 (7.46%).\"},{\"source_id\":\"ad-limit_921\",\"detail\":\"Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"ad-limit_922\",\"detail\":\"Active placement creative spec (ad_217): Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not estab\"},{\"source_id\":\"scope_1302\",\"detail\":\"Scope Pune is ineligible (eligible=0) despite 132 historical outcomes.\"},{\"source_id\":\"ab-test_455\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_216 in Hyderabad (scope_1301) for $120 ($5.47/outcome; first_order_delivery_failure_rate 7.46% <= 10.0%). Placement creative requirement (ad-limit_921): Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+  }
+}

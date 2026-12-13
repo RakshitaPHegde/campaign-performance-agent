@@ -1,0 +1,122 @@
+{
+  "case_id": "case_107",
+  "campaign_id": "campaign_09",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-03-27",
+  "decision_deadline": "2026-03-30",
+  "retrieval": {
+    "scope_ids": [
+      "scope_160",
+      "scope_161"
+    ],
+    "delivery_ids": [
+      "delivery_573",
+      "delivery_574",
+      "delivery_575",
+      "delivery_576"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1201",
+      "outcome-report_1202",
+      "outcome-report_1203",
+      "outcome-report_1204",
+      "outcome-report_1205",
+      "outcome-report_1206",
+      "outcome-report_1207",
+      "outcome-report_1208"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_664",
+      "secondary-report_665",
+      "secondary-report_666",
+      "secondary-report_667"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [
+      "ab-test_107"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+      "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "media/samsung/fold8-quick-share-2640137879781161.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_156",
+      "scope": {
+        "scope_id": "scope_160"
+      },
+      "spend_usd": 582.48,
+      "qualifying_outcomes": 168,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 8.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 80,
+        "denominator": 936
+      }
+    },
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_160"
+      },
+      "spend_usd": 582.48,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 8.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 48,
+        "denominator": 552
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_107",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_160\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_160\"},\"spend_usd\":582.48,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":8.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":80,\"denominator\":936}},{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_160\"},\"spend_usd\":582.48,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":8.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":48,\"denominator\":552}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_156\",\"element\":\"image framing / visual cue\",\"reference\":\"media/samsung/fold8-keep-group-chats-1127073049896464.mp4\",\"proposed_change\":\"Create a single-variable variant of ad_156 testing the requested image framing / visual cue change while keeping CTA ('Learn More'), audience, placement, and offer fixed.\",\"reason\":\"Builds on verified winner ad_156 (2 delivery cohort(s)) within brief allowance (Up to USD 310 of the total.).\",\"source_id\":\"ad_156\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_107\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence\"],\"held_fixed\":[\"offer\",\"CTA\",\"same media\",\"original body copy\",\"same market\",\"channel\",\"delivery dates\",\"mutually exclusive assignment roster\",\"matched audit window\"],\"finding\":\"arm_01 (ad_41; delivery_573): $582.48 spend, 80 qualifying outcomes ($7.28/outcome), 48/552 (8.7% passed <= 10.0%); arm_02 (ad_156; delivery_574, delivery_575): $582.48 spend, 168 qualifying outcomes ($3.47/outcome), 80/936 (8.55% passed <= 10.0%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_156\",\"Treatment: ad_156 with updated image framing / visual cue\"],\"varied\":[\"image framing / visual cue\"],\"held_fixed\":[\"California audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and eligible_fold8_return_rate remains <= 10.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_107\",\"detail\":\"Budget $160, objective cost_per_outcome, secondary constraint eligible_fold8_return_rate <= 10.0% as of 2026-03-27.\"},{\"source_id\":\"dataset/campaign_briefs/samsung.md\",\"detail\":\"Campaign brief: Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle. | Up to USD 310 of the total. | Within three days of the reporting cutoff and before the promotion cha\"},{\"source_id\":\"scope_160\",\"detail\":\"Eligible California scope; allocated $160 (scope cap $160).\"},{\"source_id\":\"outcome-report_1204\",\"detail\":\"ad_156 in California: 168 qualifying retained_eligible_fold8_switcher_order outcomes on $582.48 spend.\"},{\"source_id\":\"outcome-report_1206\",\"detail\":\"ad_156 in California: 168 qualifying retained_eligible_fold8_switcher_order outcomes on $582.48 spend.\"},{\"source_id\":\"secondary-report_665\",\"detail\":\"ad_156 secondary eligible_fold8_return_rate: 80/936 (8.55%).\"},{\"source_id\":\"secondary-report_666\",\"detail\":\"ad_156 secondary eligible_fold8_return_rate: 80/936 (8.55%).\"},{\"source_id\":\"scope_161\",\"detail\":\"Scope Texas is ineligible (eligible=0) despite 156 historical outcomes.\"},{\"source_id\":\"ab-test_107\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_156 in California (scope_160) for $160 ($3.47/outcome; eligible_fold8_return_rate 8.55% <= 10.0%)."
+  }
+}

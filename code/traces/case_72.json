@@ -1,0 +1,118 @@
+{
+  "case_id": "case_72",
+  "campaign_id": "campaign_19",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-11-21",
+  "decision_deadline": "2026-11-24",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1097",
+      "scope_1098"
+    ],
+    "delivery_ids": [
+      "delivery_1981",
+      "delivery_1982",
+      "delivery_1983"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4162",
+      "outcome-report_4163",
+      "outcome-report_4168",
+      "outcome-report_4164",
+      "outcome-report_4165",
+      "outcome-report_4166",
+      "outcome-report_4167"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2047",
+      "secondary-report_2048",
+      "secondary-report_2049"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "media/meesho/first-order-offer-953573607005202.jpg",
+      "media/meesho/returning-shopper-offer-1452758810354364.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_1097"
+      },
+      "spend_usd": 768.74,
+      "qualifying_outcomes": 147,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.23,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 14,
+        "denominator": 224
+      }
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_1097"
+      },
+      "spend_usd": 768.74,
+      "qualifying_outcomes": 119,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.46,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 6.9,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 28,
+        "denominator": 406
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_72",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1097\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1097\"},\"spend_usd\":768.74,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":14,\"denominator\":224}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1097\"},\"spend_usd\":768.74,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":6.9,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":406}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_85\",\"element\":\"peer creative angle\",\"reference\":\"Meesho (ad_88, CTA 'Shop Now'): Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns\",\"proposed_change\":\"Test an approved client-eligible version of the Meesho creative angle without bundling unapproved peer incentives or cross-campaign offers.\",\"reason\":\"Peer ad ad_88 cannot benchmark client returns/outcomes directly because offers, audiences, and measurement definitions differ, so any borrowed framing must be tested on the client's own cohort.\",\"source_id\":\"delivery_1984\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_72\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary constraint first_order_delivery_failure_rate <= 10.0% as of 2026-11-21.\"},{\"source_id\":\"dataset/campaign_briefs/flipkart.md\",\"detail\":\"Campaign brief: The first paid, delivered eligible app order after an attributed ad click. | Up to USD 330 of the total. | Within three days of the reporting cutoff and before the app offer changes.\"},{\"source_id\":\"scope_1097\",\"detail\":\"Eligible Hyderabad scope; allocated $120 (scope cap $120).\"},{\"source_id\":\"outcome-report_4163\",\"detail\":\"ad_85 in Hyderabad: 147 qualifying first_paid_delivered_eligible_app_order outcomes on $768.74 spend.\"},{\"source_id\":\"secondary-report_2047\",\"detail\":\"ad_85 secondary first_order_delivery_failure_rate: 14/224 (6.25%).\"},{\"source_id\":\"scope_1098\",\"detail\":\"Scope Pune is ineligible (eligible=0) despite 217 historical outcomes.\"},{\"source_id\":\"ad_88\",\"detail\":\"Peer creative from Meesho: CTA 'Shop Now'.\"},{\"source_id\":\"delivery_1984\",\"detail\":\"Peer delivery reference ($1387.82 spend, 7098 clicks / 312970 impressions).\"}]",
+    "rationale": "Fund ad_85 in Hyderabad (scope_1097) for $120 ($5.23/outcome; first_order_delivery_failure_rate 6.25% <= 10.0%)."
+  }
+}

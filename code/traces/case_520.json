@@ -1,0 +1,121 @@
+{
+  "case_id": "case_520",
+  "campaign_id": "campaign_03",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-06-04",
+  "decision_deadline": "2026-06-06",
+  "retrieval": {
+    "scope_ids": [
+      "scope_596",
+      "scope_597"
+    ],
+    "delivery_ids": [
+      "delivery_1221",
+      "delivery_1222",
+      "delivery_1223"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2554",
+      "outcome-report_2558",
+      "outcome-report_2556",
+      "outcome-report_2557",
+      "outcome-report_2559",
+      "outcome-report_2560"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1290",
+      "secondary-report_1291",
+      "secondary-report_1292"
+    ],
+    "active_limit_ids": [
+      "ad-limit_722",
+      "ad-limit_724"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+      "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_596"
+        },
+        "allocation_usd": 123
+      }
+    ],
+    "unallocated_budget_usd": 7,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_596"
+      },
+      "spend_usd": 811.3,
+      "qualifying_outcomes": 119,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 119.0,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 490
+      },
+      "projected_outcomes": 8
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_596"
+      },
+      "spend_usd": 811.3,
+      "qualifying_outcomes": 91,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 91.0,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 63,
+        "denominator": 798
+      },
+      "projected_outcomes": 13
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_520",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_596\"},\"allocation_usd\":123}]",
+    "unallocated_budget_usd": 7,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_596\"},\"spend_usd\":811.3,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":119.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":490},\"projected_outcomes\":8},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_596\"},\"spend_usd\":811.3,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":91.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":63,\"denominator\":798},\"projected_outcomes\":13}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_520\",\"detail\":\"Budget $130, objective max_confirmed_outcomes, secondary constraint seven_day_uninstall_rate <= 10.0% as of 2026-06-04.\"},{\"source_id\":\"dataset/campaign_briefs/starbucks.md\",\"detail\":\"Campaign brief: A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the e\"},{\"source_id\":\"scope_596\",\"detail\":\"Eligible Seattle scope; allocated $123.\"},{\"source_id\":\"outcome-report_2558\",\"detail\":\"ad_13 in Seattle: 91 qualifying first_fulfilled_attributed_app_order outcomes on $811.30 spend.\"},{\"source_id\":\"secondary-report_1290\",\"detail\":\"ad_13 secondary seven_day_uninstall_rate: 63/798 (7.89%).\"},{\"source_id\":\"ad-limit_724\",\"detail\":\"Signed indivisible booking for the next flight: $123 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\"},{\"source_id\":\"scope_597\",\"detail\":\"Scope Vancouver is ineligible (eligible=0) despite 196 historical outcomes.\"}]",
+    "rationale": "Fund ad_13 in Seattle (scope_596) for $123 (13 qualifying outcomes; seven_day_uninstall_rate 7.89% <= 10.0%). Leave $7 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

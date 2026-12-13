@@ -1,0 +1,122 @@
+{
+  "case_id": "case_197",
+  "campaign_id": "campaign_17",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-04-24",
+  "decision_deadline": "2026-04-28",
+  "retrieval": {
+    "scope_ids": [
+      "scope_417",
+      "scope_418"
+    ],
+    "delivery_ids": [
+      "delivery_949",
+      "delivery_950",
+      "delivery_951"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1938",
+      "outcome-report_1937",
+      "outcome-report_1940",
+      "outcome-report_1939",
+      "outcome-report_1943",
+      "outcome-report_1942"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1018",
+      "secondary-report_1019",
+      "secondary-report_1020"
+    ],
+    "active_limit_ids": [
+      "ad-limit_725",
+      "ad-limit_727"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+      "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+      "media/renault/discover-kangoo-28046608111677272.jpg",
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_417"
+        },
+        "allocation_usd": 142
+      }
+    ],
+    "unallocated_budget_usd": 13,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_417"
+      },
+      "spend_usd": 432.6,
+      "qualifying_outcomes": 130,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 130.0,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.66,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 39,
+        "denominator": 249
+      },
+      "projected_outcomes": 20
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_417"
+      },
+      "spend_usd": 432.6,
+      "qualifying_outcomes": 100,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 100.0,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.31,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 196
+      },
+      "projected_outcomes": 32
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_197",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_417\"},\"allocation_usd\":142}]",
+    "unallocated_budget_usd": 13,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_417\"},\"spend_usd\":432.6,\"qualifying_outcomes\":130,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":130.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.66,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":39,\"denominator\":249},\"projected_outcomes\":20},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_417\"},\"spend_usd\":432.6,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":100.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":196},\"projected_outcomes\":32}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_197\",\"detail\":\"Budget $155, objective max_confirmed_outcomes, secondary constraint dealer_no_show_rate <= 18.0% as of 2026-04-24.\"},{\"source_id\":\"dataset/campaign_briefs/renault.md\",\"detail\":\"Campaign brief: One attended test drive in the featured trim per eligible business. | Up to USD 420 of the total. | Within four days of the reporting cutoff and before the next dealer appointment release.\"},{\"source_id\":\"scope_417\",\"detail\":\"Eligible Greater London scope; allocated $142.\"},{\"source_id\":\"outcome-report_1940\",\"detail\":\"ad_76 in Greater London: 100 qualifying attended_eligible_kangoo_e_tech_test_drive outcomes on $432.60 spend.\"},{\"source_id\":\"secondary-report_1019\",\"detail\":\"ad_76 secondary dealer_no_show_rate: 30/196 (15.31%).\"},{\"source_id\":\"ad-limit_727\",\"detail\":\"Signed indivisible booking for the next flight: $142 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.\"},{\"source_id\":\"scope_418\",\"detail\":\"Scope Lyon is ineligible (eligible=0) despite 155 historical outcomes.\"}]",
+    "rationale": "Fund ad_76 in Greater London (scope_417) for $142 (32 qualifying outcomes; dealer_no_show_rate 15.31% <= 18.0%). Leave $13 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

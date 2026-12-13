@@ -1,0 +1,118 @@
+{
+  "case_id": "case_124",
+  "campaign_id": "campaign_24",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-02-04",
+  "decision_deadline": "2026-02-07",
+  "retrieval": {
+    "scope_ids": [
+      "scope_381",
+      "scope_382"
+    ],
+    "delivery_ids": [
+      "delivery_893",
+      "delivery_894",
+      "delivery_895"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1816",
+      "outcome-report_1809",
+      "outcome-report_1813",
+      "outcome-report_1810",
+      "outcome-report_1811",
+      "outcome-report_1814",
+      "outcome-report_1815"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_962",
+      "secondary-report_963",
+      "secondary-report_964"
+    ],
+    "active_limit_ids": [
+      "ad-limit_83"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "media/lovable/tools-that-fit-35s-1553684446562893.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_381"
+        },
+        "allocation_usd": 72
+      }
+    ],
+    "unallocated_budget_usd": 73,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_381"
+      },
+      "spend_usd": 383.05,
+      "qualifying_outcomes": 0,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 48,
+        "denominator": 648
+      }
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_381"
+      },
+      "spend_usd": 454.85,
+      "qualifying_outcomes": 50,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.48,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 40,
+        "denominator": 535
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_124",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_381\"},\"allocation_usd\":72}]",
+    "unallocated_budget_usd": 73,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_381\"},\"spend_usd\":383.05,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":48,\"denominator\":648}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_381\"},\"spend_usd\":454.85,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.48,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":535}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_113\",\"element\":\"opening copy / qualifying cue\",\"reference\":\"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"proposed_change\":\"Revise ad_113 with a clearer qualifying-action opening line and test against the incumbent.\",\"reason\":\"Current settled cohort for ad_113 recorded 0 qualifying verified_first_published_working_project outcomes, triggering the follow-up test condition.\",\"source_id\":\"outcome-report_1813\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_113\",\"Treatment: ad_113 with updated opening copy / qualifying cue\"],\"varied\":[\"opening copy / qualifying cue\"],\"held_fixed\":[\"Northeast audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and post_publish_verification_failure_rate remains <= 10.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_124\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary constraint post_publish_verification_failure_rate <= 10.0% as of 2026-02-04.\"},{\"source_id\":\"dataset/campaign_briefs/lovable.md\",\"detail\":\"Campaign brief: One first project published per builder, with the published URL and prescribed workflow verified. | Up to USD 300 of the total. | Within three days of the reporting cutoff and after project checks settle.\"},{\"source_id\":\"scope_381\",\"detail\":\"Eligible Northeast scope; allocated $72 (scope cap $145).\"},{\"source_id\":\"outcome-report_1811\",\"detail\":\"ad_114 in Northeast: 50 qualifying verified_first_published_working_project outcomes on $454.85 spend.\"},{\"source_id\":\"secondary-report_963\",\"detail\":\"ad_114 secondary post_publish_verification_failure_rate: 40/535 (7.48%).\"},{\"source_id\":\"ad-limit_83\",\"detail\":\"Current approved ceiling for this delivery line.\"},{\"source_id\":\"scope_382\",\"detail\":\"Scope West Coast is ineligible (eligible=0) despite 10 historical outcomes.\"}]",
+    "rationale": "Fund ad_114 in Northeast (scope_381) for $72 ($9.10/outcome; post_publish_verification_failure_rate 7.48% <= 10.0%). Leave $73 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

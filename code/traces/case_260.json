@@ -1,0 +1,118 @@
+{
+  "case_id": "case_260",
+  "campaign_id": "campaign_10",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-08-19",
+  "decision_deadline": "2026-08-22",
+  "retrieval": {
+    "scope_ids": [
+      "scope_457",
+      "scope_458"
+    ],
+    "delivery_ids": [
+      "delivery_1010",
+      "delivery_1011",
+      "delivery_1012"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2086",
+      "outcome-report_2079",
+      "outcome-report_2082",
+      "outcome-report_2080",
+      "outcome-report_2081",
+      "outcome-report_2084",
+      "outcome-report_2085"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1079",
+      "secondary-report_1080",
+      "secondary-report_1081"
+    ],
+    "active_limit_ids": [
+      "ad-limit_98"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 60,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_457"
+      },
+      "spend_usd": 160.35,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 290
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_457"
+      },
+      "spend_usd": 190.41,
+      "qualifying_outcomes": 36,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.31,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 226
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_260",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_457\"},\"allocation_usd\":60}]",
+    "unallocated_budget_usd": 60,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_457\"},\"spend_usd\":160.35,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":290}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_457\"},\"spend_usd\":190.41,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":226}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_260\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary constraint failed_guide_delivery_rate <= 8.0% as of 2026-08-19.\"},{\"source_id\":\"dataset/campaign_briefs/nvidia.md\",\"detail\":\"Campaign brief: Count the first confirmed delivery of the assigned guide after an eligible attributed click. | Up to USD 400 of the total. | Within three days of the reporting cutoff.\"},{\"source_id\":\"scope_457\",\"detail\":\"Eligible Northeast scope; allocated $60 (scope cap $120).\"},{\"source_id\":\"outcome-report_2081\",\"detail\":\"ad_47 in Northeast: 36 qualifying unique_confirmed_ai_factory_guide_download outcomes on $190.41 spend.\"},{\"source_id\":\"secondary-report_1080\",\"detail\":\"ad_47 secondary failed_guide_delivery_rate: 12/226 (5.31%).\"},{\"source_id\":\"ad-limit_98\",\"detail\":\"Current approved ceiling for this delivery line.\"},{\"source_id\":\"scope_458\",\"detail\":\"Scope West Coast is ineligible (eligible=0) despite 6 historical outcomes.\"}]",
+    "rationale": "Fund ad_47 in Northeast (scope_457) for $60 ($5.29/outcome; failed_guide_delivery_rate 5.31% <= 8.0%). Do not recommend a follow-up creative test for ad_46 because its current settled count is 6 (> 0). Leave $60 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

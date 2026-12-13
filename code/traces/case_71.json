@@ -1,0 +1,129 @@
+{
+  "case_id": "case_71",
+  "campaign_id": "campaign_25",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-07-16",
+  "decision_deadline": "2026-07-19",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1094",
+      "scope_1095"
+    ],
+    "delivery_ids": [
+      "delivery_1978",
+      "delivery_1979",
+      "delivery_1980"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_5234",
+      "outcome-report_4156",
+      "outcome-report_5235",
+      "outcome-report_4158",
+      "outcome-report_4161",
+      "outcome-report_4160"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2044",
+      "secondary-report_2045",
+      "secondary-report_2046"
+    ],
+    "active_limit_ids": [
+      "ad-limit_819",
+      "ad-limit_820"
+    ],
+    "ab_test_ids": [
+      "ab-test_71"
+    ],
+    "video_segment_ids": [
+      "video-segment_555",
+      "video-segment_556",
+      "video-segment_557",
+      "video-segment_558",
+      "video-segment_559",
+      "video-segment_560"
+    ],
+    "media_inspected": [
+      "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+      "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_200",
+      "scope": {
+        "scope_id": "scope_1094"
+      },
+      "spend_usd": 685.71,
+      "qualifying_outcomes": 51,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 20,
+        "denominator": 300
+      }
+    },
+    {
+      "ad_variant_id": "ad_201",
+      "scope": {
+        "scope_id": "scope_1094"
+      },
+      "spend_usd": 685.71,
+      "qualifying_outcomes": 69,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.94,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 6.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 20,
+        "denominator": 315
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_71",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_201\",\"scope\":{\"scope_id\":\"scope_1094\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_200\",\"scope\":{\"scope_id\":\"scope_1094\"},\"spend_usd\":685.71,\"qualifying_outcomes\":51,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":300}},{\"ad_variant_id\":\"ad_201\",\"scope\":{\"scope_id\":\"scope_1094\"},\"spend_usd\":685.71,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.94,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":315}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_200\",\"element\":\"video opening\",\"reference\":\"00:03.2–00:04.4\",\"proposed_change\":\"Move the high-engagement segment at 00:03.2–00:04.4 to the video opening (video asset 360x640, 53.93s) while keeping copy, CTA, audience, and offer fixed.\",\"reason\":\"Segment 00:03.2–00:04.4 generated 66 CTA clicks across 8404 playbacks (0.79 per 100 starts), outperforming the opening 00:00.4–00:01.7 (0.36 per 100 starts).\",\"source_id\":\"video-segment_557\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_71\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The planned comparison changed the presentation\"],\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\"],\"finding\":\"arm_01 (ad_200; delivery_1978): $685.71 spend, 51 qualifying outcomes ($13.45/outcome), 20/300 (6.67% passed <= 10.0%); arm_02 (ad_201; delivery_1979): $685.71 spend, 69 qualifying outcomes ($9.94/outcome), 20/315 (6.35% passed <= 10.0%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_200\",\"Treatment: ad_200 with updated video opening\"],\"varied\":[\"video opening\"],\"held_fixed\":[\"California audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and eligible_soundgear_clips_return_rate remains <= 10.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_71\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary constraint eligible_soundgear_clips_return_rate <= 10.0% as of 2026-07-16.\"},{\"source_id\":\"dataset/campaign_briefs/jbl.md\",\"detail\":\"Campaign brief: One paid, fulfilled order for JBL Soundgear Clips after the exercise return window. | Up to USD 280 of the total. | Within three days of the reporting cutoff and before the featured stock refresh.\"},{\"source_id\":\"scope_1094\",\"detail\":\"Eligible California scope; allocated $150 (scope cap $150).\"},{\"source_id\":\"outcome-report_5235\",\"detail\":\"ad_201 in California: 69 qualifying retained_eligible_soundgear_clips_order outcomes on $685.71 spend.\"},{\"source_id\":\"secondary-report_2045\",\"detail\":\"ad_201 secondary eligible_soundgear_clips_return_rate: 20/315 (6.35%).\"},{\"source_id\":\"ad-limit_820\",\"detail\":\"Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"ad-limit_819\",\"detail\":\"Active placement creative spec (ad_200): Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does n\"},{\"source_id\":\"scope_1095\",\"detail\":\"Scope Florida is ineligible (eligible=0) despite 162 historical outcomes.\"},{\"source_id\":\"ab-test_71\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"},{\"source_id\":\"video-segment_557\",\"detail\":\"Video segment 00:03.2–00:04.4 logged 66 CTA clicks from 8404 starts.\"}]",
+    "rationale": "Fund ad_201 in California (scope_1094) for $150 ($9.94/outcome; eligible_soundgear_clips_return_rate 6.35% <= 10.0%). Placement creative requirement (ad-limit_819): Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+  }
+}

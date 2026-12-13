@@ -1,0 +1,128 @@
+{
+  "case_id": "case_332",
+  "campaign_id": "campaign_10",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-08-19",
+  "decision_deadline": "2026-08-22",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1411",
+      "scope_1412"
+    ],
+    "delivery_ids": [
+      "delivery_2416",
+      "delivery_2417"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_5067",
+      "outcome-report_5068",
+      "outcome-report_5069",
+      "outcome-report_5070"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2427",
+      "secondary-report_2428"
+    ],
+    "active_limit_ids": [
+      "ad-limit_546",
+      "ad-limit_547"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1411"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1412"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 15,
+    "shared_cap_applied": {
+      "ad_ids": [
+        "ad_46",
+        "ad_47"
+      ],
+      "effective_on": "2026-08-18",
+      "max_spend_usd": 105.0
+    }
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_1411"
+      },
+      "spend_usd": 464.12,
+      "qualifying_outcomes": 96,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 3.03,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 4,
+        "denominator": 132
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_1412"
+      },
+      "spend_usd": 464.12,
+      "qualifying_outcomes": 72,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.26,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 20,
+        "denominator": 380
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_332",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1411\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1412\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": 15,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1411\"},\"spend_usd\":464.12,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":3.03,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":4,\"denominator\":132}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1412\"},\"spend_usd\":464.12,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.26,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":380}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_46\",\"element\":\"creative cue / opening sequence\",\"reference\":\"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\",\"proposed_change\":\"Design a controlled two-arm test answering: 'should the sizing guide show its audience more explicitly?' while holding all other elements fixed.\",\"reason\":\"Isolates the single creative change on top-performing ad_46 without confounding offer, CTA, or audience.\",\"source_id\":\"ad_46\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_46\",\"Treatment: ad_46 with updated creative cue / opening sequence\"],\"varied\":[\"creative cue / opening sequence\"],\"held_fixed\":[\"Northeast audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and failed_guide_delivery_rate remains <= 8.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_332\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary constraint failed_guide_delivery_rate <= 8.0% as of 2026-08-19.\"},{\"source_id\":\"dataset/campaign_briefs/nvidia.md\",\"detail\":\"Campaign brief: Count the first confirmed delivery of the assigned guide after an eligible attributed click. | Up to USD 400 of the total. | Within three days of the reporting cutoff.\"},{\"source_id\":\"scope_1411\",\"detail\":\"Eligible Northeast scope; allocated $70 (scope cap $120).\"},{\"source_id\":\"outcome-report_5068\",\"detail\":\"ad_46 in Northeast: 96 qualifying unique_confirmed_ai_factory_guide_download outcomes on $464.12 spend.\"},{\"source_id\":\"secondary-report_2427\",\"detail\":\"ad_46 secondary failed_guide_delivery_rate: 4/132 (3.03%).\"},{\"source_id\":\"ad-limit_546\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"scope_1412\",\"detail\":\"Eligible West Coast scope; allocated $35 (scope cap $85).\"},{\"source_id\":\"outcome-report_5070\",\"detail\":\"ad_47 in West Coast: 72 qualifying unique_confirmed_ai_factory_guide_download outcomes on $464.12 spend.\"},{\"source_id\":\"secondary-report_2428\",\"detail\":\"ad_47 secondary failed_guide_delivery_rate: 20/380 (5.26%).\"},{\"source_id\":\"ad-limit_547\",\"detail\":\"Current signed spend clearance for this placement.\"}]",
+    "rationale": "Fund ad_46 in Northeast (scope_1411) for $70 ($4.83/outcome; failed_guide_delivery_rate 3.03% <= 8.0%); Fund ad_47 in West Coast (scope_1412) for $35 ($6.45/outcome; failed_guide_delivery_rate 5.26% <= 8.0%). Combined spend across ad_46, ad_47 respects the active shared cap of $105 effective 2026-08-18. Leave $15 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

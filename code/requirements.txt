@@ -1,0 +1,9 @@
+# Core offline deterministic dependencies (Python 3.11+ stdlib + OpenCV for local media inspection)
+opencv-python>=4.8.0
+pydantic>=2.0.0
+
+# Optional external/local LLM SDKs (not required for offline mode)
+# google-genai>=1.0.0
+# openai>=1.50.0
+# anthropic>=0.40.0
+# requests>=2.31.0  # for optional Ollama local endpoint

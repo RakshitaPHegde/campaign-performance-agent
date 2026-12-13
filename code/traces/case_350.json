@@ -1,0 +1,119 @@
+{
+  "case_id": "case_350",
+  "campaign_id": "campaign_18",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-07-05",
+  "decision_deadline": "2026-07-09",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1248",
+      "scope_1249",
+      "scope_1250"
+    ],
+    "delivery_ids": [
+      "delivery_2192",
+      "delivery_2193",
+      "delivery_2194",
+      "delivery_2195"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4605",
+      "outcome-report_4606",
+      "outcome-report_4611",
+      "outcome-report_4607",
+      "outcome-report_4608",
+      "outcome-report_4609",
+      "outcome-report_4610",
+      "outcome-report_4612"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2227",
+      "secondary-report_2228",
+      "secondary-report_2229"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1249"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_1249"
+      },
+      "spend_usd": 960.57,
+      "qualifying_outcomes": 273,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.52,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 26,
+        "denominator": 416
+      }
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_1249"
+      },
+      "spend_usd": 960.57,
+      "qualifying_outcomes": 221,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.35,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 65,
+        "denominator": 819
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_350",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1249\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1249\"},\"spend_usd\":960.57,\"qualifying_outcomes\":273,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":26,\"denominator\":416}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_1249\"},\"spend_usd\":960.57,\"qualifying_outcomes\":221,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":65,\"denominator\":819}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_350\",\"detail\":\"Budget $160, objective cost_per_outcome, secondary constraint substitution_rate <= 10.0% as of 2026-07-05.\"},{\"source_id\":\"dataset/campaign_briefs/amazon.md\",\"detail\":\"Campaign brief: One paid, fulfilled first grocery order per eligible customer. | Up to USD 320 of the total. | Within four days of the reporting cutoff and after orders from the comparison window settle.\"},{\"source_id\":\"scope_1249\",\"detail\":\"Eligible Atlanta scope; allocated $160 (scope cap $160).\"},{\"source_id\":\"outcome-report_4606\",\"detail\":\"ad_81 in Atlanta: 273 qualifying fulfilled_eligible_first_grocery_order outcomes on $960.57 spend.\"},{\"source_id\":\"secondary-report_2227\",\"detail\":\"ad_81 secondary substitution_rate: 26/416 (6.25%).\"},{\"source_id\":\"scope_1250\",\"detail\":\"Scope Chicago is ineligible (eligible=0) despite 403 historical outcomes.\"}]",
+    "rationale": "Fund ad_81 in Atlanta (scope_1249) for $160 ($3.52/outcome; substitution_rate 6.25% <= 10.0%)."
+  }
+}

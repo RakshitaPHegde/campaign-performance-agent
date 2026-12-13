@@ -1,0 +1,115 @@
+{
+  "case_id": "case_267",
+  "campaign_id": "campaign_10",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-08-21",
+  "decision_deadline": "2026-08-24",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1194",
+      "scope_1195"
+    ],
+    "delivery_ids": [
+      "delivery_2119",
+      "delivery_2120",
+      "delivery_2121"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4450",
+      "outcome-report_4451",
+      "outcome-report_4452",
+      "outcome-report_4453",
+      "outcome-report_4454",
+      "outcome-report_4455"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2167",
+      "secondary-report_2168",
+      "secondary-report_2169"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_1194"
+      },
+      "spend_usd": 174.39,
+      "qualifying_outcomes": 45,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 180
+      }
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_1194"
+      },
+      "spend_usd": 174.39,
+      "qualifying_outcomes": 45,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 147
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_267",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1194\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1194\"},\"spend_usd\":174.39,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":9,\"denominator\":180}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1194\"},\"spend_usd\":174.39,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":9,\"denominator\":147}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_46\",\"element\":\"placement-cleared creative & CTA\",\"reference\":\"CTA 'Learn more'; copy: Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.; asset: media/nvidia/ai-factory-build-1713723466935127.jpg (image asset 480x600)\",\"proposed_change\":\"Keep ad_46 compliant with placement specification: the shipped creative to use cost and capacity sizing guide message\",\"reason\":\"Required by active placement clearance and aligned with campaign goal (Count the first confirmed delivery of the assigned guide after an eligible attributed click.).\",\"source_id\":\"ad_46\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_267\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary constraint failed_guide_delivery_rate <= 8.0% as of 2026-08-21.\"},{\"source_id\":\"dataset/campaign_briefs/nvidia.md\",\"detail\":\"Campaign brief: Count the first confirmed delivery of the assigned guide after an eligible attributed click. | Up to USD 400 of the total. | Within three days of the reporting cutoff.\"},{\"source_id\":\"scope_1194\",\"detail\":\"Eligible Northeast scope; allocated $120 (scope cap $120).\"},{\"source_id\":\"outcome-report_4451\",\"detail\":\"ad_46 in Northeast: 45 qualifying unique_confirmed_ai_factory_guide_download outcomes on $174.39 spend.\"},{\"source_id\":\"secondary-report_2167\",\"detail\":\"ad_46 secondary failed_guide_delivery_rate: 9/180 (5.0%).\"},{\"source_id\":\"scope_1195\",\"detail\":\"Scope West Coast is ineligible (eligible=0) despite 63 historical outcomes.\"}]",
+    "rationale": "Fund ad_46 in Northeast (scope_1194) for $120 ($3.88/outcome; failed_guide_delivery_rate 5.0% <= 8.0%)."
+  }
+}

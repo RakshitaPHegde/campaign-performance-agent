@@ -1,0 +1,117 @@
+{
+  "case_id": "case_294",
+  "campaign_id": "campaign_06",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-03-14",
+  "decision_deadline": "2026-03-18",
+  "retrieval": {
+    "scope_ids": [
+      "scope_150",
+      "scope_151"
+    ],
+    "delivery_ids": [
+      "delivery_558",
+      "delivery_559",
+      "delivery_560"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1172",
+      "outcome-report_1171",
+      "outcome-report_1174",
+      "outcome-report_1173",
+      "outcome-report_1176",
+      "outcome-report_1175"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_648",
+      "secondary-report_649",
+      "secondary-report_650"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [
+      "ab-test_294"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "media/att/bring-your-phone-video-1001434886017838.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_152",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_152",
+      "scope": {
+        "scope_id": "scope_150"
+      },
+      "spend_usd": 621.54,
+      "qualifying_outcomes": 162,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.84,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 8.66,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 33,
+        "denominator": 381
+      }
+    },
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_150"
+      },
+      "spend_usd": 621.54,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.97,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 8.57,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 21,
+        "denominator": 245
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_294",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_152\",\"scope\":{\"scope_id\":\"scope_150\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_152\",\"scope\":{\"scope_id\":\"scope_150\"},\"spend_usd\":621.54,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.66,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":33,\"denominator\":381}},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_150\"},\"spend_usd\":621.54,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.57,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":21,\"denominator\":245}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_152\",\"element\":\"isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Shop Now” t)\",\"reference\":\"ab-test_294: Added an opening line to the existing ad copy; The CTA changed from “Shop Now” to “Learn More”\",\"proposed_change\":\"Do not credit a single element from the confounded/non-equivalent comparison; run a clean single-variable test on ad_152 isolating one copy or CTA change.\",\"reason\":\"arm_01 (ad_28; delivery_558): $621.54 spend, 78 qualifying outcomes ($7.97/outcome), 21/245 (8.57% passed <= 10.0%); arm_02 (ad_152; delivery_559): $621.54 spend, 162 qualifying outcomes ($3.84/outcome), 33/381 (8.66% pa\",\"source_id\":\"ab-test_294\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_294\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Added an opening line to the existing ad copy\",\"The CTA changed from “Shop Now” to “Learn More”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"arm_01 (ad_28; delivery_558): $621.54 spend, 78 qualifying outcomes ($7.97/outcome), 21/245 (8.57% passed <= 10.0%); arm_02 (ad_152; delivery_559): $621.54 spend, 162 qualifying outcomes ($3.84/outcome), 33/381 (8.66% passed <= 10.0%). Multiple differences or assignment caveats were present, so results apply to the tested variants as a whole rather than a single isolated element.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_152\",\"Treatment: ad_152 with updated isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Shop Now” t)\"],\"varied\":[\"isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Shop Now” t)\"],\"held_fixed\":[\"Dallas–Fort Worth audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and number_transfer_failure_rate remains <= 10.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_294\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary constraint number_transfer_failure_rate <= 10.0% as of 2026-03-14.\"},{\"source_id\":\"dataset/campaign_briefs/att.md\",\"detail\":\"Campaign brief: One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count eac\"},{\"source_id\":\"scope_150\",\"detail\":\"Eligible Dallas–Fort Worth scope; allocated $145 (scope cap $145).\"},{\"source_id\":\"outcome-report_1174\",\"detail\":\"ad_152 in Dallas–Fort Worth: 162 qualifying four_distinct_lines_active_and_ports_complete outcomes on $621.54 spend.\"},{\"source_id\":\"secondary-report_649\",\"detail\":\"ad_152 secondary number_transfer_failure_rate: 33/381 (8.66%).\"},{\"source_id\":\"scope_151\",\"detail\":\"Scope Houston is ineligible (eligible=0) despite 192 historical outcomes.\"},{\"source_id\":\"ab-test_294\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_152 in Dallas–Fort Worth (scope_150) for $145 ($3.84/outcome; number_transfer_failure_rate 8.66% <= 10.0%)."
+  }
+}

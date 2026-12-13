@@ -1,0 +1,128 @@
+{
+  "case_id": "case_173",
+  "campaign_id": "campaign_15",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-12-19",
+  "decision_deadline": "2026-12-22",
+  "retrieval": {
+    "scope_ids": [
+      "scope_735",
+      "scope_736",
+      "scope_737"
+    ],
+    "delivery_ids": [
+      "delivery_1434",
+      "delivery_1435",
+      "delivery_1436",
+      "delivery_1437",
+      "delivery_1438",
+      "delivery_1439"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3019",
+      "outcome-report_3018",
+      "outcome-report_3021",
+      "outcome-report_3020",
+      "outcome-report_3023",
+      "outcome-report_3022",
+      "outcome-report_3025",
+      "outcome-report_3024",
+      "outcome-report_3027",
+      "outcome-report_3026",
+      "outcome-report_3029",
+      "outcome-report_3028"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1503",
+      "secondary-report_1504",
+      "secondary-report_1505",
+      "secondary-report_1506",
+      "secondary-report_1507",
+      "secondary-report_1508"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "media/red-bull/festive-plans-2-4732549503647523.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_736"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_736"
+      },
+      "spend_usd": 929.6,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 34,
+        "denominator": 612
+      }
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_736"
+      },
+      "spend_usd": 929.6,
+      "qualifying_outcomes": 210,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.43,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 5.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 40,
+        "denominator": 744
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_173",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_736\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_736\"},\"spend_usd\":929.6,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":34,\"denominator\":612}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_736\"},\"spend_usd\":929.6,\"qualifying_outcomes\":210,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":744}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_173\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary constraint stock_related_cancellation_rate <= 8.0% as of 2026-12-19.\"},{\"source_id\":\"dataset/campaign_briefs/red-bull.md\",\"detail\":\"Campaign brief: Count a paid, fulfilled order for the featured pack once. | Up to USD 360 of the total. | Within three days of the reporting cutoff and before the holiday fulfillment window closes.\"},{\"source_id\":\"scope_736\",\"detail\":\"Eligible Greater London scope; allocated $145 (scope cap $145).\"},{\"source_id\":\"outcome-report_3025\",\"detail\":\"ad_68 in Greater London: 210 qualifying fulfilled_featured_multipack_order outcomes on $929.60 spend.\"},{\"source_id\":\"secondary-report_1506\",\"detail\":\"ad_68 secondary stock_related_cancellation_rate: 40/744 (5.38%).\"},{\"source_id\":\"scope_735\",\"detail\":\"Scope Greater London is ineligible (eligible=0) despite 170 historical outcomes.\"},{\"source_id\":\"scope_737\",\"detail\":\"Scope West Midlands is ineligible (eligible=0) despite 200 historical outcomes.\"}]",
+    "rationale": "Fund ad_68 in Greater London (scope_736) for $145 ($4.43/outcome; stock_related_cancellation_rate 5.38% <= 8.0%)."
+  }
+}

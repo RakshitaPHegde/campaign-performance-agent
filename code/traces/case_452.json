@@ -1,0 +1,116 @@
+{
+  "case_id": "case_452",
+  "campaign_id": "campaign_16",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-05-21",
+  "decision_deadline": "2026-05-23",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1296",
+      "scope_1297",
+      "scope_1298"
+    ],
+    "delivery_ids": [
+      "delivery_2259",
+      "delivery_2260",
+      "delivery_2261"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4746",
+      "outcome-report_4747",
+      "outcome-report_4748",
+      "outcome-report_4749",
+      "outcome-report_4750",
+      "outcome-report_4751"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2284",
+      "secondary-report_2285",
+      "secondary-report_2286"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "media/amul/parbhani-parlour-1705825387657865.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1296"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1296"
+      },
+      "spend_usd": 488.52,
+      "qualifying_outcomes": 96,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.09,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 312
+      }
+    },
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1297"
+      },
+      "spend_usd": 488.52,
+      "qualifying_outcomes": 96,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.09,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 300
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_452",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1296\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1296\"},\"spend_usd\":488.52,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":312}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1297\"},\"spend_usd\":488.52,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":300}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_71\",\"element\":\"placement-cleared creative & CTA\",\"reference\":\"CTA 'Learn more'; copy: In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.; asset: media/amul/nashik-scooping-parlour-1931441694681199.jpg (image asset 480x600)\",\"proposed_change\":\"Keep ad_71 compliant with placement specification: the shipped creative to use Parbhani participating parlour wording and storefront creative\",\"reason\":\"Required by active placement clearance and aligned with campaign goal (One eligible paid purchase per campaign code confirmed by a synthetic store receipt.).\",\"source_id\":\"ad_71\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_452\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary constraint invalid_campaign_code_rate <= 10.0% as of 2026-05-21.\"},{\"source_id\":\"dataset/campaign_briefs/amul.md\",\"detail\":\"Campaign brief: One eligible paid purchase per campaign code confirmed by a synthetic store receipt. | Up to USD 220 of the total. | Within two days of the reporting cutoff and before the next weekend promotion.\"},{\"source_id\":\"scope_1296\",\"detail\":\"Eligible Nashik scope; allocated $150 (scope cap $150).\"},{\"source_id\":\"outcome-report_4747\",\"detail\":\"ad_71 in Nashik: 96 qualifying verified_eligible_in_store_purchase outcomes on $488.52 spend.\"},{\"source_id\":\"secondary-report_2284\",\"detail\":\"ad_71 secondary invalid_campaign_code_rate: 24/312 (7.69%).\"},{\"source_id\":\"scope_1298\",\"detail\":\"Scope Nashik is ineligible (eligible=0) despite 132 historical outcomes.\"}]",
+    "rationale": "Fund ad_71 in Nashik (scope_1296) for $150 ($5.09/outcome; invalid_campaign_code_rate 7.69% <= 10.0%)."
+  }
+}

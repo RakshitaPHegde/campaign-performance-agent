@@ -1,0 +1,178 @@
+{
+  "case_id": "case_450",
+  "campaign_id": "campaign_27",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-05-08",
+  "decision_deadline": "2026-05-12",
+  "retrieval": {
+    "scope_ids": [
+      "scope_932",
+      "scope_933",
+      "scope_934"
+    ],
+    "delivery_ids": [
+      "delivery_1739",
+      "delivery_1740",
+      "delivery_1741",
+      "delivery_1742",
+      "delivery_1743",
+      "delivery_1744"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3655",
+      "outcome-report_3656",
+      "outcome-report_3657",
+      "outcome-report_3658",
+      "outcome-report_3659",
+      "outcome-report_3660",
+      "outcome-report_3661",
+      "outcome-report_3662",
+      "outcome-report_3663",
+      "outcome-report_3664",
+      "outcome-report_3665",
+      "outcome-report_3666"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1808",
+      "secondary-report_1809",
+      "secondary-report_1810",
+      "secondary-report_1811",
+      "secondary-report_1812",
+      "secondary-report_1813"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_933"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_932"
+      },
+      "spend_usd": 523.8,
+      "qualifying_outcomes": 85,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.16,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 8.21,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 44,
+        "denominator": 536
+      }
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_932"
+      },
+      "spend_usd": 523.8,
+      "qualifying_outcomes": 45,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.64,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 420
+      }
+    },
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_933"
+      },
+      "spend_usd": 523.8,
+      "qualifying_outcomes": 40,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.09,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 6.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 25,
+        "denominator": 360
+      }
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_933"
+      },
+      "spend_usd": 523.8,
+      "qualifying_outcomes": 105,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.99,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 420
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_450",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_933\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_932\"},\"spend_usd\":523.8,\"qualifying_outcomes\":85,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":8.21,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":44,\"denominator\":536}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_932\"},\"spend_usd\":523.8,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":420}},{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_933\"},\"spend_usd\":523.8,\"qualifying_outcomes\":40,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":6.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":25,\"denominator\":360}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_933\"},\"spend_usd\":523.8,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":420}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_450\",\"detail\":\"Budget $160, objective cost_per_outcome, secondary constraint featured_bar_substitution_rate <= 10.0% as of 2026-05-08.\"},{\"source_id\":\"dataset/campaign_briefs/hersheys.md\",\"detail\":\"Campaign brief: Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions. | Up to USD 310 of the total. | Within four days of the reporting cutoff and before the next retailer promotion.\"},{\"source_id\":\"scope_933\",\"detail\":\"Eligible Northeast scope; allocated $160 (scope cap $160).\"},{\"source_id\":\"outcome-report_3662\",\"detail\":\"ad_128 in Northeast: 105 qualifying retained_order_with_featured_creme_bar outcomes on $523.80 spend.\"},{\"source_id\":\"secondary-report_1811\",\"detail\":\"ad_128 secondary featured_bar_substitution_rate: 35/420 (8.33%).\"},{\"source_id\":\"scope_934\",\"detail\":\"Scope Midwest is ineligible (eligible=0) despite 100 historical outcomes.\"}]",
+    "rationale": "Fund ad_128 in Northeast (scope_933) for $160 ($4.99/outcome; featured_bar_substitution_rate 8.33% <= 10.0%)."
+  }
+}

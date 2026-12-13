@@ -1,0 +1,114 @@
+{
+  "case_id": "case_315",
+  "campaign_id": "campaign_25",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-07-14",
+  "decision_deadline": "2026-07-17",
+  "retrieval": {
+    "scope_ids": [
+      "scope_487"
+    ],
+    "delivery_ids": [
+      "delivery_1056",
+      "delivery_1057"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2189",
+      "outcome-report_2185",
+      "outcome-report_2187",
+      "outcome-report_2186"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1125",
+      "secondary-report_1126"
+    ],
+    "active_limit_ids": [
+      "ad-limit_103"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+      "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+      "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "media/jbl/soundgear-sisters-training-1022795287549995.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_487"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_487"
+      },
+      "spend_usd": 85.12,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.26,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 2,
+        "denominator": 28
+      }
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_487"
+      },
+      "spend_usd": 85.12,
+      "qualifying_outcomes": 11,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.74,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 4,
+        "denominator": 50
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_315",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_487\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_487\"},\"spend_usd\":85.12,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":2,\"denominator\":28}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_487\"},\"spend_usd\":85.12,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":4,\"denominator\":50}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_315\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary constraint eligible_soundgear_clips_return_rate <= 10.0% as of 2026-07-14.\"},{\"source_id\":\"dataset/campaign_briefs/jbl.md\",\"detail\":\"Campaign brief: One paid, fulfilled order for JBL Soundgear Clips after the exercise return window. | Up to USD 280 of the total. | Within three days of the reporting cutoff and before the featured stock refresh.\"},{\"source_id\":\"scope_487\",\"detail\":\"Eligible California scope; allocated $150 (scope cap $150).\"},{\"source_id\":\"outcome-report_2189\",\"detail\":\"ad_117 in California: 20 qualifying retained_eligible_soundgear_clips_order outcomes on $85.12 spend.\"},{\"source_id\":\"secondary-report_1125\",\"detail\":\"ad_117 secondary eligible_soundgear_clips_return_rate: 2/28 (7.14%).\"}]",
+    "rationale": "Fund ad_117 in California (scope_487) for $150 ($4.26/outcome; eligible_soundgear_clips_return_rate 7.14% <= 10.0%)."
+  }
+}

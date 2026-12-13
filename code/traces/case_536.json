@@ -1,0 +1,129 @@
+{
+  "case_id": "case_536",
+  "campaign_id": "campaign_23",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-10-23",
+  "decision_deadline": "2026-10-26",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1333",
+      "scope_1334"
+    ],
+    "delivery_ids": [
+      "delivery_2309",
+      "delivery_2310",
+      "delivery_2311"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4850",
+      "outcome-report_5244",
+      "outcome-report_4852",
+      "outcome-report_5245",
+      "outcome-report_4854",
+      "outcome-report_4855"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2326",
+      "secondary-report_2327",
+      "secondary-report_2328"
+    ],
+    "active_limit_ids": [
+      "ad-limit_850",
+      "ad-limit_849"
+    ],
+    "ab_test_ids": [
+      "ab-test_536"
+    ],
+    "video_segment_ids": [
+      "video-segment_588",
+      "video-segment_589",
+      "video-segment_590",
+      "video-segment_585",
+      "video-segment_586",
+      "video-segment_587"
+    ],
+    "media_inspected": [
+      "media/square/merchant-payment-setup-1430259711995845.jpg",
+      "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+      "media/stripe/get-paid-without-code-956203527035969.mp4",
+      "media/stripe/share-a-payment-link-1683921193299585.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1333"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_204",
+      "scope": {
+        "scope_id": "scope_1333"
+      },
+      "spend_usd": 362.2,
+      "qualifying_outcomes": 34,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.65,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true,
+        "numerator": 0,
+        "denominator": 275
+      }
+    },
+    {
+      "ad_variant_id": "ad_205",
+      "scope": {
+        "scope_id": "scope_1333"
+      },
+      "spend_usd": 362.2,
+      "qualifying_outcomes": 46,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.87,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true,
+        "numerator": 0,
+        "denominator": 220
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_536",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_205\",\"scope\":{\"scope_id\":\"scope_1333\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_204\",\"scope\":{\"scope_id\":\"scope_1333\"},\"spend_usd\":362.2,\"qualifying_outcomes\":34,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.65,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true,\"numerator\":0,\"denominator\":275}},{\"ad_variant_id\":\"ad_205\",\"scope\":{\"scope_id\":\"scope_1333\"},\"spend_usd\":362.2,\"qualifying_outcomes\":46,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true,\"numerator\":0,\"denominator\":220}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_204\",\"element\":\"video opening\",\"reference\":\"00:21.9–00:23.4\",\"proposed_change\":\"Move the high-engagement segment at 00:21.9–00:23.4 to the video opening (video asset 360x640, 25.9s) while keeping copy, CTA, audience, and offer fixed.\",\"reason\":\"Segment 00:21.9–00:23.4 generated 26 CTA clicks across 4292 playbacks (0.61 per 100 starts), outperforming the opening 00:20.7–00:21.9 (0.28 per 100 starts).\",\"source_id\":\"video-segment_586\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_536\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The planned comparison changed the presentation\",\"The traffic handoff also reports a CTA difference\"],\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\"],\"finding\":\"arm_01 (ad_204; delivery_2310): $362.20 spend, 34 qualifying outcomes ($10.65/outcome), 0/275 (0.0% passed <= 2.0%); arm_02 (ad_205; delivery_2309): $362.20 spend, 46 qualifying outcomes ($7.87/outcome), 0/220 (0.0% passed <= 2.0%). Multiple differences or assignment caveats were present, so results apply to the tested variants as a whole rather than a single isolated element.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_204\",\"Treatment: ad_204 with updated video opening\"],\"varied\":[\"video opening\"],\"held_fixed\":[\"US Eastern audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and live_mode_misrouting_rate remains <= 2.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_536\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary constraint live_mode_misrouting_rate <= 2.0% as of 2026-10-23.\"},{\"source_id\":\"dataset/campaign_briefs/stripe.md\",\"detail\":\"Campaign brief: The first completed Stripe test checkout on the Payment Link for the assigned exercise. | Up to USD 310 of the total. | Within three days of the reporting cutoff, using settled test-mode events.\"},{\"source_id\":\"scope_1333\",\"detail\":\"Eligible US Eastern scope; allocated $140 (scope cap $140).\"},{\"source_id\":\"outcome-report_5244\",\"detail\":\"ad_205 in US Eastern: 46 qualifying first_completed_assigned_test_mode_checkout outcomes on $362.20 spend.\"},{\"source_id\":\"secondary-report_2326\",\"detail\":\"ad_205 secondary live_mode_misrouting_rate: 0/220 (0.0%).\"},{\"source_id\":\"ad-limit_849\",\"detail\":\"Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"ad-limit_850\",\"detail\":\"Active placement creative spec (ad_204): Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The \"},{\"source_id\":\"scope_1334\",\"detail\":\"Scope US Pacific is ineligible (eligible=0) despite 72 historical outcomes.\"},{\"source_id\":\"ab-test_536\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"},{\"source_id\":\"video-segment_586\",\"detail\":\"Video segment 00:21.9–00:23.4 logged 26 CTA clicks from 4292 starts.\"}]",
+    "rationale": "Fund ad_205 in US Eastern (scope_1333) for $140 ($7.87/outcome; live_mode_misrouting_rate 0.0% <= 2.0%). Placement creative requirement (ad-limit_850): Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "case_id": "case_347",
+  "campaign_id": "campaign_08",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-11-07",
+  "decision_deadline": "2026-11-11",
+  "retrieval": {
+    "scope_ids": [
+      "scope_158",
+      "scope_159"
+    ],
+    "delivery_ids": [
+      "delivery_570",
+      "delivery_571",
+      "delivery_572"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1196",
+      "outcome-report_1195",
+      "outcome-report_1198",
+      "outcome-report_1197",
+      "outcome-report_1200",
+      "outcome-report_1199"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_661",
+      "secondary-report_662",
+      "secondary-report_663"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [
+      "ab-test_347"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/apple/android-trade-in-1059952120380116.jpg",
+      "media/apple/iphone-trade-in-1446205074020714.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_155",
+        "scope": {
+          "scope_id": "scope_158"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_155",
+      "scope": {
+        "scope_id": "scope_158"
+      },
+      "spend_usd": 475.92,
+      "qualifying_outcomes": 150,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.17,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 6.8,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 515
+      }
+    },
+    {
+      "ad_variant_id": "ad_37",
+      "scope": {
+        "scope_id": "scope_158"
+      },
+      "spend_usd": 475.92,
+      "qualifying_outcomes": 66,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 7.02,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 28,
+        "denominator": 399
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_347",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_155\",\"scope\":{\"scope_id\":\"scope_158\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_155\",\"scope\":{\"scope_id\":\"scope_158\"},\"spend_usd\":475.92,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":515}},{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_158\"},\"spend_usd\":475.92,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":399}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_155\",\"element\":\"isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Check trade)\",\"reference\":\"ab-test_347: Added an opening line to the existing ad copy; The CTA changed from “Check trade-in value” to “Learn More”\",\"proposed_change\":\"Do not credit a single element from the confounded/non-equivalent comparison; run a clean single-variable test on ad_155 isolating one copy or CTA change.\",\"reason\":\"arm_01 (ad_37; delivery_570): $475.92 spend, 66 qualifying outcomes ($7.21/outcome), 28/399 (7.02% passed <= 8.0%); arm_02 (ad_155; delivery_571): $475.92 spend, 150 qualifying outcomes ($3.17/outcome), 35/515 (6.8% pass\",\"source_id\":\"ab-test_347\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_347\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Added an opening line to the existing ad copy\",\"The CTA changed from “Check trade-in value” to “Learn More”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"arm_01 (ad_37; delivery_570): $475.92 spend, 66 qualifying outcomes ($7.21/outcome), 28/399 (7.02% passed <= 8.0%); arm_02 (ad_155; delivery_571): $475.92 spend, 150 qualifying outcomes ($3.17/outcome), 35/515 (6.8% passed <= 8.0%). Multiple differences or assignment caveats were present, so results apply to the tested variants as a whole rather than a single isolated element.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_155\",\"Treatment: ad_155 with updated isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Check trade)\"],\"varied\":[\"isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Check trade)\"],\"held_fixed\":[\"California audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and invalid_estimate_rate remains <= 8.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_347\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary constraint invalid_estimate_rate <= 8.0% as of 2026-11-07.\"},{\"source_id\":\"dataset/campaign_briefs/apple.md\",\"detail\":\"Campaign brief: Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition. | Up to USD 390 of the total. | Within four days of the reporting cutoff and before the modeled trade-in values cha\"},{\"source_id\":\"scope_158\",\"detail\":\"Eligible California scope; allocated $155 (scope cap $155).\"},{\"source_id\":\"outcome-report_1198\",\"detail\":\"ad_155 in California: 150 qualifying first_completed_eligible_trade_in_estimate outcomes on $475.92 spend.\"},{\"source_id\":\"secondary-report_662\",\"detail\":\"ad_155 secondary invalid_estimate_rate: 35/515 (6.8%).\"},{\"source_id\":\"scope_159\",\"detail\":\"Scope New York is ineligible (eligible=0) despite 180 historical outcomes.\"},{\"source_id\":\"ab-test_347\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_155 in California (scope_158) for $155 ($3.17/outcome; invalid_estimate_rate 6.8% <= 8.0%)."
+  }
+}

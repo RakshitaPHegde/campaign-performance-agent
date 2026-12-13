@@ -1,0 +1,151 @@
+{
+  "case_id": "case_490",
+  "campaign_id": "campaign_17",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-04-22",
+  "decision_deadline": "2026-04-26",
+  "retrieval": {
+    "scope_ids": [
+      "scope_317",
+      "scope_318"
+    ],
+    "delivery_ids": [
+      "delivery_795",
+      "delivery_796",
+      "delivery_797"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1589",
+      "outcome-report_1590",
+      "outcome-report_1591",
+      "outcome-report_1592",
+      "outcome-report_1593",
+      "outcome-report_1594"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_864",
+      "secondary-report_865",
+      "secondary-report_866"
+    ],
+    "active_limit_ids": [
+      "ad-limit_55"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+      "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+      "media/renault/discover-kangoo-28046608111677272.jpg",
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_317"
+        },
+        "allocation_usd": 85
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_318"
+        },
+        "allocation_usd": 78
+      }
+    ],
+    "unallocated_budget_usd": 41,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_317"
+      },
+      "spend_usd": 104.0,
+      "qualifying_outcomes": 23,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.52,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 16.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 8,
+        "denominator": 50
+      }
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_317"
+      },
+      "spend_usd": 104.0,
+      "qualifying_outcomes": 30,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 20.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": false,
+        "numerator": 12,
+        "denominator": 58
+      }
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_318"
+      },
+      "spend_usd": 104.0,
+      "qualifying_outcomes": 16,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.22,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 7,
+        "denominator": 46
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_490",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_317\"},\"allocation_usd\":85},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_318\"},\"allocation_usd\":78}]",
+    "unallocated_budget_usd": 41,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_317\"},\"spend_usd\":104.0,\"qualifying_outcomes\":23,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":8,\"denominator\":50}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_317\"},\"spend_usd\":104.0,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":20.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":false,\"numerator\":12,\"denominator\":58}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_318\"},\"spend_usd\":104.0,\"qualifying_outcomes\":16,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.22,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":7,\"denominator\":46}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"ad copy / creative framing\",\"reference\":\"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\",\"proposed_change\":\"Create a single-variable variant of ad_75 testing the requested ad copy / creative framing change while keeping CTA ('Learn More'), audience, placement, and offer fixed.\",\"reason\":\"Builds on verified winner ad_75 (1 delivery cohort(s)) within brief allowance (Up to USD 420 of the total.).\",\"source_id\":\"ad_75\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_75\",\"Treatment: ad_75 with updated ad copy / creative framing\"],\"varied\":[\"ad copy / creative framing\"],\"held_fixed\":[\"Greater London audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and dealer_no_show_rate remains <= 18.0%.\",\"estimated_cost_usd\":56,\"available_for_test_usd\":41,\"fits_budget\":false}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_490\",\"detail\":\"Budget $204, objective cost_per_outcome, secondary constraint dealer_no_show_rate <= 18.0% as of 2026-04-22.\"},{\"source_id\":\"dataset/campaign_briefs/renault.md\",\"detail\":\"Campaign brief: One attended test drive in the featured trim per eligible business. | Up to USD 420 of the total. | Within four days of the reporting cutoff and before the next dealer appointment release.\"},{\"source_id\":\"scope_317\",\"detail\":\"Eligible Greater London scope; allocated $85 (scope cap $103).\"},{\"source_id\":\"outcome-report_1589\",\"detail\":\"ad_75 in Greater London: 23 qualifying attended_eligible_kangoo_e_tech_test_drive outcomes on $104 spend.\"},{\"source_id\":\"secondary-report_864\",\"detail\":\"ad_75 secondary dealer_no_show_rate: 8/50 (16.0%).\"},{\"source_id\":\"ad-limit_55\",\"detail\":\"Signed placement clearance for the current rollout.\"},{\"source_id\":\"scope_318\",\"detail\":\"Eligible West Midlands scope; allocated $78 (scope cap $78).\"},{\"source_id\":\"outcome-report_1591\",\"detail\":\"ad_76 in West Midlands: 16 qualifying attended_eligible_kangoo_e_tech_test_drive outcomes on $104 spend.\"},{\"source_id\":\"secondary-report_865\",\"detail\":\"ad_76 secondary dealer_no_show_rate: 7/46 (15.22%).\"},{\"source_id\":\"secondary-report_866\",\"detail\":\"ad_76 in Greater London failed secondary limit at 12/58 (20.69%).\"}]",
+    "rationale": "Fund ad_75 in Greater London (scope_317) for $85 ($4.52/outcome; dealer_no_show_rate 16.0% <= 18.0%); Fund ad_76 in West Midlands (scope_318) for $78 ($6.50/outcome; dealer_no_show_rate 15.22% <= 18.0%). Excluded limit failures: ad_76 (Greater London) missed limit at 20.69%. Proposed test costs $56, which exceeds the $41 remaining rollout balance. Leave $41 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

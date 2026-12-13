@@ -1,0 +1,130 @@
+{
+  "case_id": "case_416",
+  "campaign_id": "campaign_23",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-10-21",
+  "decision_deadline": "2026-10-24",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1429",
+      "scope_1430"
+    ],
+    "delivery_ids": [
+      "delivery_2436",
+      "delivery_2437"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_5107",
+      "outcome-report_5108",
+      "outcome-report_5109",
+      "outcome-report_5110"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2447",
+      "secondary-report_2448"
+    ],
+    "active_limit_ids": [
+      "ad-limit_582",
+      "ad-limit_583"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/square/merchant-payment-setup-1430259711995845.jpg",
+      "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+      "media/stripe/get-paid-without-code-956203527035969.mp4",
+      "media/stripe/share-a-payment-link-1683921193299585.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1429"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1430"
+        },
+        "allocation_usd": 45
+      }
+    ],
+    "unallocated_budget_usd": 15,
+    "shared_cap_applied": {
+      "ad_ids": [
+        "ad_107",
+        "ad_108"
+      ],
+      "effective_on": "2026-10-20",
+      "max_spend_usd": 125.0
+    }
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope": {
+        "scope_id": "scope_1429"
+      },
+      "spend_usd": 361.72,
+      "qualifying_outcomes": 100,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true,
+        "numerator": 0,
+        "denominator": 497
+      }
+    },
+    {
+      "ad_variant_id": "ad_108",
+      "scope": {
+        "scope_id": "scope_1430"
+      },
+      "spend_usd": 361.72,
+      "qualifying_outcomes": 76,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.76,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true,
+        "numerator": 0,
+        "denominator": 416
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_416",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_1429\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_1430\"},\"allocation_usd\":45}]",
+    "unallocated_budget_usd": 15,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_1429\"},\"spend_usd\":361.72,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true,\"numerator\":0,\"denominator\":497}},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_1430\"},\"spend_usd\":361.72,\"qualifying_outcomes\":76,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.76,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true,\"numerator\":0,\"denominator\":416}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_107\",\"element\":\"creative cue / opening sequence\",\"reference\":\"Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\",\"proposed_change\":\"Design a controlled two-arm test answering: 'should test mode be shown before the first payment interaction?' while holding all other elements fixed.\",\"reason\":\"Isolates the single creative change on top-performing ad_107 without confounding offer, CTA, or audience.\",\"source_id\":\"ad_107\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_107\",\"Treatment: ad_107 with updated creative cue / opening sequence\"],\"varied\":[\"creative cue / opening sequence\"],\"held_fixed\":[\"US Eastern audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and live_mode_misrouting_rate remains <= 2.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_416\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary constraint live_mode_misrouting_rate <= 2.0% as of 2026-10-21.\"},{\"source_id\":\"dataset/campaign_briefs/stripe.md\",\"detail\":\"Campaign brief: The first completed Stripe test checkout on the Payment Link for the assigned exercise. | Up to USD 310 of the total. | Within three days of the reporting cutoff, using settled test-mode events.\"},{\"source_id\":\"scope_1429\",\"detail\":\"Eligible US Eastern scope; allocated $80.\"},{\"source_id\":\"outcome-report_5108\",\"detail\":\"ad_107 in US Eastern: 100 qualifying first_completed_assigned_test_mode_checkout outcomes on $361.72 spend.\"},{\"source_id\":\"secondary-report_2447\",\"detail\":\"ad_107 secondary live_mode_misrouting_rate: 0/497 (0.0%).\"},{\"source_id\":\"ad-limit_582\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"scope_1430\",\"detail\":\"Eligible US Pacific scope; allocated $45.\"},{\"source_id\":\"outcome-report_5110\",\"detail\":\"ad_108 in US Pacific: 76 qualifying first_completed_assigned_test_mode_checkout outcomes on $361.72 spend.\"},{\"source_id\":\"secondary-report_2448\",\"detail\":\"ad_108 secondary live_mode_misrouting_rate: 0/416 (0.0%).\"},{\"source_id\":\"ad-limit_583\",\"detail\":\"Current signed spend clearance for this placement.\"}]",
+    "rationale": "Fund ad_107 in US Eastern (scope_1429) for $80 ($3.62/outcome; live_mode_misrouting_rate 0.0% <= 2.0%); Fund ad_108 in US Pacific (scope_1430) for $45 ($4.76/outcome; live_mode_misrouting_rate 0.0% <= 2.0%). Combined spend across ad_107, ad_108 respects the active shared cap of $125 effective 2026-10-20. Leave $15 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

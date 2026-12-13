@@ -1,0 +1,116 @@
+{
+  "case_id": "case_189",
+  "campaign_id": "campaign_30",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-11-13",
+  "decision_deadline": "2026-11-16",
+  "retrieval": {
+    "scope_ids": [
+      "scope_415",
+      "scope_416"
+    ],
+    "delivery_ids": [
+      "delivery_946",
+      "delivery_947",
+      "delivery_948"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1930",
+      "outcome-report_1934",
+      "outcome-report_1932",
+      "outcome-report_1933",
+      "outcome-report_1935",
+      "outcome-report_1936"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2516",
+      "secondary-report_1015",
+      "secondary-report_2517",
+      "secondary-report_1016",
+      "secondary-report_1017"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/github/automate-release-notes-1123269653856922.mp4",
+      "media/github/one-patch-every-repo-1029248403561261.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_415"
+      },
+      "spend_usd": 559.38,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.66,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": 83.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 82.0,
+        "meets_limit": true,
+        "numerator": 50,
+        "denominator": 60
+      }
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_415"
+      },
+      "spend_usd": 559.38,
+      "qualifying_outcomes": 108,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.18,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": ">=",
+        "limit": 82.0,
+        "meets_limit": null,
+        "denominator": 0
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_189",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_415\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_415\"},\"spend_usd\":559.38,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"value\":83.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":82.0,\"meets_limit\":true,\"numerator\":50,\"denominator\":60}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_415\"},\"spend_usd\":559.38,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\">=\",\"limit\":82.0,\"meets_limit\":null,\"denominator\":0}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_189\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary constraint correct_practice_org_share_of_workflow_starts >= 82.0% as of 2026-11-13.\"},{\"source_id\":\"dataset/campaign_briefs/github.md\",\"detail\":\"Campaign brief: One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output. | Up to USD 260 of the total. | Within three days of the reporting cutoff and after workflow ver\"},{\"source_id\":\"scope_415\",\"detail\":\"Eligible Northeast scope; allocated $130 (scope cap $130).\"},{\"source_id\":\"outcome-report_1934\",\"detail\":\"ad_139 in Northeast: 84 qualifying first_verified_assigned_workflow_after_install outcomes on $559.38 spend.\"},{\"source_id\":\"secondary-report_2516\",\"detail\":\"ad_139 secondary correct_practice_org_share_of_workflow_starts: 50/60 (83.33%).\"},{\"source_id\":\"secondary-report_2517\",\"detail\":\"ad_140 in Northeast has pending secondary report (settles_on=2026-11-18).\"},{\"source_id\":\"scope_416\",\"detail\":\"Scope Warsaw is ineligible (eligible=0) despite 174 historical outcomes.\"}]",
+    "rationale": "Fund ad_139 in Northeast (scope_415) for $130 ($6.66/outcome; correct_practice_org_share_of_workflow_starts 83.33% >= 82.0%). Pending reports excluded at cutoff: ad_140 (Northeast) settles 2026-11-18."
+  }
+}

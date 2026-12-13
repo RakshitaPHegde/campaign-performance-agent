@@ -1,0 +1,118 @@
+{
+  "case_id": "case_371",
+  "campaign_id": "campaign_17",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-04-26",
+  "decision_deadline": "2026-04-30",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1261",
+      "scope_1262"
+    ],
+    "delivery_ids": [
+      "delivery_2208",
+      "delivery_2209",
+      "delivery_2210"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4640",
+      "outcome-report_4645",
+      "outcome-report_4639",
+      "outcome-report_4642",
+      "outcome-report_4641",
+      "outcome-report_4644",
+      "outcome-report_4643"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2239",
+      "secondary-report_2240",
+      "secondary-report_2241"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+      "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+      "media/renault/discover-kangoo-28046608111677272.jpg",
+      "media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1261"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_1261"
+      },
+      "spend_usd": 600.88,
+      "qualifying_outcomes": 120,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.01,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 14.29,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 25,
+        "denominator": 175
+      }
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_1261"
+      },
+      "spend_usd": 600.88,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 14.06,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 27,
+        "denominator": 192
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_371",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1261\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1261\"},\"spend_usd\":600.88,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":25,\"denominator\":175}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1261\"},\"spend_usd\":600.88,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":27,\"denominator\":192}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"peer creative angle\",\"reference\":\"Ford Pro UK (ad_77, CTA 'Book Now'): Take the road less paved. Experience a 72-hour test drive in the Ranger Plug-In Hybrid.\",\"proposed_change\":\"Test an approved client-eligible version of the Ford Pro UK creative angle without bundling unapproved peer incentives or cross-campaign offers.\",\"reason\":\"Peer ad ad_77 cannot benchmark client returns/outcomes directly because offers, audiences, and measurement definitions differ, so any borrowed framing must be tested on the client's own cohort.\",\"source_id\":\"delivery_2211\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_371\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary constraint dealer_no_show_rate <= 18.0% as of 2026-04-26.\"},{\"source_id\":\"dataset/campaign_briefs/renault.md\",\"detail\":\"Campaign brief: One attended test drive in the featured trim per eligible business. | Up to USD 420 of the total. | Within four days of the reporting cutoff and before the next dealer appointment release.\"},{\"source_id\":\"scope_1261\",\"detail\":\"Eligible Greater London scope; allocated $155 (scope cap $155).\"},{\"source_id\":\"outcome-report_4640\",\"detail\":\"ad_75 in Greater London: 120 qualifying attended_eligible_kangoo_e_tech_test_drive outcomes on $600.88 spend.\"},{\"source_id\":\"secondary-report_2239\",\"detail\":\"ad_75 secondary dealer_no_show_rate: 25/175 (14.29%).\"},{\"source_id\":\"scope_1262\",\"detail\":\"Scope West Midlands is ineligible (eligible=0) despite 200 historical outcomes.\"},{\"source_id\":\"ad_77\",\"detail\":\"Peer creative from Ford Pro UK: CTA 'Book Now'.\"},{\"source_id\":\"delivery_2211\",\"detail\":\"Peer delivery reference ($85.0 spend, 270 clicks / 9000 impressions).\"}]",
+    "rationale": "Fund ad_75 in Greater London (scope_1261) for $155 ($5.01/outcome; dealer_no_show_rate 14.29% <= 18.0%)."
+  }
+}

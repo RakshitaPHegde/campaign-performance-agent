@@ -1,0 +1,118 @@
+{
+  "case_id": "case_229",
+  "campaign_id": "campaign_04",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-12-13",
+  "decision_deadline": "2026-12-15",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1177",
+      "scope_1178"
+    ],
+    "delivery_ids": [
+      "delivery_2093",
+      "delivery_2094",
+      "delivery_2095"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4397",
+      "outcome-report_4396",
+      "outcome-report_4402",
+      "outcome-report_4399",
+      "outcome-report_4398",
+      "outcome-report_4401",
+      "outcome-report_4400"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2143",
+      "secondary-report_2144",
+      "secondary-report_2145"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "media/lindt/christmas-gifts-delivered-1155160400293009.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_1177"
+      },
+      "spend_usd": 1011.24,
+      "qualifying_outcomes": 126,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.03,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 400
+      }
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_1177"
+      },
+      "spend_usd": 1011.24,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 27,
+        "denominator": 468
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_229",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1177\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1177\"},\"spend_usd\":1011.24,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":400}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1177\"},\"spend_usd\":1011.24,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":27,\"denominator\":468}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"element\":\"peer creative angle\",\"reference\":\"Lindt (ad_20, CTA 'Shop Now'): 🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully \",\"proposed_change\":\"Test an approved client-eligible version of the Lindt creative angle without bundling unapproved peer incentives or cross-campaign offers.\",\"reason\":\"Peer ad ad_20 cannot benchmark client returns/outcomes directly because offers, audiences, and measurement definitions differ, so any borrowed framing must be tested on the client's own cohort.\",\"source_id\":\"delivery_2050\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_229\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary constraint rejected_eligible_area_claim_rate <= 8.0% as of 2026-12-13.\"},{\"source_id\":\"dataset/campaign_briefs/cadbury.md\",\"detail\":\"Campaign brief: One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once. | Up to USD 320 of the total. | Within 48 hours of the reporting cutoff and b\"},{\"source_id\":\"scope_1177\",\"detail\":\"Eligible Greater London scope; allocated $135 (scope cap $135).\"},{\"source_id\":\"outcome-report_4397\",\"detail\":\"ad_21 in Greater London: 126 qualifying confirmed_eligible_gift_claim outcomes on $1011.24 spend.\"},{\"source_id\":\"secondary-report_2143\",\"detail\":\"ad_21 secondary rejected_eligible_area_claim_rate: 16/400 (4.0%).\"},{\"source_id\":\"scope_1178\",\"detail\":\"Scope West Midlands is ineligible (eligible=0) despite 216 historical outcomes.\"},{\"source_id\":\"ad_20\",\"detail\":\"Peer creative from Lindt: CTA 'Shop Now'.\"},{\"source_id\":\"delivery_2050\",\"detail\":\"Peer delivery reference ($735.84 spend, 1539 clicks / 58023 impressions).\"}]",
+    "rationale": "Fund ad_21 in Greater London (scope_1177) for $135 ($8.03/outcome; rejected_eligible_area_claim_rate 4.0% <= 8.0%)."
+  }
+}

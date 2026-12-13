@@ -1,0 +1,115 @@
+{
+  "case_id": "case_451",
+  "campaign_id": "campaign_11",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-12-18",
+  "decision_deadline": "2026-12-21",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1294",
+      "scope_1295"
+    ],
+    "delivery_ids": [
+      "delivery_2256",
+      "delivery_2257",
+      "delivery_2258"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4740",
+      "outcome-report_4741",
+      "outcome-report_4742",
+      "outcome-report_4743",
+      "outcome-report_4744",
+      "outcome-report_4745"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2281",
+      "secondary-report_2282",
+      "secondary-report_2283"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1294"
+      },
+      "spend_usd": 719.12,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "net_value",
+        "value": 1568.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 416
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_1294"
+      },
+      "spend_usd": 719.12,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "net_value",
+        "value": 1568.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.92,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 488
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_451",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1294\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1294\"},\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"net_value\",\"value\":1568.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":416}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1294\"},\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"net_value\",\"value\":1568.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.92,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":488}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_50\",\"element\":\"placement-cleared creative & CTA\",\"reference\":\"CTA 'Shop now'; copy: Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.; asset: media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4 (video asset 640x360, 15.02s)\",\"proposed_change\":\"Keep ad_50 compliant with placement specification: the shipped creative to use Cozy Cottage unboxing or gift-focused copy\",\"reason\":\"Required by active placement clearance and aligned with campaign goal (One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.).\",\"source_id\":\"ad_50\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_451\",\"detail\":\"Budget $125, objective net_value, secondary constraint late_gift_delivery_rate <= 8.0% as of 2026-12-18.\"},{\"source_id\":\"dataset/campaign_briefs/barnes-and-noble.md\",\"detail\":\"Campaign brief: One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window. | Up to USD 220 of the total. | Within three days of the reporting cutoff and before the last eligible gift-delive\"},{\"source_id\":\"scope_1294\",\"detail\":\"Eligible Northeast scope; allocated $125 (scope cap $125).\"},{\"source_id\":\"outcome-report_4741\",\"detail\":\"ad_50 in Northeast: 88 qualifying retained_eligible_playset_order outcomes on $719.12 spend.\"},{\"source_id\":\"secondary-report_2281\",\"detail\":\"ad_50 secondary late_gift_delivery_rate: 24/416 (5.77%).\"},{\"source_id\":\"scope_1295\",\"detail\":\"Scope Midwest is ineligible (eligible=0) despite 136 historical outcomes.\"}]",
+    "rationale": "Fund ad_50 in Northeast (scope_1294) for $125 (net value $1568.88; late_gift_delivery_rate 5.77% <= 8.0%)."
+  }
+}

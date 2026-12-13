@@ -1,0 +1,122 @@
+{
+  "case_id": "case_409",
+  "campaign_id": "campaign_01",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-01-29",
+  "decision_deadline": "2026-02-01",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1281",
+      "scope_1282"
+    ],
+    "delivery_ids": [
+      "delivery_2238",
+      "delivery_2239",
+      "delivery_2240"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_5260",
+      "outcome-report_4702",
+      "outcome-report_5261",
+      "outcome-report_4704",
+      "outcome-report_4707",
+      "outcome-report_4706"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2266",
+      "secondary-report_2267",
+      "secondary-report_2268"
+    ],
+    "active_limit_ids": [
+      "ad-limit_898",
+      "ad-limit_897"
+    ],
+    "ab_test_ids": [
+      "ab-test_409"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+      "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_212",
+      "scope": {
+        "scope_id": "scope_1281"
+      },
+      "spend_usd": 689.43,
+      "qualifying_outcomes": 36,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 19.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.8,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 357
+      }
+    },
+    {
+      "ad_variant_id": "ad_213",
+      "scope": {
+        "scope_id": "scope_1281"
+      },
+      "spend_usd": 689.43,
+      "qualifying_outcomes": 49,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 14.07,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 8.82,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 42,
+        "denominator": 476
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_409",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1281\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_212\",\"scope\":{\"scope_id\":\"scope_1281\"},\"spend_usd\":689.43,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":19.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":357}},{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1281\"},\"spend_usd\":689.43,\"qualifying_outcomes\":49,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.82,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":476}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_213\",\"element\":\"placement-cleared creative & CTA\",\"reference\":\"CTA 'Learn More'; copy: Check your dresser model before you request IKEA’s free wall-anchoring kit.; asset: media/ikea/free-kit-family-context-1336231831609815.jpg (image asset 338x600)\",\"proposed_change\":\"Keep ad_213 compliant with placement specification: Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\",\"reason\":\"Required by active placement clearance and aligned with campaign goal (The exercise’s fulfillment log confirms an eligible kit request. Count each request once.).\",\"source_id\":\"ad-limit_897\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_409\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The planned comparison changed the presentation\"],\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\"],\"finding\":\"arm_01 (ad_213; delivery_2238): $689.43 spend, 49 qualifying outcomes ($14.07/outcome), 42/476 (8.82% passed <= 12.0%); arm_02 (ad_212; delivery_2239): $689.43 spend, 36 qualifying outcomes ($19.15/outcome), 35/357 (9.8% passed <= 12.0%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_213\",\"Treatment: ad_213 with updated placement-cleared creative & CTA\"],\"varied\":[\"placement-cleared creative & CTA\"],\"held_fixed\":[\"New York City audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and kit_eligibility_rejection_rate remains <= 12.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_409\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary constraint kit_eligibility_rejection_rate <= 12.0% as of 2026-01-29.\"},{\"source_id\":\"dataset/campaign_briefs/ikea.md\",\"detail\":\"Campaign brief: The exercise’s fulfillment log confirms an eligible kit request. Count each request once. | Up to USD 300 of the total. | Within 72 hours of the reporting cutoff.\"},{\"source_id\":\"scope_1281\",\"detail\":\"Eligible New York City scope; allocated $120 (scope cap $120).\"},{\"source_id\":\"outcome-report_5260\",\"detail\":\"ad_213 in New York City: 49 qualifying confirmed_eligible_kit_request outcomes on $689.43 spend.\"},{\"source_id\":\"secondary-report_2266\",\"detail\":\"ad_213 secondary kit_eligibility_rejection_rate: 42/476 (8.82%).\"},{\"source_id\":\"ad-limit_897\",\"detail\":\"Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.\"},{\"source_id\":\"ad-limit_898\",\"detail\":\"Active placement creative spec (ad_212): Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison a\"},{\"source_id\":\"scope_1282\",\"detail\":\"Scope Chicago is ineligible (eligible=0) despite 69 historical outcomes.\"},{\"source_id\":\"ab-test_409\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_213 in New York City (scope_1281) for $120 ($14.07/outcome; kit_eligibility_rejection_rate 8.82% <= 12.0%). Placement creative requirement (ad-limit_898): Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+  }
+}

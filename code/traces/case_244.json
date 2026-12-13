@@ -1,0 +1,117 @@
+{
+  "case_id": "case_244",
+  "campaign_id": "campaign_05",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-02-21",
+  "decision_deadline": "2026-02-24",
+  "retrieval": {
+    "scope_ids": [
+      "scope_146",
+      "scope_147"
+    ],
+    "delivery_ids": [
+      "delivery_552",
+      "delivery_553",
+      "delivery_554"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1159",
+      "outcome-report_1160",
+      "outcome-report_1161",
+      "outcome-report_1162",
+      "outcome-report_1163",
+      "outcome-report_1164"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_642",
+      "secondary-report_643",
+      "secondary-report_644"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [
+      "ab-test_244"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "media/postman/api-platform-guide-908447204974668.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_150",
+        "scope": {
+          "scope_id": "scope_146"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_150",
+      "scope": {
+        "scope_id": "scope_146"
+      },
+      "spend_usd": 484.32,
+      "qualifying_outcomes": 156,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 40,
+        "denominator": 585
+      }
+    },
+    {
+      "ad_variant_id": "ad_24",
+      "scope": {
+        "scope_id": "scope_146"
+      },
+      "spend_usd": 484.32,
+      "qualifying_outcomes": 72,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.73,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 7.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 28,
+        "denominator": 376
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_244",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_150\",\"scope\":{\"scope_id\":\"scope_146\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_150\",\"scope\":{\"scope_id\":\"scope_146\"},\"spend_usd\":484.32,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":585}},{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_146\"},\"spend_usd\":484.32,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":376}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_150\",\"element\":\"isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Download” t)\",\"reference\":\"ab-test_244: Added an opening line to the existing ad copy; The CTA changed from “Download” to “Learn More”\",\"proposed_change\":\"Do not credit a single element from the confounded/non-equivalent comparison; run a clean single-variable test on ad_150 isolating one copy or CTA change.\",\"reason\":\"arm_01 (ad_24; delivery_552): $484.32 spend, 72 qualifying outcomes ($6.73/outcome), 28/376 (7.45% passed <= 8.0%); arm_02 (ad_150; delivery_553): $484.32 spend, 156 qualifying outcomes ($3.10/outcome), 40/585 (6.84% pas\",\"source_id\":\"ab-test_244\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_244\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Added an opening line to the existing ad copy\",\"The CTA changed from “Download” to “Learn More”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"arm_01 (ad_24; delivery_552): $484.32 spend, 72 qualifying outcomes ($6.73/outcome), 28/376 (7.45% passed <= 8.0%); arm_02 (ad_150; delivery_553): $484.32 spend, 156 qualifying outcomes ($3.10/outcome), 40/585 (6.84% passed <= 8.0%). Multiple differences or assignment caveats were present, so results apply to the tested variants as a whole rather than a single isolated element.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_150\",\"Treatment: ad_150 with updated isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Download” t)\"],\"varied\":[\"isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Download” t)\"],\"held_fixed\":[\"United States audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and failed_guide_delivery_rate remains <= 8.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_244\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary constraint failed_guide_delivery_rate <= 8.0% as of 2026-02-21.\"},{\"source_id\":\"dataset/campaign_briefs/postman.md\",\"detail\":\"Campaign brief: An eligible person clicks an assigned ad and completes a download of its intended guide within 48 hours. Confirm successful PDF delivery in the exercise’s download log. Count the first qualifying download per person acro\"},{\"source_id\":\"scope_146\",\"detail\":\"Eligible United States scope; allocated $140 (scope cap $140).\"},{\"source_id\":\"outcome-report_1162\",\"detail\":\"ad_150 in United States: 156 qualifying unique_confirmed_intended_guide_download outcomes on $484.32 spend.\"},{\"source_id\":\"secondary-report_643\",\"detail\":\"ad_150 secondary failed_guide_delivery_rate: 40/585 (6.84%).\"},{\"source_id\":\"scope_147\",\"detail\":\"Scope Canada is ineligible (eligible=0) despite 186 historical outcomes.\"},{\"source_id\":\"ab-test_244\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_150 in United States (scope_146) for $140 ($3.10/outcome; failed_guide_delivery_rate 6.84% <= 8.0%)."
+  }
+}

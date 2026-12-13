@@ -1,0 +1,113 @@
+{
+  "case_id": "case_87",
+  "campaign_id": "campaign_03",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-06-02",
+  "decision_deadline": "2026-06-04",
+  "retrieval": {
+    "scope_ids": [
+      "scope_360"
+    ],
+    "delivery_ids": [
+      "delivery_861",
+      "delivery_862"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1735",
+      "outcome-report_1738",
+      "outcome-report_1736",
+      "outcome-report_1737"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_930",
+      "secondary-report_931"
+    ],
+    "active_limit_ids": [
+      "ad-limit_77"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+      "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_360"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_360"
+      },
+      "spend_usd": 77.87,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.99,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 8,
+        "denominator": 102
+      }
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_360"
+      },
+      "spend_usd": 77.87,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 122
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_87",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_360\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_360\"},\"spend_usd\":77.87,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":8,\"denominator\":102}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_360\"},\"spend_usd\":77.87,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":9,\"denominator\":122}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_87\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary constraint seven_day_uninstall_rate <= 10.0% as of 2026-06-02.\"},{\"source_id\":\"dataset/campaign_briefs/starbucks.md\",\"detail\":\"Campaign brief: A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the e\"},{\"source_id\":\"scope_360\",\"detail\":\"Eligible Seattle scope; allocated $65 (scope cap $130).\"},{\"source_id\":\"outcome-report_1737\",\"detail\":\"ad_12 in Seattle: 13 qualifying first_fulfilled_attributed_app_order outcomes on $77.87 spend.\"},{\"source_id\":\"secondary-report_931\",\"detail\":\"ad_12 secondary seven_day_uninstall_rate: 8/102 (7.84%).\"},{\"source_id\":\"ad-limit_77\",\"detail\":\"Current approved ceiling for this delivery line.\"}]",
+    "rationale": "Fund ad_12 in Seattle (scope_360) for $65 ($5.99/outcome; seven_day_uninstall_rate 7.84% <= 10.0%). Leave $65 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

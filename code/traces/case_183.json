@@ -1,0 +1,178 @@
+{
+  "case_id": "case_183",
+  "campaign_id": "campaign_11",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-12-19",
+  "decision_deadline": "2026-12-22",
+  "retrieval": {
+    "scope_ids": [
+      "scope_749",
+      "scope_750",
+      "scope_751"
+    ],
+    "delivery_ids": [
+      "delivery_1461",
+      "delivery_1462",
+      "delivery_1463",
+      "delivery_1464",
+      "delivery_1465",
+      "delivery_1466"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3073",
+      "outcome-report_3074",
+      "outcome-report_3075",
+      "outcome-report_3076",
+      "outcome-report_3077",
+      "outcome-report_3078",
+      "outcome-report_3079",
+      "outcome-report_3080",
+      "outcome-report_3081",
+      "outcome-report_3082",
+      "outcome-report_3083",
+      "outcome-report_3084"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1530",
+      "secondary-report_1531",
+      "secondary-report_1532",
+      "secondary-report_1533",
+      "secondary-report_1534",
+      "secondary-report_1535"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+      "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_749"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_749"
+      },
+      "spend_usd": 606.42,
+      "qualifying_outcomes": 132,
+      "primary": {
+        "name": "net_value",
+        "value": 2825.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 3.57,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 336
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_749"
+      },
+      "spend_usd": 606.42,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "net_value",
+        "value": 1577.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 306
+      }
+    },
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_750"
+      },
+      "spend_usd": 606.42,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "net_value",
+        "value": 1421.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 6.02,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 60,
+        "denominator": 996
+      }
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_750"
+      },
+      "spend_usd": 606.42,
+      "qualifying_outcomes": 156,
+      "primary": {
+        "name": "net_value",
+        "value": 3449.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 396
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_183",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_749\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_749\"},\"spend_usd\":606.42,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"net_value\",\"value\":2825.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":3.57,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":336}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_749\"},\"spend_usd\":606.42,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"net_value\",\"value\":1577.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":306}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_750\"},\"spend_usd\":606.42,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"net_value\",\"value\":1421.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":6.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":60,\"denominator\":996}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_750\"},\"spend_usd\":606.42,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"net_value\",\"value\":3449.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":396}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_183\",\"detail\":\"Budget $125, objective net_value, secondary constraint late_gift_delivery_rate <= 8.0% as of 2026-12-19.\"},{\"source_id\":\"dataset/campaign_briefs/barnes-and-noble.md\",\"detail\":\"Campaign brief: One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window. | Up to USD 220 of the total. | Within three days of the reporting cutoff and before the last eligible gift-delive\"},{\"source_id\":\"scope_749\",\"detail\":\"Eligible Northeast scope; allocated $125 (scope cap $125).\"},{\"source_id\":\"outcome-report_3074\",\"detail\":\"ad_50 in Northeast: 132 qualifying retained_eligible_playset_order outcomes on $606.42 spend.\"},{\"source_id\":\"secondary-report_1530\",\"detail\":\"ad_50 secondary late_gift_delivery_rate: 12/336 (3.57%).\"},{\"source_id\":\"scope_751\",\"detail\":\"Scope Midwest is ineligible (eligible=0) despite 150 historical outcomes.\"}]",
+    "rationale": "Fund ad_50 in Northeast (scope_749) for $125 (net value $2825.58; late_gift_delivery_rate 3.57% <= 8.0%)."
+  }
+}

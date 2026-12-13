@@ -1,0 +1,117 @@
+{
+  "case_id": "case_209",
+  "campaign_id": "campaign_12",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-01-15",
+  "decision_deadline": "2026-01-19",
+  "retrieval": {
+    "scope_ids": [
+      "scope_425",
+      "scope_426"
+    ],
+    "delivery_ids": [
+      "delivery_961",
+      "delivery_962",
+      "delivery_963"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1966",
+      "outcome-report_1965",
+      "outcome-report_1968",
+      "outcome-report_1967",
+      "outcome-report_1971",
+      "outcome-report_1970"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1030",
+      "secondary-report_2506",
+      "secondary-report_1031",
+      "secondary-report_2508",
+      "secondary-report_1032"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_425"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_425"
+      },
+      "spend_usd": 425.46,
+      "qualifying_outcomes": 150,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.84,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "target_company_share_of_booked_demos",
+        "value": 77.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 80.0,
+        "meets_limit": false,
+        "numerator": 93,
+        "denominator": 120
+      }
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_425"
+      },
+      "spend_usd": 425.46,
+      "qualifying_outcomes": 114,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.73,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "target_company_share_of_booked_demos",
+        "value": 82.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 80.0,
+        "meets_limit": true,
+        "numerator": 99,
+        "denominator": 120
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_209",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_425\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_425\"},\"spend_usd\":425.46,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"value\":77.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":80.0,\"meets_limit\":false,\"numerator\":93,\"denominator\":120}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_425\"},\"spend_usd\":425.46,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"value\":82.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":80.0,\"meets_limit\":true,\"numerator\":99,\"denominator\":120}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_209\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary constraint target_company_share_of_booked_demos >= 80.0% as of 2026-01-15.\"},{\"source_id\":\"dataset/campaign_briefs/ramp.md\",\"detail\":\"Campaign brief: Count one attended demo per qualifying company for the featured workflow. | Up to USD 380 of the total. | Within four days of the reporting cutoff, once attendance records have settled.\"},{\"source_id\":\"scope_425\",\"detail\":\"Eligible Northeast scope; allocated $130 (scope cap $130).\"},{\"source_id\":\"outcome-report_1968\",\"detail\":\"ad_55 in Northeast: 114 qualifying attended_qualified_token_spend_demo outcomes on $425.46 spend.\"},{\"source_id\":\"secondary-report_2508\",\"detail\":\"ad_55 secondary target_company_share_of_booked_demos: 99/120 (82.5%).\"},{\"source_id\":\"secondary-report_2506\",\"detail\":\"ad_54 in Northeast failed secondary limit at 93/120 (77.5%).\"},{\"source_id\":\"scope_426\",\"detail\":\"Scope Singapore is ineligible (eligible=0) despite 180 historical outcomes.\"}]",
+    "rationale": "Fund ad_55 in Northeast (scope_425) for $130 ($3.73/outcome; target_company_share_of_booked_demos 82.5% >= 80.0%). Excluded limit failures: ad_54 (Northeast) missed limit at 77.5%."
+  }
+}

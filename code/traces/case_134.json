@@ -1,0 +1,119 @@
+{
+  "case_id": "case_134",
+  "campaign_id": "campaign_04",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-12-12",
+  "decision_deadline": "2026-12-14",
+  "retrieval": {
+    "scope_ids": [
+      "scope_142",
+      "scope_143"
+    ],
+    "delivery_ids": [
+      "delivery_546",
+      "delivery_547",
+      "delivery_548"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1148",
+      "outcome-report_1147",
+      "outcome-report_1150",
+      "outcome-report_1149",
+      "outcome-report_1152",
+      "outcome-report_1151"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_636",
+      "secondary-report_637",
+      "secondary-report_638"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [
+      "ab-test_134"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "media/lindt/christmas-gifts-delivered-1155160400293009.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_148",
+        "scope": {
+          "scope_id": "scope_142"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_148",
+      "scope": {
+        "scope_id": "scope_142"
+      },
+      "spend_usd": 506.16,
+      "qualifying_outcomes": 150,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.37,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 6.54,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 42,
+        "denominator": 642
+      }
+    },
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_142"
+      },
+      "spend_usd": 506.16,
+      "qualifying_outcomes": 66,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.67,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 7.27,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 48,
+        "denominator": 660
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_134",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_148\",\"scope\":{\"scope_id\":\"scope_142\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_148\",\"scope\":{\"scope_id\":\"scope_142\"},\"spend_usd\":506.16,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.37,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.54,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":642}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_142\"},\"spend_usd\":506.16,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":7.27,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":48,\"denominator\":660}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_148\",\"element\":\"isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Learn More”)\",\"reference\":\"ab-test_134: Added an opening line to the existing ad copy; The CTA changed from “Learn More” to “See Details”\",\"proposed_change\":\"Do not credit a single element from the confounded/non-equivalent comparison; run a clean single-variable test on ad_148 isolating one copy or CTA change.\",\"reason\":\"arm_01 (ad_21; delivery_546): $506.16 spend, 66 qualifying outcomes ($7.67/outcome), 48/660 (7.27% passed <= 8.0%); arm_02 (ad_148; delivery_547): $506.16 spend, 150 qualifying outcomes ($3.37/outcome), 42/642 (6.54% pas\",\"source_id\":\"ab-test_134\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_134\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Added an opening line to the existing ad copy\",\"The CTA changed from “Learn More” to “See Details”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"arm_01 (ad_21; delivery_546): $506.16 spend, 66 qualifying outcomes ($7.67/outcome), 48/660 (7.27% passed <= 8.0%); arm_02 (ad_148; delivery_547): $506.16 spend, 150 qualifying outcomes ($3.37/outcome), 42/642 (6.54% passed <= 8.0%). Multiple differences or assignment caveats were present, so results apply to the tested variants as a whole rather than a single isolated element.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_148\",\"Treatment: ad_148 with updated isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Learn More”)\"],\"varied\":[\"isolated single creative change (Added an opening line to the existing ad copy; The CTA changed from “Learn More”)\"],\"held_fixed\":[\"Greater London audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and rejected_eligible_area_claim_rate remains <= 8.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_134\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary constraint rejected_eligible_area_claim_rate <= 8.0% as of 2026-12-12.\"},{\"source_id\":\"dataset/campaign_briefs/cadbury.md\",\"detail\":\"Campaign brief: One eligible participant completes the free-gift flow and receives confirmation that their gift will be sent. Count each confirmed claim once. | Up to USD 320 of the total. | Within 48 hours of the reporting cutoff and b\"},{\"source_id\":\"scope_142\",\"detail\":\"Eligible Greater London scope; allocated $135 (scope cap $135).\"},{\"source_id\":\"outcome-report_1150\",\"detail\":\"ad_148 in Greater London: 150 qualifying confirmed_eligible_gift_claim outcomes on $506.16 spend.\"},{\"source_id\":\"secondary-report_637\",\"detail\":\"ad_148 secondary rejected_eligible_area_claim_rate: 42/642 (6.54%).\"},{\"source_id\":\"scope_143\",\"detail\":\"Scope West Midlands is ineligible (eligible=0) despite 180 historical outcomes.\"},{\"source_id\":\"ab-test_134\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_148 in Greater London (scope_142) for $135 ($3.37/outcome; rejected_eligible_area_claim_rate 6.54% <= 8.0%)."
+  }
+}

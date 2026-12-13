@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+code/cache/
+code/sample_traces/
+code/sample_run_output.csv

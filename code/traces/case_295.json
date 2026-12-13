@@ -1,0 +1,130 @@
+{
+  "case_id": "case_295",
+  "campaign_id": "campaign_01",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-01-30",
+  "decision_deadline": "2026-02-02",
+  "retrieval": {
+    "scope_ids": [
+      "scope_828",
+      "scope_829",
+      "scope_830"
+    ],
+    "delivery_ids": [
+      "delivery_1586",
+      "delivery_1587",
+      "delivery_1588",
+      "delivery_1589",
+      "delivery_1590",
+      "delivery_1591"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3337",
+      "outcome-report_3336",
+      "outcome-report_3339",
+      "outcome-report_3338",
+      "outcome-report_3341",
+      "outcome-report_3340",
+      "outcome-report_3343",
+      "outcome-report_3342",
+      "outcome-report_3345",
+      "outcome-report_3344",
+      "outcome-report_3347",
+      "outcome-report_3346"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1655",
+      "secondary-report_1656",
+      "secondary-report_1657",
+      "secondary-report_1658",
+      "secondary-report_1659",
+      "secondary-report_1660"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+      "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_828"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_828"
+      },
+      "spend_usd": 441.21,
+      "qualifying_outcomes": 119,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.24,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 77,
+        "denominator": 833
+      }
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_828"
+      },
+      "spend_usd": 441.21,
+      "qualifying_outcomes": 63,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.59,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 49,
+        "denominator": 511
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_295",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_828\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_828\"},\"spend_usd\":441.21,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.24,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":77,\"denominator\":833}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_828\"},\"spend_usd\":441.21,\"qualifying_outcomes\":63,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.59,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":49,\"denominator\":511}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_295\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary constraint kit_eligibility_rejection_rate <= 12.0% as of 2026-01-30.\"},{\"source_id\":\"dataset/campaign_briefs/ikea.md\",\"detail\":\"Campaign brief: The exercise’s fulfillment log confirms an eligible kit request. Count each request once. | Up to USD 300 of the total. | Within 72 hours of the reporting cutoff.\"},{\"source_id\":\"scope_828\",\"detail\":\"Eligible New York City scope; allocated $120 (scope cap $120).\"},{\"source_id\":\"outcome-report_3337\",\"detail\":\"ad_01 in New York City: 119 qualifying confirmed_eligible_kit_request outcomes on $441.21 spend.\"},{\"source_id\":\"secondary-report_1655\",\"detail\":\"ad_01 secondary kit_eligibility_rejection_rate: 77/833 (9.24%).\"},{\"source_id\":\"scope_829\",\"detail\":\"Scope New York City is ineligible (eligible=0) despite 56 historical outcomes.\"},{\"source_id\":\"scope_830\",\"detail\":\"Scope Chicago is ineligible (eligible=0) despite 140 historical outcomes.\"}]",
+    "rationale": "Fund ad_01 in New York City (scope_828) for $120 ($3.71/outcome; kit_eligibility_rejection_rate 9.24% <= 12.0%)."
+  }
+}

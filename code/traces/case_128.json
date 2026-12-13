@@ -1,0 +1,119 @@
+{
+  "case_id": "case_128",
+  "campaign_id": "campaign_02",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-12-19",
+  "decision_deadline": "2026-12-22",
+  "retrieval": {
+    "scope_ids": [
+      "scope_133",
+      "scope_134"
+    ],
+    "delivery_ids": [
+      "delivery_532",
+      "delivery_533",
+      "delivery_534"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1119",
+      "outcome-report_1120",
+      "outcome-report_1121",
+      "outcome-report_1122",
+      "outcome-report_1123",
+      "outcome-report_1124"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_621",
+      "secondary-report_622",
+      "secondary-report_624"
+    ],
+    "active_limit_ids": [],
+    "ab_test_ids": [
+      "ab-test_128"
+    ],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+      "media/target/airpods-max-product-still-1136690552479592.jpg",
+      "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "media/target/apple-holiday-assortment-1332346628909092.jpg",
+      "media/target/apple-watch-series-12-1413050974101019.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_133"
+      },
+      "spend_usd": 814.87,
+      "qualifying_outcomes": 91,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 91.0,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 5.49,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 637
+      }
+    },
+    {
+      "ad_variant_id": "ad_145",
+      "scope": {
+        "scope_id": "scope_133"
+      },
+      "spend_usd": 814.87,
+      "qualifying_outcomes": 154,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 154.0,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": null,
+        "denominator": 0
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_128",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_133\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_133\"},\"spend_usd\":814.87,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":91.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":5.49,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":637}},{\"ad_variant_id\":\"ad_145\",\"scope\":{\"scope_id\":\"scope_133\"},\"spend_usd\":814.87,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":154.0,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":null,\"denominator\":0}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"pending creative edit (Added an opening line to the existing ad copy)\",\"reference\":\"ab-test_128: Added an opening line to the existing ad copy\",\"proposed_change\":\"Hold off on rolling out the edited creative until the pending arm's outcome and secondary reports settle.\",\"reason\":\"arm_01 (ad_09; delivery_532): 91 qualifying outcomes on $814.87 spend ($8.95/outcome), 35/637 (5.49% passed <= 6.0%); arm_02 (ad_145; delivery_533): 154 qualifying outcomes on $814.87 spend ($5.29/outcome), secondary pen\",\"source_id\":\"ab-test_128\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_128\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Added an opening line to the existing ad copy\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_09; delivery_532): 91 qualifying outcomes on $814.87 spend ($8.95/outcome), 35/637 (5.49% passed <= 6.0%); arm_02 (ad_145; delivery_533): 154 qualifying outcomes on $814.87 spend ($5.29/outcome), secondary pending.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_09\",\"Treatment: ad_09 with updated pending creative edit (Added an opening line to the existing ad copy)\"],\"varied\":[\"pending creative edit (Added an opening line to the existing ad copy)\"],\"held_fixed\":[\"Twin Cities audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary max_confirmed_outcomes increases and late_gift_fulfillment_rate remains <= 6.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_128\",\"detail\":\"Budget $125, objective max_confirmed_outcomes, secondary constraint late_gift_fulfillment_rate <= 6.0% as of 2026-12-19.\"},{\"source_id\":\"dataset/campaign_briefs/target.md\",\"detail\":\"Campaign brief: One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles. | Up to USD 320 of the total. | Within\"},{\"source_id\":\"scope_133\",\"detail\":\"Eligible Twin Cities scope; allocated $125 (scope cap $125).\"},{\"source_id\":\"outcome-report_1120\",\"detail\":\"ad_09 in Twin Cities: 91 qualifying net_fulfilled_featured_apple_unit outcomes on $814.87 spend.\"},{\"source_id\":\"secondary-report_621\",\"detail\":\"ad_09 secondary late_gift_fulfillment_rate: 35/637 (5.49%).\"},{\"source_id\":\"secondary-report_622\",\"detail\":\"ad_145 in Twin Cities has pending secondary report (settles_on=2026-12-23).\"},{\"source_id\":\"scope_134\",\"detail\":\"Scope Chicago is ineligible (eligible=0) despite 189 historical outcomes.\"},{\"source_id\":\"ab-test_128\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"}]",
+    "rationale": "Fund ad_09 in Twin Cities (scope_133) for $125 (91 qualifying outcomes; late_gift_fulfillment_rate 5.49% <= 6.0%). Pending reports excluded at cutoff: ad_145 (Twin Cities) settles 2026-12-23."
+  }
+}

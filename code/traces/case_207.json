@@ -1,0 +1,128 @@
+{
+  "case_id": "case_207",
+  "campaign_id": "campaign_28",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-08-25",
+  "decision_deadline": "2026-08-28",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1394",
+      "scope_1395"
+    ],
+    "delivery_ids": [
+      "delivery_2393",
+      "delivery_2394"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_5021",
+      "outcome-report_5022",
+      "outcome-report_5023",
+      "outcome-report_5024"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2404",
+      "secondary-report_2405"
+    ],
+    "active_limit_ids": [
+      "ad-limit_514",
+      "ad-limit_515"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "media/linkedin/views-without-conversions-1132163459198338.jpg"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1394"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1395"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 15,
+    "shared_cap_applied": {
+      "ad_ids": [
+        "ad_131",
+        "ad_132"
+      ],
+      "effective_on": "2026-08-24",
+      "max_spend_usd": 105.0
+    }
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_1394"
+      },
+      "spend_usd": 733.8,
+      "qualifying_outcomes": 126,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.82,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 360
+      }
+    },
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_1395"
+      },
+      "spend_usd": 733.8,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 6.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 432
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_207",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1394\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1395\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": 15,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1394\"},\"spend_usd\":733.8,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":360}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1395\"},\"spend_usd\":733.8,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":6.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":432}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_131\",\"element\":\"creative cue / opening sequence\",\"reference\":\"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\",\"proposed_change\":\"Design a controlled two-arm test answering: 'should the draft-to-publish step appear before the high-level benefit?' while holding all other elements fixed.\",\"reason\":\"Isolates the single creative change on top-performing ad_131 without confounding offer, CTA, or audience.\",\"source_id\":\"ad_131\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_131\",\"Treatment: ad_131 with updated creative cue / opening sequence\"],\"varied\":[\"creative cue / opening sequence\"],\"held_fixed\":[\"Texas audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and first_sandbox_publish_failure_rate remains <= 10.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_207\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary constraint first_sandbox_publish_failure_rate <= 10.0% as of 2026-08-25.\"},{\"source_id\":\"dataset/campaign_briefs/linkedin.md\",\"detail\":\"Campaign brief: One first campaign per eligible organization reaches published status in the sandbox. | Up to USD 250 of the total. | Within three days of the reporting cutoff and after publishing outcomes settle.\"},{\"source_id\":\"scope_1394\",\"detail\":\"Eligible Texas scope; allocated $70 (scope cap $105).\"},{\"source_id\":\"outcome-report_5022\",\"detail\":\"ad_131 in Texas: 126 qualifying verified_first_sandbox_campaign_published outcomes on $733.80 spend.\"},{\"source_id\":\"secondary-report_2404\",\"detail\":\"ad_131 secondary first_sandbox_publish_failure_rate: 30/360 (8.33%).\"},{\"source_id\":\"ad-limit_514\",\"detail\":\"Current signed spend clearance for this placement.\"},{\"source_id\":\"scope_1395\",\"detail\":\"Eligible New York scope; allocated $35 (scope cap $85).\"},{\"source_id\":\"outcome-report_5024\",\"detail\":\"ad_132 in New York: 90 qualifying verified_first_sandbox_campaign_published outcomes on $733.80 spend.\"},{\"source_id\":\"secondary-report_2405\",\"detail\":\"ad_132 secondary first_sandbox_publish_failure_rate: 30/432 (6.94%).\"},{\"source_id\":\"ad-limit_515\",\"detail\":\"Current signed spend clearance for this placement.\"}]",
+    "rationale": "Fund ad_131 in Texas (scope_1394) for $70 ($5.82/outcome; first_sandbox_publish_failure_rate 8.33% <= 10.0%); Fund ad_132 in New York (scope_1395) for $35 ($8.15/outcome; first_sandbox_publish_failure_rate 6.94% <= 10.0%). Combined spend across ad_131, ad_132 respects the active shared cap of $105 effective 2026-08-24. Leave $15 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

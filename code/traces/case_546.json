@@ -1,0 +1,151 @@
+{
+  "case_id": "case_546",
+  "campaign_id": "campaign_06",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-03-12",
+  "decision_deadline": "2026-03-16",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1008",
+      "scope_1009"
+    ],
+    "delivery_ids": [
+      "delivery_1849",
+      "delivery_1850",
+      "delivery_1851"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3886",
+      "outcome-report_3885",
+      "outcome-report_3891",
+      "outcome-report_3888",
+      "outcome-report_3887",
+      "outcome-report_3890",
+      "outcome-report_3889"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1918",
+      "secondary-report_1919",
+      "secondary-report_1920"
+    ],
+    "active_limit_ids": [
+      "ad-limit_422",
+      "ad-limit_423"
+    ],
+    "ab_test_ids": [],
+    "video_segment_ids": [],
+    "media_inspected": [
+      "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "media/att/bring-your-phone-video-1001434886017838.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1008"
+        },
+        "allocation_usd": 72
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1009"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 38,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_1008"
+      },
+      "spend_usd": 362.88,
+      "qualifying_outcomes": 64,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.67,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 8.06,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 40,
+        "denominator": 496
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_1008"
+      },
+      "spend_usd": 362.88,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 8.51,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 188
+      }
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_1009"
+      },
+      "spend_usd": 385.6,
+      "qualifying_outcomes": 52,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.42,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 204
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_546",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1008\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1009\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": 38,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1008\"},\"spend_usd\":362.88,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":496}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1008\"},\"spend_usd\":362.88,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":188}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1009\"},\"spend_usd\":385.6,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":204}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_546\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary constraint number_transfer_failure_rate <= 10.0% as of 2026-03-12.\"},{\"source_id\":\"dataset/campaign_briefs/att.md\",\"detail\":\"Campaign brief: One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count eac\"},{\"source_id\":\"scope_1008\",\"detail\":\"Eligible Dallas–Fort Worth scope; allocated $72 (scope cap $72).\"},{\"source_id\":\"outcome-report_3888\",\"detail\":\"ad_29 in Dallas–Fort Worth: 88 qualifying four_distinct_lines_active_and_ports_complete outcomes on $362.88 spend.\"},{\"source_id\":\"secondary-report_1919\",\"detail\":\"ad_29 secondary number_transfer_failure_rate: 16/188 (8.51%).\"},{\"source_id\":\"ad-limit_423\",\"detail\":\"Placement approval for this variant and segment.\"},{\"source_id\":\"scope_1009\",\"detail\":\"Eligible Houston scope; allocated $35 (scope cap $35).\"},{\"source_id\":\"outcome-report_3890\",\"detail\":\"ad_29 in Houston: 52 qualifying four_distinct_lines_active_and_ports_complete outcomes on $385.60 spend.\"},{\"source_id\":\"secondary-report_1920\",\"detail\":\"ad_29 secondary number_transfer_failure_rate: 12/204 (5.88%).\"},{\"source_id\":\"ad-limit_422\",\"detail\":\"Active placement creative spec (ad_28): Placement approval for this variant and segment.\"}]",
+    "rationale": "Fund ad_29 in Dallas–Fort Worth (scope_1008) for $72 ($4.12/outcome; number_transfer_failure_rate 8.51% <= 10.0%); Fund ad_29 in Houston (scope_1009) for $35 ($7.42/outcome; number_transfer_failure_rate 5.88% <= 10.0%). Leave $38 unallocated due to eligibility, cap, or constraint limits."
+  }
+}

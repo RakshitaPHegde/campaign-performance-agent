@@ -1,0 +1,127 @@
+{
+  "case_id": "case_379",
+  "campaign_id": "campaign_29",
+  "execution_mode": "offline_deterministic",
+  "as_of": "2026-10-08",
+  "decision_deadline": "2026-10-11",
+  "retrieval": {
+    "scope_ids": [
+      "scope_1268",
+      "scope_1269"
+    ],
+    "delivery_ids": [
+      "delivery_2219",
+      "delivery_2220",
+      "delivery_2221"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_5248",
+      "outcome-report_4663",
+      "outcome-report_5249",
+      "outcome-report_4665",
+      "outcome-report_4668",
+      "outcome-report_4667"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2248",
+      "secondary-report_2249",
+      "secondary-report_2250"
+    ],
+    "active_limit_ids": [
+      "ad-limit_861",
+      "ad-limit_862"
+    ],
+    "ab_test_ids": [
+      "ab-test_379"
+    ],
+    "video_segment_ids": [
+      "video-segment_597",
+      "video-segment_598",
+      "video-segment_599",
+      "video-segment_600",
+      "video-segment_601",
+      "video-segment_602"
+    ],
+    "media_inspected": [
+      "media/cursor/demo-first-review-1533986461599660.mp4",
+      "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+    ]
+  },
+  "deterministic_allocation": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "shared_cap_applied": null
+  },
+  "decision_metrics": [
+    {
+      "ad_variant_id": "ad_206",
+      "scope": {
+        "scope_id": "scope_1268"
+      },
+      "spend_usd": 473.16,
+      "qualifying_outcomes": 31,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 15.26,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 8.96,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 36,
+        "denominator": 402
+      }
+    },
+    {
+      "ad_variant_id": "ad_207",
+      "scope": {
+        "scope_id": "scope_1268"
+      },
+      "spend_usd": 473.16,
+      "qualifying_outcomes": 42,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.27,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 8.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 36,
+        "denominator": 414
+      }
+    }
+  ],
+  "repair_attempts": 0,
+  "verification_errors": [],
+  "output_row": {
+    "case_id": "case_379",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_207\",\"scope\":{\"scope_id\":\"scope_1268\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_206\",\"scope\":{\"scope_id\":\"scope_1268\"},\"spend_usd\":473.16,\"qualifying_outcomes\":31,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":8.96,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":402}},{\"ad_variant_id\":\"ad_207\",\"scope\":{\"scope_id\":\"scope_1268\"},\"spend_usd\":473.16,\"qualifying_outcomes\":42,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":8.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":414}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_207\",\"element\":\"video opening\",\"reference\":\"00:01.0–00:02.1\",\"proposed_change\":\"Move the high-engagement segment at 00:01.0–00:02.1 to the video opening (video asset 360x360, 26.36s) while keeping copy, CTA, audience, and offer fixed.\",\"reason\":\"Segment 00:01.0–00:02.1 generated 48 CTA clicks across 6616 playbacks (0.73 per 100 starts), outperforming the opening 00:00–00:01.0 (0.33 per 100 starts).\",\"source_id\":\"video-segment_601\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_379\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The planned comparison changed the presentation\",\"The traffic handoff also reports a CTA difference\"],\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\"],\"finding\":\"arm_01 (ad_206; delivery_2219): $473.16 spend, 31 qualifying outcomes ($15.26/outcome), 36/402 (8.96% passed <= 12.0%); arm_02 (ad_207; delivery_2220): $473.16 spend, 42 qualifying outcomes ($11.27/outcome), 36/414 (8.7% passed <= 12.0%). Multiple differences or assignment caveats were present, so results apply to the tested variants as a whole rather than a single isolated element.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: current ad_207\",\"Treatment: ad_207 with updated video opening\"],\"varied\":[\"video opening\"],\"held_fixed\":[\"Northeast audience\",\"placement\",\"offer\",\"CTA\",\"delivery dates\",\"equal media spend per arm\"],\"decision_rule\":\"Randomize eligible traffic; switch only after both arms settle if primary cost_per_outcome improves and first_exercise_test_failure_rate remains <= 12.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_379\",\"detail\":\"Budget $125, objective cost_per_outcome, secondary constraint first_exercise_test_failure_rate <= 12.0% as of 2026-10-08.\"},{\"source_id\":\"dataset/campaign_briefs/cursor.md\",\"detail\":\"Campaign brief: Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted. | Up to USD 330 of the total. | Within three days of the reporting cutoff and after the verification\"},{\"source_id\":\"scope_1268\",\"detail\":\"Eligible Northeast scope; allocated $125 (scope cap $125).\"},{\"source_id\":\"outcome-report_5249\",\"detail\":\"ad_207 in Northeast: 42 qualifying first_submitted_review_of_passing_agent_change outcomes on $473.16 spend.\"},{\"source_id\":\"secondary-report_2249\",\"detail\":\"ad_207 secondary first_exercise_test_failure_rate: 36/414 (8.7%).\"},{\"source_id\":\"ad-limit_862\",\"detail\":\"Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.\"},{\"source_id\":\"ad-limit_861\",\"detail\":\"Active placement creative spec (ad_206): Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside \"},{\"source_id\":\"scope_1269\",\"detail\":\"Scope West Coast is ineligible (eligible=0) despite 68 historical outcomes.\"},{\"source_id\":\"ab-test_379\",\"detail\":\"Completed A/B comparison across arms arm_01, arm_02.\"},{\"source_id\":\"video-segment_601\",\"detail\":\"Video segment 00:01.0–00:02.1 logged 48 CTA clicks from 6616 starts.\"}]",
+    "rationale": "Fund ad_207 in Northeast (scope_1268) for $125 ($11.27/outcome; first_exercise_test_failure_rate 8.7% <= 12.0%). Placement creative requirement (ad-limit_861): Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+  }
+}
